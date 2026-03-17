@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T19:20:09.493Z",
+  "source_document": {
+    "company_id": "co_1773688742170",
+    "dataset_id": "ds_1773688809377",
+    "filename": "Sample GL Data 3.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:20:09.403Z",
+    "size_bytes": 193656
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773688809377",
+    "filename": "Sample GL Data 3.xlsx",
+    "document_type": "general_ledger",
+    "currency": "USD",
+    "record_count": 3850
+  },
+  "kpi_summary_overall": {
+    "date_range": {
+      "from": "2020-12-31",
+      "to": "2021-09-29"
+    },
+    "periods": {
+      "months": 10,
+      "weeks": 40,
+      "years": 2
+    },
+    "totals_snapshot": {
+      "debit": 4168957.73,
+      "credit": 4168957.73,
+      "difference": 0
+    },
+    "balanced": true
+  },
+  "top_5_highest_spend": [
+    {
+      "label": "Accounts Receivable",
+      "total_spend": 1049440.34,
+      "transaction_count": 119,
+      "is_single_transaction": false,
+      "largest_single_transaction": 93292.8,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 36,
+        "years_observed": 1,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "TD Bank Current",
+      "total_spend": 998925.3,
+      "transaction_count": 214,
+      "is_single_transaction": false,
+      "largest_single_transaction": 97387.5,
+      "period_profile": {
+        "months_observed": 10,
+        "weeks_observed": 34,
+        "years_observed": 2,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Accounts Payable",
+      "total_spend": 339661.53,
+      "transaction_count": 72,
+      "is_single_transaction": false,
+      "largest_single_transaction": 33970.86,
+      "period_profile": {
+        "months_observed": 10,
+        "weeks_observed": 30,
+        "years_observed": 2,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Wages & Salaries",
+      "total_spend": 303335.94,
+      "transaction_count": 111,
+      "is_single_transaction": false,
+      "largest_single_transaction": 5272,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 18,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Machinery and Equipment",
+      "total_spend": 275003,
+      "transaction_count": 6,
+      "is_single_transaction": false,
+      "largest_single_transaction": 150000,
+      "period_profile": {
+        "months_observed": 1,
+        "weeks_observed": 2,
+        "years_observed": 1,
+        "likely_frequency": "sporadic"
+      }
+    }
+  ],
+  "top_10_highest_spend": [
+    {
+      "label": "Accounts Receivable",
+      "total_spend": 1049440.34,
+      "transaction_count": 119,
+      "is_single_transaction": false,
+      "largest_single_transaction": 93292.8,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 36,
+        "years_observed": 1,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "TD Bank Current",
+      "total_spend": 998925.3,
+      "transaction_count": 214,
+      "is_single_transaction": false,
+      "largest_single_transaction": 97387.5,
+      "period_profile": {
+        "months_observed": 10,
+        "weeks_observed": 34,
+        "years_observed": 2,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Accounts Payable",
+      "total_spend": 339661.53,
+      "transaction_count": 72,
+      "is_single_transaction": false,
+      "largest_single_transaction": 33970.86,
+      "period_profile": {
+        "months_observed": 10,
+        "weeks_observed": 30,
+        "years_observed": 2,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Wages & Salaries",
+      "total_spend": 303335.94,
+      "transaction_count": 111,
+      "is_single_transaction": false,
+      "largest_single_transaction": 5272,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 18,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Machinery and Equipment",
+      "total_spend": 275003,
+      "transaction_count": 6,
+      "is_single_transaction": false,
+      "largest_single_transaction": 150000,
+      "period_profile": {
+        "months_observed": 1,
+        "weeks_observed": 2,
+        "years_observed": 1,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Payroll",
+      "total_spend": 243600,
+      "transaction_count": 135,
+      "is_single_transaction": false,
+      "largest_single_transaction": 71000,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 18,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Hardware",
+      "total_spend": 108988.72,
+      "transaction_count": 69,
+      "is_single_transaction": false,
+      "largest_single_transaction": 42213.64,
+      "period_profile": {
+        "months_observed": 10,
+        "weeks_observed": 27,
+        "years_observed": 2,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "GST Charged on Sales",
+      "total_spend": 95754.5,
+      "transaction_count": 71,
+      "is_single_transaction": false,
+      "largest_single_transaction": 95754.5,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 33,
+        "years_observed": 1,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Material: Hardware",
+      "total_spend": 95128.99,
+      "transaction_count": 48,
+      "is_single_transaction": false,
+      "largest_single_transaction": 18024.38,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 21,
+        "years_observed": 1,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Roofing Material",
+      "total_spend": 50039.25,
+      "transaction_count": 15,
+      "is_single_transaction": false,
+      "largest_single_transaction": 21400,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 13,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "bottom_5_lowest_spend": [
+    {
+      "label": "Adjustment Write-off",
+      "total_spend": 100.14,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 100.14,
+      "period_profile": {
+        "months_observed": 1,
+        "weeks_observed": 1,
+        "years_observed": 1,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "EHT Payable",
+      "total_spend": 225.9,
+      "transaction_count": 18,
+      "is_single_transaction": false,
+      "largest_single_transaction": 135.54,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "EHT Expense",
+      "total_spend": 361.44,
+      "transaction_count": 16,
+      "is_single_transaction": false,
+      "largest_single_transaction": 29.94,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "QPIP Expense",
+      "total_spend": 378.54,
+      "transaction_count": 23,
+      "is_single_transaction": false,
+      "largest_single_transaction": 26.12,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 18,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Freight Expense",
+      "total_spend": 434.72,
+      "transaction_count": 12,
+      "is_single_transaction": false,
+      "largest_single_transaction": 91.65,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 12,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "bottom_10_lowest_spend": [
+    {
+      "label": "Adjustment Write-off",
+      "total_spend": 100.14,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 100.14,
+      "period_profile": {
+        "months_observed": 1,
+        "weeks_observed": 1,
+        "years_observed": 1,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "EHT Payable",
+      "total_spend": 225.9,
+      "transaction_count": 18,
+      "is_single_transaction": false,
+      "largest_single_transaction": 135.54,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "EHT Expense",
+      "total_spend": 361.44,
+      "transaction_count": 16,
+      "is_single_transaction": false,
+      "largest_single_transaction": 29.94,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "QPIP Expense",
+      "total_spend": 378.54,
+      "transaction_count": 23,
+      "is_single_transaction": false,
+      "largest_single_transaction": 26.12,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 18,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Freight Expense",
+      "total_spend": 434.72,
+      "transaction_count": 12,
+      "is_single_transaction": false,
+      "largest_single_transaction": 91.65,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 12,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Licenses",
+      "total_spend": 450,
+      "transaction_count": 27,
+      "is_single_transaction": false,
+      "largest_single_transaction": 21.43,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 9,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Office Supplies",
+      "total_spend": 518.77,
+      "transaction_count": 27,
+      "is_single_transaction": false,
+      "largest_single_transaction": 39.29,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 9,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "AMEX Commissions",
+      "total_spend": 546,
+      "transaction_count": 2,
+      "is_single_transaction": false,
+      "largest_single_transaction": 286,
+      "period_profile": {
+        "months_observed": 2,
+        "weeks_observed": 2,
+        "years_observed": 1,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "QPIP Payable",
+      "total_spend": 645,
+      "transaction_count": 26,
+      "is_single_transaction": false,
+      "largest_single_transaction": 414.06,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 18,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Insurance",
+      "total_spend": 900,
+      "transaction_count": 9,
+      "is_single_transaction": false,
+      "largest_single_transaction": 100,
+      "period_profile": {
+        "months_observed": 9,
+        "weeks_observed": 9,
+        "years_observed": 1,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "top_10_largest_transactions": [
+    {
+      "label": "Machinery and Equipment",
+      "spend": 150000,
+      "date": "2021-06-24"
+    },
+    {
+      "label": "Machinery and Equipment",
+      "spend": 100000,
+      "date": "2021-06-24"
+    },
+    {
+      "label": "TD Bank Current",
+      "spend": 97387.5,
+      "date": "2021-02-27"
+    },
+    {
+      "label": "GST Charged on Sales",
+      "spend": 95754.5,
+      "date": "2021-07-02"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 93292.8,
+      "date": "2021-08-20"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 84750,
+      "date": "2021-09-05"
+    },
+    {
+      "label": "Payroll",
+      "spend": 71000,
+      "date": "2021-03-29"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 56614.4,
+      "date": "2021-08-05"
+    },
+    {
+      "label": "TD Bank Current",
+      "spend": 55237.16,
+      "date": "2021-07-31"
+    },
+    {
+      "label": "TD Bank Current",
+      "spend": 53400,
+      "date": "2021-05-20"
+    }
+  ],
+  "alerts": [
+    "Potential duplicates detected (30 groups)",
+    "Large outlier transactions detected (10)"
+  ],
+  "exceptions": [
+    {
+      "label": "Machinery and Equipment",
+      "spend": 150000,
+      "date": "2021-06-24"
+    },
+    {
+      "label": "Machinery and Equipment",
+      "spend": 100000,
+      "date": "2021-06-24"
+    },
+    {
+      "label": "TD Bank Current",
+      "spend": 97387.5,
+      "date": "2021-02-27"
+    },
+    {
+      "label": "GST Charged on Sales",
+      "spend": 95754.5,
+      "date": "2021-07-02"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 93292.8,
+      "date": "2021-08-20"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 84750,
+      "date": "2021-09-05"
+    },
+    {
+      "label": "Payroll",
+      "spend": 71000,
+      "date": "2021-03-29"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 56614.4,
+      "date": "2021-08-05"
+    },
+    {
+      "label": "TD Bank Current",
+      "spend": 55237.16,
+      "date": "2021-07-31"
+    },
+    {
+      "label": "TD Bank Current",
+      "spend": 53400,
+      "date": "2021-05-20"
+    }
+  ]
+}

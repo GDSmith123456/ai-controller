@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T15:37:24.124Z",
+  "source_document": {
+    "company_id": "co_1773670021475",
+    "dataset_id": "ds_1773675444049",
+    "filename": "consulting_company_PandL.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T15:37:24.058Z",
+    "size_bytes": 12434
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773675444049",
+    "filename": "consulting_company_PandL.xlsx",
+    "document_type": "profit_loss",
+    "currency": "unknown",
+    "record_count": 25
+  },
+  "trend_signals": [],
+  "trend_summary": {
+    "good_trends": [],
+    "bad_trends": [],
+    "stable_trends": []
+  },
+  "predictions": [
+    {
+      "topic": "cash_shortfall",
+      "trend": "Cash trend risk is elevated",
+      "drivers": [
+        "Inflow/outflow posting pattern is not currently adverse"
+      ],
+      "implication": "Near-term liquidity tightness may emerge if current pattern continues.",
+      "risk_level": "high",
+      "confidence": "low",
+      "trend_driver_implication": "Cash trend risk is elevated -> Inflow/outflow posting pattern is not currently adverse -> Near-term liquidity tightness may emerge if current pattern continues."
+    },
+    {
+      "topic": "margin_erosion",
+      "trend": "Margins are stable/improving",
+      "drivers": [
+        "No material margin driver signal"
+      ],
+      "implication": "Current margin trend supports earnings stability.",
+      "risk_level": "low",
+      "confidence": "low",
+      "trend_driver_implication": "Margins are stable/improving -> No material margin driver signal -> Current margin trend supports earnings stability."
+    },
+    {
+      "topic": "overspend",
+      "trend": "Spend growth appears manageable",
+      "drivers": [
+        "No strong overspend driver identified"
+      ],
+      "implication": "No immediate overspend stress signal.",
+      "risk_level": "low",
+      "confidence": "low",
+      "trend_driver_implication": "Spend growth appears manageable -> No strong overspend driver identified -> No immediate overspend stress signal."
+    },
+    {
+      "topic": "runway_deterioration",
+      "trend": "Runway deterioration is not strongly signaled",
+      "drivers": [
+        "Inflow/outflow posting pattern is not currently adverse"
+      ],
+      "implication": "No strong runway contraction pattern visible.",
+      "risk_level": "low",
+      "confidence": "medium",
+      "trend_driver_implication": "Runway deterioration is not strongly signaled -> Inflow/outflow posting pattern is not currently adverse -> No strong runway contraction pattern visible."
+    },
+    {
+      "topic": "operating_loss",
+      "trend": "Operating trend does not currently indicate deepening losses",
+      "drivers": [],
+      "implication": "Operating trajectory is currently more resilient.",
+      "risk_level": "low",
+      "confidence": "low",
+      "trend_driver_implication": "Operating trend does not currently indicate deepening losses -> No clear driver -> Operating trajectory is currently more resilient."
+    },
+    {
+      "topic": "covenant_pressure",
+      "trend": "No strong covenant pressure signal in current data",
+      "drivers": [
+        "Inflow/outflow posting pattern is not currently adverse"
+      ],
+      "implication": "Covenant stress is not indicated by current trend signals alone.",
+      "risk_level": "low",
+      "confidence": "low",
+      "trend_driver_implication": "No strong covenant pressure signal in current data -> Inflow/outflow posting pattern is not currently adverse -> Covenant stress is not indicated by current trend signals alone."
+    },
+    {
+      "topic": "weak_collections",
+      "trend": "No clear collection deterioration pattern",
+      "drivers": [
+        "No material receivables signal in available data"
+      ],
+      "implication": "Collections risk is not strongly visible currently.",
+      "risk_level": "low",
+      "confidence": "low",
+      "trend_driver_implication": "No clear collection deterioration pattern -> No material receivables signal in available data -> Collections risk is not strongly visible currently."
+    },
+    {
+      "topic": "likely_need_for_restructuring",
+      "trend": "Current combined signals do not suggest imminent restructuring",
+      "drivers": [
+        "Inflow/outflow posting pattern is not currently adverse"
+      ],
+      "implication": "No immediate restructuring signal from current dataset.",
+      "risk_level": "low",
+      "confidence": "low",
+      "trend_driver_implication": "Current combined signals do not suggest imminent restructuring -> Inflow/outflow posting pattern is not currently adverse -> No immediate restructuring signal from current dataset."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "companies": {
+    "co_1773688642437": {
+      "id": "co_1773688642437",
+      "name": "Proformance",
+      "description": "Consulting",
+      "business": "Technical Consulting to other clients",
+      "lifecycle": "established",
+      "companyUnderstanding": {
+        "version": 1,
+        "generated_at": "2023-11-01T12:00:00Z",
+        "company_context": {
+          "name": "Proformance",
+          "business": "Technical Consulting to other clients",
+          "lifecycle": "established",
+          "description": "Consulting"
+        },
+        "inferred": {
+          "industry": "Consulting",
+          "business_model": "Provides technical consulting services to clients for a fee",
+          "revenue_drivers": [
+            "billable hours",
+            "project-based fees",
+            "retainer agreements",
+            "value-added services"
+          ],
+          "cost_structure": [
+            "salaries and wages",
+            "subcontractor fees",
+            "office expenses",
+            "technology and tools"
+          ],
+          "cash_cycle": [
+            "project billing cycles",
+            "client payment terms",
+            "advance payments",
+            "retainer fees"
+          ],
+          "good_performance": [
+            "high utilization rates",
+            "strong client retention",
+            "diverse client base",
+            "consistent project pipeline"
+          ],
+          "bad_performance": [
+            "low utilization rates",
+            "high client churn",
+            "over-reliance on few clients",
+            "project delays"
+          ],
+          "key_kpis": [
+            "utilization rate",
+            "average billable rate",
+            "client acquisition cost",
+            "project margin"
+          ]
+        }
+      },
+      "logoDataUrl": "",
+      "createdAt": "2026-03-16T19:17:22.437Z",
+      "vectorStoreId": "vs_69b85742334c8191befe489bc6c970c6",
+      "assistantId": "asst_A5MQtyl6M8SVzZS2Tm82Jk6q"
+    },
+    "co_1773688742170": {
+      "id": "co_1773688742170",
+      "name": "Gamma",
+      "description": "Selling Hardware",
+      "business": "Selling hardware",
+      "lifecycle": "established",
+      "companyUnderstanding": {
+        "version": 1,
+        "generated_at": "2023-10-05T14:48:00Z",
+        "company_context": {
+          "name": "Gamma",
+          "business": "Selling hardware",
+          "lifecycle": "established",
+          "description": "Selling Hardware"
+        },
+        "inferred": {
+          "industry": "Hardware Retail",
+          "business_model": "Selling physical hardware products to consumers and businesses",
+          "revenue_drivers": [
+            "product sales volume",
+            "average transaction value",
+            "market expansion",
+            "customer retention"
+          ],
+          "cost_structure": [
+            "cost of goods sold",
+            "inventory management",
+            "logistics and distribution",
+            "retail operations"
+          ],
+          "cash_cycle": [
+            "inventory turnover",
+            "accounts receivable collection",
+            "supplier payment terms",
+            "seasonal sales fluctuations"
+          ],
+          "good_performance": [
+            "high sales growth",
+            "efficient inventory turnover",
+            "strong customer loyalty",
+            "expanding market share"
+          ],
+          "bad_performance": [
+            "declining sales",
+            "excess inventory",
+            "poor cash flow management",
+            "high return rates"
+          ],
+          "key_kpis": [
+            "sales growth rate",
+            "gross margin",
+            "inventory turnover ratio",
+            "customer satisfaction score"
+          ]
+        }
+      },
+      "logoDataUrl": "",
+      "createdAt": "2026-03-16T19:19:02.170Z",
+      "vectorStoreId": "vs_69b857a5eeb48191ab4dff7139b063b8",
+      "assistantId": "asst_Y8HhgOfGz4pdfaPBPnkQMgFN"
+    }
+  },
+  "threads": {
+    "co:co_1773412686647": "thread_uNQzCBeMXfbnhsWhhxyinfg7",
+    "co:co_1773652811088": "thread_7S9w0lxK8EtG3ydViRuxdwzN",
+    "co:co_1773652666035": "thread_7f2BOo5pwtVKrfLFz5eW00Cr",
+    "co:co_1773663539243": "thread_b6KarH3EuM5HUMIEDUDQRCvL",
+    "co:co_1773670021475": "thread_AHH4C2etNXmO0piMy5XpoTSz",
+    "co:co_1773688742170": "thread_Q7YTpwqiEyn1FFLT7MOyfGZq",
+    "co:co_1773688642437": "thread_PJ29zqkNjRwkYfvFQJ4uSxbs"
+  }
+}

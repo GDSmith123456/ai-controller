@@ -1,0 +1,61 @@
+{
+  "datasets": {
+    "ds_1773675395878": {
+      "id": "ds_1773675395878",
+      "filename": "consulting_company_GL.xlsx",
+      "ext": ".xlsx",
+      "uploadedAt": "2026-03-16T15:36:35.886Z",
+      "sizeBytes": 69765,
+      "document_type": "general_ledger",
+      "description": "This data represents the general ledger entries for a consulting company, detailing transactions with debit and credit amounts.",
+      "recordCount": 1248,
+      "schema_fields": 10,
+      "currency": "USD",
+      "calculations": [
+        "monthly_totals",
+        "account_balances"
+      ],
+      "oaiFileId": "file-VzRJscQYEzeRzJzZRhjaQo",
+      "oaiFileIds": [
+        "file-VzRJscQYEzeRzJzZRhjaQo",
+        "file-Lrc4nv48ECW8tGFqJhYuex",
+        "file-Uh7kqY7AXcQCNSSB3SXzm3",
+        "file-X1zi6ykmt5sSe3MNY7nUZW",
+        "file-Baw6bQPR63Gniz6Gsqp7tC",
+        "file-TvHCEndhcjcQyRq2UufZdK",
+        "file-3fBdNw3ARt2EfUNwKZKN53",
+        "file-JK2jQRZDK9ZggBVaVnRXE3",
+        "file-MxRKa4h4B1AqpiVRe2hgPh",
+        "file-DBsvjzZDbhMBks5BfwbsFQ"
+      ]
+    },
+    "ds_1773675444049": {
+      "id": "ds_1773675444049",
+      "filename": "consulting_company_PandL.xlsx",
+      "ext": ".xlsx",
+      "uploadedAt": "2026-03-16T15:37:24.058Z",
+      "sizeBytes": 12434,
+      "document_type": "profit_loss",
+      "description": "Profit and Loss statement for Horizon Advisory Partners, a consulting company",
+      "recordCount": 25,
+      "schema_fields": 1,
+      "currency": null,
+      "calculations": [
+        "pl_summary"
+      ],
+      "oaiFileId": "file-DpcYY4Cnqig4zPKpQXawu3",
+      "oaiFileIds": [
+        "file-DpcYY4Cnqig4zPKpQXawu3",
+        "file-Hy58iZe5qfFwXEUvFC81Qu",
+        "file-UhjVUrm2mHfAyXuGiwxStL",
+        "file-KUgQ6EvVW91Q9DVAuim7Dp",
+        "file-7RAW573RreKoeF2nqXug9t",
+        "file-GJ7hF9nanptbe7bbrfDkky",
+        "file-KF19PAfebHVj37pp5SXVdj",
+        "file-2j8RxtyNiEFwoiwnAVBoYF",
+        "file-TyvmYhHxEXYhztVZJiSLSY",
+        "file-EJtGqX1Xja6aNUDpYg5tUv"
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T19:20:09.510Z",
+  "source_document": {
+    "company_id": "co_1773688742170",
+    "dataset_id": "ds_1773688809377",
+    "filename": "Sample GL Data 3.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:20:09.403Z",
+    "size_bytes": 193656
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773688809377",
+    "filename": "Sample GL Data 3.xlsx",
+    "document_type": "general_ledger",
+    "currency": "USD",
+    "record_count": 3850
+  },
+  "driver_discovery": {
+    "revenue": [
+      {
+        "insight": "Revenue trend is increasing over observed periods",
+        "evidence": {
+          "revenue_delta": 126309.95
+        }
+      },
+      {
+        "insight": "Top account concentration is a likely performance driver",
+        "evidence": {
+          "top_3_spend_labels": [
+            "Accounts Receivable",
+            "TD Bank Current",
+            "Accounts Payable"
+          ]
+        }
+      }
+    ],
+    "costs": [
+      {
+        "insight": "Payroll, COGS, and OPEX trend shifts are primary cost drivers",
+        "evidence": {
+          "payroll_delta": 4909.34,
+          "cogs_delta": 77505.63,
+          "opex_delta": 0
+        }
+      }
+    ],
+    "cash_movement": [
+      {
+        "insight": "Cash accounts show stable/positive movement",
+        "evidence": {
+          "cash_account_net_movement": 137802.42
+        }
+      }
+    ],
+    "margin_change": [
+      {
+        "insight": "Gross margin is stable/improving",
+        "evidence": {
+          "gross_margin_pct_delta": 38.6,
+          "ebitda_margin_pct_delta": 34.7
+        }
+      },
+      {
+        "insight": "Net profitability is improving/stable",
+        "evidence": {
+          "net_profit_delta": 43894.98
+        }
+      }
+    ],
+    "working_capital_stress": [
+      {
+        "insight": "Working-capital stress is driven by AR/AP/Inventory movements",
+        "evidence": {
+          "accounts_receivable_net": 0,
+          "accounts_payable_net": 48267.66,
+          "inventory_net": 44610.32
+        }
+      }
+    ]
+  },
+  "quick_alerts": []
+}

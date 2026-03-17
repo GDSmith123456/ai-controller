@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T19:40:24.331Z",
+  "company_context": {
+    "company_id": "co_1773688642437",
+    "name": "Proformance",
+    "business": "Technical Consulting to other clients",
+    "lifecycle": "established"
+  },
+  "summary": {
+    "total_datasets_received": 3,
+    "missing_recommended_data": [
+      "balance_sheet",
+      "ap_ar",
+      "payroll",
+      "budgets"
+    ],
+    "overall_quality_assessment": "mixed",
+    "inferable_despite_gaps": [
+      "Performance trend and variance analysis",
+      "Liquidity and cash-cycle diagnostics"
+    ]
+  },
+  "coverage": {
+    "general_ledger": {
+      "present": true,
+      "dataset_ids": [
+        "ds_1773689231320"
+      ]
+    },
+    "profit_loss": {
+      "present": true,
+      "dataset_ids": [
+        "ds_1773689969055"
+      ]
+    },
+    "balance_sheet": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "bank_statements": {
+      "present": true,
+      "dataset_ids": [
+        "ds_1773689862430"
+      ]
+    },
+    "ap_ar": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "payroll": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "budgets": {
+      "present": false,
+      "dataset_ids": []
+    }
+  },
+  "received_documents": [
+    {
+      "dataset_id": "ds_1773689231320",
+      "filename": "consulting_company_GL.xlsx",
+      "uploaded_at": "2026-03-16T19:27:11.332Z",
+      "detected_document_type": "general_ledger",
+      "mapped_bucket": "general_ledger",
+      "record_count": 1248,
+      "schema_fields": 10,
+      "currency": "USD",
+      "checks": {
+        "missing_information": [],
+        "low_quality": [],
+        "inconsistencies": [],
+        "inferable_despite_gaps": [
+          "Period-level movement analysis is still possible",
+          "Account-level concentration and outlier checks are still possible"
+        ]
+      }
+    },
+    {
+      "dataset_id": "ds_1773689862430",
+      "filename": "consulting_company_Bank_Statement.xlsx",
+      "uploaded_at": "2026-03-16T19:37:42.432Z",
+      "detected_document_type": "cash_flow",
+      "mapped_bucket": "bank_statements",
+      "record_count": 272,
+      "schema_fields": 7,
+      "currency": "USD",
+      "checks": {
+        "missing_information": [],
+        "low_quality": [],
+        "inconsistencies": [
+          "Totals are zero; check mappings/source quality"
+        ],
+        "inferable_despite_gaps": [
+          "Period-level movement analysis is still possible"
+        ]
+      }
+    },
+    {
+      "dataset_id": "ds_1773689969055",
+      "filename": "consulting_company_PandL.xlsx",
+      "uploaded_at": "2026-03-16T19:39:29.079Z",
+      "detected_document_type": "profit_loss",
+      "mapped_bucket": "profit_loss",
+      "record_count": 25,
+      "schema_fields": 1,
+      "currency": "unknown",
+      "checks": {
+        "missing_information": [
+          "Missing period/date field",
+          "Missing amount field"
+        ],
+        "low_quality": [
+          "Very few mapped schema fields",
+          "Currency not identified"
+        ],
+        "inconsistencies": [
+          "No monthly trend/profitability series available",
+          "Totals are zero; check mappings/source quality"
+        ],
+        "inferable_despite_gaps": [
+          "Core trends can still be inferred from available normalized records",
+          "Period-level movement analysis is still possible"
+        ]
+      }
+    }
+  ]
+}

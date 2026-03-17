@@ -1,0 +1,33 @@
+{
+  "datasets": {
+    "ds_1773688809377": {
+      "id": "ds_1773688809377",
+      "filename": "Sample GL Data 3.xlsx",
+      "ext": ".xlsx",
+      "uploadedAt": "2026-03-16T19:20:09.403Z",
+      "sizeBytes": 193656,
+      "document_type": "general_ledger",
+      "description": "This data represents a general ledger with transaction details including accounts, dates, and debit/credit amounts.",
+      "recordCount": 3850,
+      "schema_fields": 9,
+      "currency": "USD",
+      "calculations": [
+        "monthly_totals",
+        "account_balances"
+      ],
+      "oaiFileId": "file-RgSfQoPWer6NtzdksaZQH7",
+      "oaiFileIds": [
+        "file-RgSfQoPWer6NtzdksaZQH7",
+        "file-8nRcdrB1JecY5JKXWETSaX",
+        "file-JpNzXSy6gXy6499t4qDwbD",
+        "file-HbogsdVTANctuTrAjn7zFA",
+        "file-XRwKUpbmmsiuVosaCHo6Q2",
+        "file-6RqiM2QzjJTB7cxFGyYDoP",
+        "file-C7urs1SidVvYmdJxSEDP6x",
+        "file-LEK3ugNmrNZ3U22NUEpRyS",
+        "file-NkX1RPgdiDsYfGMSLs3XGP",
+        "file-6cEnCN4NiQdFYTxKLCR1xx"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T19:40:24.413Z",
+  "source_document": {
+    "company_id": "co_1773688642437",
+    "dataset_id": "ds_1773689862430",
+    "filename": "consulting_company_Bank_Statement.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:37:42.432Z",
+    "size_bytes": 17895
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773689862430",
+    "filename": "consulting_company_Bank_Statement.xlsx",
+    "document_type": "cash_flow",
+    "currency": "USD",
+    "record_count": 272
+  },
+  "driver_discovery": {
+    "revenue": [
+      {
+        "insight": "Top account concentration is a likely performance driver",
+        "evidence": {
+          "top_3_spend_labels": [
+            "Payroll and related costs",
+            "Apex Interim Advisors contractor serv",
+            "BluePeak Solutions contractor services"
+          ]
+        }
+      }
+    ],
+    "costs": [],
+    "cash_movement": [
+      {
+        "insight": "Inflow/outflow posting pattern is not currently adverse",
+        "evidence": {
+          "debit_total": 0,
+          "credit_total": 0
+        }
+      }
+    ],
+    "margin_change": [],
+    "working_capital_stress": []
+  },
+  "quick_alerts": []
+}

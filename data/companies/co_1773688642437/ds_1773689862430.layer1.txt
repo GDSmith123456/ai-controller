@@ -1,0 +1,36 @@
+=== consulting_company_Bank_Statement.xlsx ===
+Type: cash_flow
+Description: This data represents a bank statement detailing transactions including money in, money out, and balance over a specific period. (filename-classified as cash_flow)
+Records: 272
+Currency: USD
+
+TOTALS:
+  Money In: 17.688.150,31
+  Money Out: 17.388.150,31
+  Balance: 63.898.513,14
+
+BY PERIOD:
+  2023-01: {"period":"2023-01","count":11,"Money In":1056400,"Money Out":595260,"Balance":6674520}
+  2023-02: {"period":"2023-02","count":10,"Money In":544320,"Money Out":618141.3,"Balance":5474614.600000001}
+  2023-03: {"period":"2023-03","count":11,"Money In":548640,"Money Out":674046.75,"Balance":4763014.950000001}
+  2023-04: {"period":"2023-04","count":12,"Money In":719155.05,"Money Out":681067,"Balance":3458623.450000001}
+  2023-05: {"period":"2023-05","count":11,"Money In":660812.7,"Money Out":660812.7,"Balance":3676478.399999999}
+  2023-06: {"period":"2023-06","count":12,"Money In":697036.75,"Money Out":697036.75,"Balance":3525144.25}
+  2023-07: {"period":"2023-07","count":11,"Money In":662065.4,"Money Out":662065.4,"Balance":3277546.8000000007}
+  2023-08: {"period":"2023-08","count":11,"Money In":671970.52,"Money Out":671970.52,"Balance":3291850.84}
+  2023-09: {"period":"2023-09","count":12,"Money In":696304,"Money Out":696304,"Balance":3144184}
+  2023-10: {"period":"2023-10","count":11,"Money In":664965.2,"Money Out":664965.2,"Balance":3252983.399999999}
+  2023-11: {"period":"2023-11","count":11,"Money In":690017.38,"Money Out":690017.38,"Balance":3089310.960000001}
+  2023-12: {"period":"2023-12","count":12,"Money In":715346.1,"Money Out":715346.1,"Balance":3250750.099999999}
+  2024-01: {"period":"2024-01","count":11,"Money In":742227.2,"Money Out":742227.2,"Balance":1891382.4000000004}
+  2024-02: {"period":"2024-02","count":11,"Money In":747910.8300000001,"Money Out":747910.83,"Balance":1933258.3599999994}
+  2024-03: {"period":"2024-03","count":12,"Money In":791091.35,"Money Out":791091.35,"Balance":1737387.8499999994}
+  2024-04: {"period":"2024-04","count":11,"Money In":756140,"Money Out":756140,"Balance":1739715}
+  2024-05: {"period":"2024-05","count":12,"Money In":772668.88,"Money Out":772668.88,"Balance":1670040.0800000005}
+  2024-06: {"period":"2024-06","count":12,"Money In":801127.75,"Money Out":801127.75,"Balance":1299485.25}
+  2024-07: {"period":"2024-07","count":11,"Money In":764120.4,"Money Out":764120.4,"Balance":1308806.8000000005}
+  2024-08: {"period":"2024-08","count":11,"Money In":783443.45,"Money Out":783443.45,"Balance":1243367.4000000004}
+  2024-09: {"period":"2024-09","count":12,"Money In":802831.75,"Money Out":802831.75,"Balance":924774.25}
+  2024-10: {"period":"2024-10","count":11,"Money In":783414.6,"Money Out":783414.6,"Balance":1153888.1999999997}
+  2024-11: {"period":"2024-11","count":11,"Money In":789219.8,"Money Out":789219.8,"Balance":1143791.5999999996}
+  2024-12: {"period":"2024-12","count":12,"Money In":826921.2,"Money Out":826921.2,"Balance":973594.2000000004}

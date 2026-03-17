@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "generated_at": "2023-11-01T12:00:00Z",
+  "company_context": {
+    "name": "Proformance",
+    "business": "Technical Consulting to other clients",
+    "lifecycle": "established",
+    "description": "Consulting"
+  },
+  "inferred": {
+    "industry": "Consulting",
+    "business_model": "Provides technical consulting services to clients for a fee",
+    "revenue_drivers": [
+      "billable hours",
+      "project-based fees",
+      "retainer agreements",
+      "value-added services"
+    ],
+    "cost_structure": [
+      "salaries and wages",
+      "subcontractor fees",
+      "office expenses",
+      "technology and tools"
+    ],
+    "cash_cycle": [
+      "project billing cycles",
+      "client payment terms",
+      "advance payments",
+      "retainer fees"
+    ],
+    "good_performance": [
+      "high utilization rates",
+      "strong client retention",
+      "diverse client base",
+      "consistent project pipeline"
+    ],
+    "bad_performance": [
+      "low utilization rates",
+      "high client churn",
+      "over-reliance on few clients",
+      "project delays"
+    ],
+    "key_kpis": [
+      "utilization rate",
+      "average billable rate",
+      "client acquisition cost",
+      "project margin"
+    ]
+  }
+}

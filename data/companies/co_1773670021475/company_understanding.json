@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "generated_at": "2023-10-21T12:00:00Z",
+  "company_context": {
+    "name": "Proformance",
+    "business": "Consulting",
+    "lifecycle": "established",
+    "description": "Information Consulting"
+  },
+  "inferred": {
+    "industry": "Consulting",
+    "business_model": "Charging clients for expert advice and information services",
+    "revenue_drivers": [
+      "client engagements",
+      "hourly billing",
+      "retainer contracts",
+      "project-based fees"
+    ],
+    "cost_structure": [
+      "salaries and wages",
+      "subcontractor fees",
+      "office expenses",
+      "technology and tools"
+    ],
+    "cash_cycle": [
+      "client invoicing",
+      "accounts receivable management",
+      "project completion timelines",
+      "payment terms"
+    ],
+    "good_performance": [
+      "high client retention",
+      "strong utilization rates",
+      "increasing billable rates",
+      "expanding client base"
+    ],
+    "bad_performance": [
+      "low utilization",
+      "high employee turnover",
+      "declining client engagements",
+      "increasing accounts receivable days"
+    ],
+    "key_kpis": [
+      "utilization rate",
+      "billable hours",
+      "client satisfaction",
+      "average project margin"
+    ]
+  }
+}

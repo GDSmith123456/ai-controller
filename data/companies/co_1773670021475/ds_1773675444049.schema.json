@@ -1,0 +1,28 @@
+{
+  "document_type": "profit_loss",
+  "description": "Profit and Loss statement for Horizon Advisory Partners, a consulting company",
+  "fiscal_year_hint": null,
+  "currency": null,
+  "fields": {
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": {
+      "type": "string",
+      "role": "description",
+      "required": true
+    }
+  },
+  "primary_key_fields": [],
+  "date_field": null,
+  "amount_fields": [],
+  "grouping_fields": [],
+  "calculations_possible": [
+    "pl_summary"
+  ],
+  "source_document": {
+    "company_id": "co_1773670021475",
+    "dataset_id": "ds_1773675444049",
+    "filename": "consulting_company_PandL.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T15:37:24.058Z",
+    "size_bytes": 12434
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T15:37:24.081Z",
+  "company_context": {
+    "company_id": "co_1773670021475",
+    "name": "Proformance",
+    "business": "Consulting",
+    "lifecycle": "established"
+  },
+  "summary": {
+    "total_datasets_received": 2,
+    "missing_recommended_data": [
+      "balance_sheet",
+      "bank_statements",
+      "ap_ar",
+      "payroll",
+      "budgets"
+    ],
+    "overall_quality_assessment": "low",
+    "inferable_despite_gaps": [
+      "Performance trend and variance analysis"
+    ]
+  },
+  "coverage": {
+    "general_ledger": {
+      "present": true,
+      "dataset_ids": [
+        "ds_1773675395878"
+      ]
+    },
+    "profit_loss": {
+      "present": true,
+      "dataset_ids": [
+        "ds_1773675444049"
+      ]
+    },
+    "balance_sheet": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "bank_statements": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "ap_ar": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "payroll": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "budgets": {
+      "present": false,
+      "dataset_ids": []
+    }
+  },
+  "received_documents": [
+    {
+      "dataset_id": "ds_1773675395878",
+      "filename": "consulting_company_GL.xlsx",
+      "uploaded_at": "2026-03-16T15:36:35.886Z",
+      "detected_document_type": "general_ledger",
+      "mapped_bucket": "general_ledger",
+      "record_count": 1248,
+      "schema_fields": 10,
+      "currency": "USD",
+      "checks": {
+        "missing_information": [],
+        "low_quality": [],
+        "inconsistencies": [],
+        "inferable_despite_gaps": [
+          "Period-level movement analysis is still possible",
+          "Account-level concentration and outlier checks are still possible"
+        ]
+      }
+    },
+    {
+      "dataset_id": "ds_1773675444049",
+      "filename": "consulting_company_PandL.xlsx",
+      "uploaded_at": "2026-03-16T15:37:24.058Z",
+      "detected_document_type": "profit_loss",
+      "mapped_bucket": "profit_loss",
+      "record_count": 25,
+      "schema_fields": 1,
+      "currency": "unknown",
+      "checks": {
+        "missing_information": [
+          "Missing period/date field",
+          "Missing amount field"
+        ],
+        "low_quality": [
+          "Very few mapped schema fields",
+          "Currency not identified"
+        ],
+        "inconsistencies": [
+          "No monthly trend/profitability series available",
+          "Totals are zero; check mappings/source quality"
+        ],
+        "inferable_despite_gaps": [
+          "Core trends can still be inferred from available normalized records",
+          "Period-level movement analysis is still possible"
+        ]
+      }
+    }
+  ]
+}

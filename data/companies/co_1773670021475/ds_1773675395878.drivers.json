@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T15:36:35.936Z",
+  "source_document": {
+    "company_id": "co_1773670021475",
+    "dataset_id": "ds_1773675395878",
+    "filename": "consulting_company_GL.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T15:36:35.886Z",
+    "size_bytes": 69765
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773675395878",
+    "filename": "consulting_company_GL.xlsx",
+    "document_type": "general_ledger",
+    "currency": "USD",
+    "record_count": 1248
+  },
+  "driver_discovery": {
+    "revenue": [
+      {
+        "insight": "Revenue trend is weakening over observed periods",
+        "evidence": {
+          "revenue_delta": -698000.27
+        }
+      },
+      {
+        "insight": "Top account concentration is a likely performance driver",
+        "evidence": {
+          "top_3_spend_labels": [
+            "Operating Bank",
+            "Accounts Receivable",
+            "Accrued Payroll"
+          ]
+        }
+      }
+    ],
+    "costs": [
+      {
+        "insight": "Payroll, COGS, and OPEX trend shifts are primary cost drivers",
+        "evidence": {
+          "payroll_delta": 178750,
+          "cogs_delta": 592421.2,
+          "opex_delta": 0
+        }
+      }
+    ],
+    "cash_movement": [
+      {
+        "insight": "Cash accounts show stable/positive movement",
+        "evidence": {
+          "cash_account_net_movement": 4636080
+        }
+      }
+    ],
+    "margin_change": [
+      {
+        "insight": "Gross margin is deteriorating, likely from cost inflation or pricing pressure",
+        "evidence": {
+          "gross_margin_pct_delta": -2816.2,
+          "ebitda_margin_pct_delta": -3628.7
+        }
+      },
+      {
+        "insight": "Net profitability is under pressure",
+        "evidence": {
+          "net_profit_delta": -1469171.47
+        }
+      }
+    ],
+    "working_capital_stress": [
+      {
+        "insight": "Working-capital stress is driven by AR/AP/Inventory movements",
+        "evidence": {
+          "accounts_receivable_net": 0,
+          "accounts_payable_net": -238000,
+          "inventory_net": -100800
+        }
+      }
+    ]
+  },
+  "quick_alerts": []
+}

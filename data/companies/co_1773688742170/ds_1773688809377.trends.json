@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T19:20:09.528Z",
+  "source_document": {
+    "company_id": "co_1773688742170",
+    "dataset_id": "ds_1773688809377",
+    "filename": "Sample GL Data 3.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:20:09.403Z",
+    "size_bytes": 193656
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773688809377",
+    "filename": "Sample GL Data 3.xlsx",
+    "document_type": "general_ledger",
+    "currency": "USD",
+    "record_count": 3850
+  },
+  "trend_signals": [
+    {
+      "metric": "revenue",
+      "period_from": "2020-12",
+      "period_to": "2021-09",
+      "from": 0,
+      "to": 126309.95,
+      "delta": 126309.95,
+      "direction": "up",
+      "sentiment": "good"
+    },
+    {
+      "metric": "gross_margin_pct",
+      "period_from": "2020-12",
+      "period_to": "2021-09",
+      "from": 0,
+      "to": 38.6,
+      "delta": 38.6,
+      "direction": "up",
+      "sentiment": "good"
+    },
+    {
+      "metric": "ebitda_margin_pct",
+      "period_from": "2020-12",
+      "period_to": "2021-09",
+      "from": 0,
+      "to": 34.7,
+      "delta": 34.7,
+      "direction": "up",
+      "sentiment": "good"
+    },
+    {
+      "metric": "net_profit",
+      "period_from": "2020-12",
+      "period_to": "2021-09",
+      "from": -20,
+      "to": 43874.98,
+      "delta": 43894.98,
+      "direction": "up",
+      "sentiment": "good"
+    },
+    {
+      "metric": "payroll",
+      "period_from": "2020-12",
+      "period_to": "2021-09",
+      "from": 20,
+      "to": 4929.34,
+      "delta": 4909.34,
+      "direction": "up",
+      "sentiment": "bad"
+    },
+    {
+      "metric": "opex",
+      "period_from": "2020-12",
+      "period_to": "2021-09",
+      "from": 0,
+      "to": 0,
+      "delta": 0,
+      "direction": "stable",
+      "sentiment": "neutral"
+    }
+  ],
+  "trend_summary": {
+    "good_trends": [
+      "revenue",
+      "gross_margin_pct",
+      "ebitda_margin_pct",
+      "net_profit"
+    ],
+    "bad_trends": [
+      "payroll"
+    ],
+    "stable_trends": [
+      "opex"
+    ]
+  },
+  "predictions": [
+    {
+      "topic": "cash_shortfall",
+      "trend": "Cash trend risk is elevated",
+      "drivers": [
+        "Cash accounts show stable/positive movement"
+      ],
+      "implication": "Near-term liquidity tightness may emerge if current pattern continues.",
+      "risk_level": "high",
+      "confidence": "medium",
+      "trend_driver_implication": "Cash trend risk is elevated -> Cash accounts show stable/positive movement -> Near-term liquidity tightness may emerge if current pattern continues."
+    },
+    {
+      "topic": "margin_erosion",
+      "trend": "Margins are stable/improving",
+      "drivers": [
+        "Gross margin is stable/improving",
+        "Net profitability is improving/stable"
+      ],
+      "implication": "Current margin trend supports earnings stability.",
+      "risk_level": "low",
+      "confidence": "medium",
+      "trend_driver_implication": "Margins are stable/improving -> Gross margin is stable/improving; Net profitability is improving/stable -> Current margin trend supports earnings stability."
+    },
+    {
+      "topic": "overspend",
+      "trend": "Spend growth appears manageable",
+      "drivers": [
+        "Payroll, COGS, and OPEX trend shifts are primary cost drivers"
+      ],
+      "implication": "No immediate overspend stress signal.",
+      "risk_level": "low",
+      "confidence": "medium",
+      "trend_driver_implication": "Spend growth appears manageable -> Payroll, COGS, and OPEX trend shifts are primary cost drivers -> No immediate overspend stress signal."
+    },
+    {
+      "topic": "runway_deterioration",
+      "trend": "Runway deterioration is not strongly signaled",
+      "drivers": [
+        "Cash accounts show stable/positive movement",
+        "Payroll, COGS, and OPEX trend shifts are primary cost drivers"
+      ],
+      "implication": "No strong runway contraction pattern visible.",
+      "risk_level": "low",
+      "confidence": "medium",
+      "trend_driver_implication": "Runway deterioration is not strongly signaled -> Cash accounts show stable/positive movement; Payroll, COGS, and OPEX trend shifts are primary cost drivers -> No strong runway contraction pattern visible."
+    },
+    {
+      "topic": "operating_loss",
+      "trend": "Operating trend does not currently indicate deepening losses",
+      "drivers": [
+        "Gross margin is stable/improving",
+        "Net profitability is improving/stable",
+        "Payroll, COGS, and OPEX trend shifts are primary cost drivers"
+      ],
+      "implication": "Operating trajectory is currently more resilient.",
+      "risk_level": "low",
+      "confidence": "medium",
+      "trend_driver_implication": "Operating trend does not currently indicate deepening losses -> Gross margin is stable/improving; Net profitability is improving/stable; Payroll, COGS, and OPEX trend shifts are primary cost drivers -> Operating trajectory is currently more resilient."
+    },
+    {
+      "topic": "covenant_pressure",
+      "trend": "No strong covenant pressure signal in current data",
+      "drivers": [
+        "Gross margin is stable/improving",
+        "Net profitability is improving/stable",
+        "Cash accounts show stable/positive movement"
+      ],
+      "implication": "Covenant stress is not indicated by current trend signals alone.",
+      "risk_level": "low",
+      "confidence": "low",
+      "trend_driver_implication": "No strong covenant pressure signal in current data -> Gross margin is stable/improving; Net profitability is improving/stable; Cash accounts show stable/positive movement -> Covenant stress is not indicated by current trend signals alone."
+    },
+    {
+      "topic": "weak_collections",
+      "trend": "Collections trend appears weak",
+      "drivers": [
+        "Working-capital stress is driven by AR/AP/Inventory movements"
+      ],
+      "implication": "Cash conversion can lag even if topline is stable.",
+      "risk_level": "medium",
+      "confidence": "medium",
+      "trend_driver_implication": "Collections trend appears weak -> Working-capital stress is driven by AR/AP/Inventory movements -> Cash conversion can lag even if topline is stable."
+    },
+    {
+      "topic": "likely_need_for_restructuring",
+      "trend": "Current combined signals do not suggest imminent restructuring",
+      "drivers": [
+        "Payroll, COGS, and OPEX trend shifts are primary cost drivers",
+        "Gross margin is stable/improving",
+        "Net profitability is improving/stable",
+        "Cash accounts show stable/positive movement"
+      ],
+      "implication": "No immediate restructuring signal from current dataset.",
+      "risk_level": "low",
+      "confidence": "medium",
+      "trend_driver_implication": "Current combined signals do not suggest imminent restructuring -> Payroll, COGS, and OPEX trend shifts are primary cost drivers; Gross margin is stable/improving; Net profitability is improving/stable; Cash accounts show stable/positive movement -> No immediate restructuring signal from current dataset."
+    }
+  ]
+}

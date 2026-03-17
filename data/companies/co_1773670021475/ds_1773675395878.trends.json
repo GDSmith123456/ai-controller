@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T15:36:35.945Z",
+  "source_document": {
+    "company_id": "co_1773670021475",
+    "dataset_id": "ds_1773675395878",
+    "filename": "consulting_company_GL.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T15:36:35.886Z",
+    "size_bytes": 69765
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773675395878",
+    "filename": "consulting_company_GL.xlsx",
+    "document_type": "general_ledger",
+    "currency": "USD",
+    "record_count": 1248
+  },
+  "trend_signals": [
+    {
+      "metric": "revenue",
+      "period_from": "2022-12",
+      "period_to": "2024-12",
+      "from": 720000,
+      "to": 21999.73,
+      "delta": -698000.27,
+      "direction": "down",
+      "sentiment": "bad"
+    },
+    {
+      "metric": "gross_margin_pct",
+      "period_from": "2022-12",
+      "period_to": "2024-12",
+      "from": 96.1,
+      "to": -2720.1,
+      "delta": -2816.2,
+      "direction": "down",
+      "sentiment": "bad"
+    },
+    {
+      "metric": "ebitda_margin_pct",
+      "period_from": "2022-12",
+      "period_to": "2024-12",
+      "from": 96.1,
+      "to": -3532.6,
+      "delta": -3628.7,
+      "direction": "down",
+      "sentiment": "bad"
+    },
+    {
+      "metric": "net_profit",
+      "period_from": "2022-12",
+      "period_to": "2024-12",
+      "from": 692000,
+      "to": -777171.47,
+      "delta": -1469171.47,
+      "direction": "down",
+      "sentiment": "bad"
+    },
+    {
+      "metric": "payroll",
+      "period_from": "2022-12",
+      "period_to": "2024-12",
+      "from": 0,
+      "to": 178750,
+      "delta": 178750,
+      "direction": "up",
+      "sentiment": "bad"
+    },
+    {
+      "metric": "opex",
+      "period_from": "2022-12",
+      "period_to": "2024-12",
+      "from": 0,
+      "to": 0,
+      "delta": 0,
+      "direction": "stable",
+      "sentiment": "neutral"
+    }
+  ],
+  "trend_summary": {
+    "good_trends": [],
+    "bad_trends": [
+      "revenue",
+      "gross_margin_pct",
+      "ebitda_margin_pct",
+      "net_profit",
+      "payroll"
+    ],
+    "stable_trends": [
+      "opex"
+    ]
+  },
+  "predictions": [
+    {
+      "topic": "cash_shortfall",
+      "trend": "Cash trend risk is elevated",
+      "drivers": [
+        "Cash accounts show stable/positive movement"
+      ],
+      "implication": "Near-term liquidity tightness may emerge if current pattern continues.",
+      "risk_level": "high",
+      "confidence": "medium",
+      "trend_driver_implication": "Cash trend risk is elevated -> Cash accounts show stable/positive movement -> Near-term liquidity tightness may emerge if current pattern continues."
+    },
+    {
+      "topic": "margin_erosion",
+      "trend": "Margins are trending down",
+      "drivers": [
+        "Gross margin is deteriorating, likely from cost inflation or pricing pressure",
+        "Net profitability is under pressure"
+      ],
+      "implication": "Ongoing margin compression raises operating loss risk.",
+      "risk_level": "high",
+      "confidence": "medium",
+      "trend_driver_implication": "Margins are trending down -> Gross margin is deteriorating, likely from cost inflation or pricing pressure; Net profitability is under pressure -> Ongoing margin compression raises operating loss risk."
+    },
+    {
+      "topic": "overspend",
+      "trend": "Spend is growing faster than business momentum",
+      "drivers": [
+        "Payroll, COGS, and OPEX trend shifts are primary cost drivers"
+      ],
+      "implication": "Budget pressure and profit dilution risk if not corrected.",
+      "risk_level": "medium",
+      "confidence": "medium",
+      "trend_driver_implication": "Spend is growing faster than business momentum -> Payroll, COGS, and OPEX trend shifts are primary cost drivers -> Budget pressure and profit dilution risk if not corrected."
+    },
+    {
+      "topic": "runway_deterioration",
+      "trend": "Runway is likely deteriorating",
+      "drivers": [
+        "Cash accounts show stable/positive movement",
+        "Payroll, COGS, and OPEX trend shifts are primary cost drivers"
+      ],
+      "implication": "Cash endurance could shorten if burn remains elevated.",
+      "risk_level": "high",
+      "confidence": "medium",
+      "trend_driver_implication": "Runway is likely deteriorating -> Cash accounts show stable/positive movement; Payroll, COGS, and OPEX trend shifts are primary cost drivers -> Cash endurance could shorten if burn remains elevated."
+    },
+    {
+      "topic": "operating_loss",
+      "trend": "Operating result trend points toward losses",
+      "drivers": [
+        "Gross margin is deteriorating, likely from cost inflation or pricing pressure",
+        "Net profitability is under pressure",
+        "Payroll, COGS, and OPEX trend shifts are primary cost drivers"
+      ],
+      "implication": "Sustained losses can weaken flexibility and investment capacity.",
+      "risk_level": "high",
+      "confidence": "medium",
+      "trend_driver_implication": "Operating result trend points toward losses -> Gross margin is deteriorating, likely from cost inflation or pricing pressure; Net profitability is under pressure; Payroll, COGS, and OPEX trend shifts are primary cost drivers -> Sustained losses can weaken flexibility and investment capacity."
+    },
+    {
+      "topic": "covenant_pressure",
+      "trend": "Covenant headroom pressure is rising",
+      "drivers": [
+        "Gross margin is deteriorating, likely from cost inflation or pricing pressure",
+        "Net profitability is under pressure",
+        "Cash accounts show stable/positive movement"
+      ],
+      "implication": "Leverage/coverage headroom may tighten if profitability keeps weakening.",
+      "risk_level": "medium",
+      "confidence": "medium",
+      "trend_driver_implication": "Covenant headroom pressure is rising -> Gross margin is deteriorating, likely from cost inflation or pricing pressure; Net profitability is under pressure; Cash accounts show stable/positive movement -> Leverage/coverage headroom may tighten if profitability keeps weakening."
+    },
+    {
+      "topic": "weak_collections",
+      "trend": "Collections trend appears weak",
+      "drivers": [
+        "Working-capital stress is driven by AR/AP/Inventory movements"
+      ],
+      "implication": "Cash conversion can lag even if topline is stable.",
+      "risk_level": "medium",
+      "confidence": "medium",
+      "trend_driver_implication": "Collections trend appears weak -> Working-capital stress is driven by AR/AP/Inventory movements -> Cash conversion can lag even if topline is stable."
+    },
+    {
+      "topic": "likely_need_for_restructuring",
+      "trend": "Combined stress signals point to restructuring risk",
+      "drivers": [
+        "Payroll, COGS, and OPEX trend shifts are primary cost drivers",
+        "Gross margin is deteriorating, likely from cost inflation or pricing pressure",
+        "Net profitability is under pressure",
+        "Cash accounts show stable/positive movement"
+      ],
+      "implication": "A corrective operating reset may be needed if trends persist.",
+      "risk_level": "high",
+      "confidence": "medium",
+      "trend_driver_implication": "Combined stress signals point to restructuring risk -> Payroll, COGS, and OPEX trend shifts are primary cost drivers; Gross margin is deteriorating, likely from cost inflation or pricing pressure; Net profitability is under pressure; Cash accounts show stable/positive movement -> A corrective operating reset may be needed if trends persist."
+    }
+  ]
+}

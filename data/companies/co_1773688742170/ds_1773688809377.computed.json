@@ -1,0 +1,5029 @@
+{
+  "document_type": "general_ledger",
+  "record_count": 3850,
+  "computed_at": "2026-03-16T19:20:09.347Z",
+  "totals": {
+    "debit": 4168957.73,
+    "credit": 4168957.73,
+    "difference": 0
+  },
+  "balanced": true,
+  "periods": [
+    {
+      "period": "2020-12",
+      "debit": 24832.7,
+      "credit": 24832.7,
+      "net": 0,
+      "count": 6
+    },
+    {
+      "period": "2021-01",
+      "debit": 175721.23,
+      "credit": 175721.23,
+      "net": 0,
+      "count": 259
+    },
+    {
+      "period": "2021-02",
+      "debit": 419044.63,
+      "credit": 419044.63,
+      "net": 0,
+      "count": 357
+    },
+    {
+      "period": "2021-03",
+      "debit": 516406.8,
+      "credit": 516406.8,
+      "net": 0,
+      "count": 394
+    },
+    {
+      "period": "2021-04",
+      "debit": 330866.88,
+      "credit": 330866.88,
+      "net": 0,
+      "count": 413
+    },
+    {
+      "period": "2021-05",
+      "debit": 381830.82,
+      "credit": 381830.82,
+      "net": 0,
+      "count": 429
+    },
+    {
+      "period": "2021-06",
+      "debit": 749170.43,
+      "credit": 749170.43,
+      "net": 0,
+      "count": 458
+    },
+    {
+      "period": "2021-07",
+      "debit": 628017.1,
+      "credit": 628017.1,
+      "net": 0,
+      "count": 499
+    },
+    {
+      "period": "2021-08",
+      "debit": 512288.6,
+      "credit": 512288.6,
+      "net": 0,
+      "count": 505
+    },
+    {
+      "period": "2021-09",
+      "debit": 430778.54,
+      "credit": 430778.54,
+      "net": 0,
+      "count": 530
+    }
+  ],
+  "accounts": [
+    {
+      "account": "12000",
+      "description": "Accounts Receivable",
+      "debit": 1049440.34,
+      "credit": 944292.16,
+      "net": 105148.18,
+      "count": 119,
+      "periods": {
+        "2021-04": {
+          "debit": 86634.81,
+          "credit": 121341.28,
+          "net": -34706.47
+        },
+        "2021-05": {
+          "debit": 116524.45,
+          "credit": 98624.76,
+          "net": 17899.69
+        },
+        "2021-06": {
+          "debit": 128476.26,
+          "credit": 40076.05,
+          "net": 88400.21
+        },
+        "2021-07": {
+          "debit": 142080.6,
+          "credit": 214885.36,
+          "net": -72804.76
+        },
+        "2021-02": {
+          "debit": 77552.1,
+          "credit": 159196.45,
+          "net": -81644.35
+        },
+        "2021-08": {
+          "debit": 212542.14,
+          "credit": 71535.1,
+          "net": 141007.04
+        },
+        "2021-01": {
+          "debit": 77892.58,
+          "credit": 0,
+          "net": 77892.58
+        },
+        "2021-09": {
+          "debit": 134149.62,
+          "credit": 118575,
+          "net": 15574.62
+        },
+        "2021-03": {
+          "debit": 73587.78,
+          "credit": 120058.16,
+          "net": -46470.38
+        }
+      },
+      "category": "assets",
+      "fs_line": "other_current_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "10600",
+      "description": "TD Bank Current",
+      "debit": 998925.3,
+      "credit": 888733.18,
+      "net": 110192.12,
+      "count": 214,
+      "periods": {
+        "2021-01": {
+          "debit": 0,
+          "credit": 50591.61,
+          "net": -50591.61
+        },
+        "2021-03": {
+          "debit": 161960.66,
+          "credit": 171842,
+          "net": -9881.34
+        },
+        "2020-12": {
+          "debit": 0,
+          "credit": 1200,
+          "net": -1200
+        },
+        "2021-04": {
+          "debit": 121341.28,
+          "credit": 62282.22,
+          "net": 59059.06
+        },
+        "2021-05": {
+          "debit": 109024.76,
+          "credit": 32758.73,
+          "net": 76266.03
+        },
+        "2021-06": {
+          "debit": 37101,
+          "credit": 145655.12,
+          "net": -108554.12
+        },
+        "2021-07": {
+          "debit": 214314.56,
+          "credit": 124870.73,
+          "net": 89443.83
+        },
+        "2021-08": {
+          "debit": 70595.1,
+          "credit": 124515.61,
+          "net": -53920.51
+        },
+        "2021-02": {
+          "debit": 169789.45,
+          "credit": 115974.21,
+          "net": 53815.24
+        },
+        "2021-09": {
+          "debit": 114798.49,
+          "credit": 59042.95,
+          "net": 55755.54
+        }
+      },
+      "category": "assets",
+      "fs_line": "cash",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "21000",
+      "description": "Accounts Payable",
+      "debit": 339661.53,
+      "credit": 244478.14,
+      "net": 95183.39,
+      "count": 72,
+      "periods": {
+        "2020-12": {
+          "debit": 0,
+          "credit": 23632.7,
+          "net": -23632.7
+        },
+        "2021-01": {
+          "debit": 20627.48,
+          "credit": 9558.02,
+          "net": 11069.46
+        },
+        "2021-03": {
+          "debit": 29735.12,
+          "credit": 16703.4,
+          "net": 13031.72
+        },
+        "2021-04": {
+          "debit": 21671.62,
+          "credit": 7234.94,
+          "net": 14436.68
+        },
+        "2021-05": {
+          "debit": 1060,
+          "credit": 62385.63,
+          "net": -61325.63
+        },
+        "2021-06": {
+          "debit": 39958.12,
+          "credit": 84282.15,
+          "net": -44324.03
+        },
+        "2021-07": {
+          "debit": 9717,
+          "credit": 14356.72,
+          "net": -4639.72
+        },
+        "2021-08": {
+          "debit": 61797.88,
+          "credit": 10216.66,
+          "net": 51581.22
+        },
+        "2021-09": {
+          "debit": 47427.81,
+          "credit": 5514.92,
+          "net": 41912.89
+        },
+        "2021-02": {
+          "debit": 107666.5,
+          "credit": 10593,
+          "net": 97073.5
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "10700",
+      "description": "Payroll",
+      "debit": 243600,
+      "credit": 234163.58,
+      "net": 9436.42,
+      "count": 135,
+      "periods": {
+        "2021-03": {
+          "debit": 71000,
+          "credit": 23845.67,
+          "net": 47154.33
+        },
+        "2021-04": {
+          "debit": 22500,
+          "credit": 27568.3,
+          "net": -5068.3
+        },
+        "2021-05": {
+          "debit": 22600,
+          "credit": 27794.28,
+          "net": -5194.28
+        },
+        "2021-01": {
+          "debit": 21000,
+          "credit": 15950.32,
+          "net": 5049.68
+        },
+        "2021-06": {
+          "debit": 22600,
+          "credit": 27812.18,
+          "net": -5212.18
+        },
+        "2021-07": {
+          "debit": 22600,
+          "credit": 28420.63,
+          "net": -5820.63
+        },
+        "2021-08": {
+          "debit": 38700,
+          "credit": 29612.15,
+          "net": 9087.85
+        },
+        "2021-09": {
+          "debit": 22600,
+          "credit": 28747.79,
+          "net": -6147.79
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 24412.26,
+          "net": -24412.26
+        }
+      },
+      "category": "assets",
+      "fs_line": "cash",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "42200",
+      "description": "Sales: Hardware",
+      "debit": 0,
+      "credit": 446310.6,
+      "net": -446310.6,
+      "count": 42,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 4408.3,
+          "net": -4408.3
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 55880,
+          "net": -55880
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 49635,
+          "net": -49635
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 48910.2,
+          "net": -48910.2
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 13790,
+          "net": -13790
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 128660.6,
+          "net": -128660.6
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 82367.9,
+          "net": -82367.9
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 3753.6,
+          "net": -3753.6
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 58905,
+          "net": -58905
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "54100",
+      "description": "Wages & Salaries",
+      "debit": 303335.94,
+      "credit": 0,
+      "net": 303335.94,
+      "count": 111,
+      "periods": {
+        "2021-03": {
+          "debit": 30009.28,
+          "credit": 0,
+          "net": 30009.28
+        },
+        "2021-04": {
+          "debit": 35891.98,
+          "credit": 0,
+          "net": 35891.98
+        },
+        "2021-05": {
+          "debit": 35916.46,
+          "credit": 0,
+          "net": 35916.46
+        },
+        "2021-01": {
+          "debit": 24082.4,
+          "credit": 0,
+          "net": 24082.4
+        },
+        "2021-06": {
+          "debit": 35902.64,
+          "credit": 0,
+          "net": 35902.64
+        },
+        "2021-07": {
+          "debit": 37145.62,
+          "credit": 0,
+          "net": 37145.62
+        },
+        "2021-08": {
+          "debit": 37194.33,
+          "credit": 0,
+          "net": 37194.33
+        },
+        "2021-09": {
+          "debit": 37155.15,
+          "credit": 0,
+          "net": 37155.15
+        },
+        "2021-02": {
+          "debit": 30038.08,
+          "credit": 0,
+          "net": 30038.08
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "17400",
+      "description": "Machinery and Equipment",
+      "debit": 275003,
+      "credit": 0,
+      "net": 275003,
+      "count": 6,
+      "periods": {
+        "2021-06": {
+          "debit": 275003,
+          "credit": 0,
+          "net": 275003
+        }
+      },
+      "category": "assets",
+      "fs_line": "fixed_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "4444",
+      "description": "Other Income",
+      "debit": 0,
+      "credit": 275000,
+      "net": -275000,
+      "count": 3,
+      "periods": {
+        "2021-06": {
+          "debit": 0,
+          "credit": 275000,
+          "net": -275000
+        }
+      },
+      "category": "unclassified",
+      "fs_line": "unclassified",
+      "fs": "other"
+    },
+    {
+      "account": "15300",
+      "description": "Hardware",
+      "debit": 108988.72,
+      "credit": 95686.48,
+      "net": 13302.24,
+      "count": 69,
+      "periods": {
+        "2020-12": {
+          "debit": 22275,
+          "credit": 0,
+          "net": 22275
+        },
+        "2021-03": {
+          "debit": 1750,
+          "credit": 19472.35,
+          "net": -17722.35
+        },
+        "2021-04": {
+          "debit": 0.01,
+          "credit": 1060.78,
+          "net": -1060.77
+        },
+        "2021-05": {
+          "debit": 28274.75,
+          "credit": 8320.91,
+          "net": 19953.84
+        },
+        "2021-01": {
+          "debit": 2987,
+          "credit": 480.97,
+          "net": 2506.03
+        },
+        "2021-06": {
+          "debit": 45411.87,
+          "credit": 14452.35,
+          "net": 30959.52
+        },
+        "2021-07": {
+          "debit": 2594.31,
+          "credit": 9504.73,
+          "net": -6910.42
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 1271.58,
+          "net": -1271.58
+        },
+        "2021-08": {
+          "debit": 1809.45,
+          "credit": 27972.34,
+          "net": -26162.89
+        },
+        "2021-09": {
+          "debit": 3886.33,
+          "credit": 13150.47,
+          "net": -9264.14
+        }
+      },
+      "category": "assets",
+      "fs_line": "inventory",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "23100",
+      "description": "GST Charged on Sales",
+      "debit": 95754.5,
+      "credit": 51797.24,
+      "net": 43957.26,
+      "count": 71,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 4654.5,
+          "net": -4654.5
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 6906.3,
+          "net": -6906.3
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 7098.81,
+          "net": -7098.81
+        },
+        "2021-07": {
+          "debit": 95754.5,
+          "credit": 1583.76,
+          "net": 94170.74
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 4600.2,
+          "net": -4600.2
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 9205.19,
+          "net": -9205.19
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 7149.44,
+          "net": -7149.44
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 4267.84,
+          "net": -4267.84
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 6331.2,
+          "net": -6331.2
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "40300",
+      "description": "Engineering Consulting",
+      "debit": 0,
+      "credit": 120425.55,
+      "net": -120425.55,
+      "count": 12,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 40000,
+          "net": -40000
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 10000,
+          "net": -10000
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 10450,
+          "net": -10450
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 20216.67,
+          "net": -20216.67
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 4202.22,
+          "net": -4202.22
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 8000,
+          "net": -8000
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 2656.66,
+          "net": -2656.66
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 20000,
+          "net": -20000
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 4900,
+          "net": -4900
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "40200",
+      "description": "Drafting",
+      "debit": 0,
+      "credit": 99870,
+      "net": -99870,
+      "count": 12,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 10000,
+          "net": -10000
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 12000,
+          "net": -12000
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 16000,
+          "net": -16000
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 4950,
+          "net": -4950
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 24190,
+          "net": -24190
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 10000,
+          "net": -10000
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 1540,
+          "net": -1540
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 16190,
+          "net": -16190
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 5000,
+          "net": -5000
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "21900",
+      "description": "Federal Income Tax Payable",
+      "debit": 48894.42,
+      "credit": 50946.56,
+      "net": -2052.14,
+      "count": 129,
+      "periods": {
+        "2021-03": {
+          "debit": 31181.53,
+          "credit": 5478.24,
+          "net": 25703.29
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 5779.07,
+          "net": -5779.07
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 6132.62,
+          "net": -6132.62
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 4110.9,
+          "net": -4110.9
+        },
+        "2021-06": {
+          "debit": 17712.89,
+          "credit": 5801.2,
+          "net": 11911.69
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 5960.94,
+          "net": -5960.94
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 5980.25,
+          "net": -5980.25
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 5971.39,
+          "net": -5971.39
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 5731.95,
+          "net": -5731.95
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "50200",
+      "description": "Material: Hardware",
+      "debit": 95128.99,
+      "credit": 0.25,
+      "net": 95128.74,
+      "count": 48,
+      "periods": {
+        "2021-04": {
+          "debit": 1060.78,
+          "credit": 0.01,
+          "net": 1060.77
+        },
+        "2021-05": {
+          "debit": 8320.91,
+          "credit": 0,
+          "net": 8320.91
+        },
+        "2021-06": {
+          "debit": 14452.35,
+          "credit": 0,
+          "net": 14452.35
+        },
+        "2021-07": {
+          "debit": 9504.73,
+          "credit": 0.11,
+          "net": 9504.62
+        },
+        "2021-02": {
+          "debit": 1271.58,
+          "credit": 0,
+          "net": 1271.58
+        },
+        "2021-08": {
+          "debit": 27972.34,
+          "credit": 0.13,
+          "net": 27972.21
+        },
+        "2021-09": {
+          "debit": 12693.12,
+          "credit": 0,
+          "net": 12693.12
+        },
+        "2021-01": {
+          "debit": 480.97,
+          "credit": 0,
+          "net": 480.97
+        },
+        "2021-03": {
+          "debit": 19372.21,
+          "credit": 0,
+          "net": 19372.21
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "15700",
+      "description": "Roofing Material",
+      "debit": 50039.25,
+      "credit": 38575.2,
+      "net": 11464.05,
+      "count": 15,
+      "periods": {
+        "2021-04": {
+          "debit": 6330.76,
+          "credit": 0,
+          "net": 6330.76
+        },
+        "2021-05": {
+          "debit": 16692,
+          "credit": 1328.95,
+          "net": 15363.05
+        },
+        "2021-06": {
+          "debit": 21400,
+          "credit": 2990.14,
+          "net": 18409.86
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 9699.4,
+          "net": -9699.4
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 166.12,
+          "net": -166.12
+        },
+        "2021-08": {
+          "debit": 608.89,
+          "credit": 8317.89,
+          "net": -7709
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 8597.34,
+          "net": -8597.34
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 6644.76,
+          "net": -6644.76
+        },
+        "2021-03": {
+          "debit": 5007.6,
+          "credit": 830.6,
+          "net": 4177
+        }
+      },
+      "category": "assets",
+      "fs_line": "inventory",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "40400",
+      "description": "Estimating Consulting",
+      "debit": 0,
+      "credit": 87490,
+      "net": -87490,
+      "count": 9,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 10000,
+          "net": -10000
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 5000,
+          "net": -5000
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 3990,
+          "net": -3990
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 26000,
+          "net": -26000
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 4500,
+          "net": -4500
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 23000,
+          "net": -23000
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 1000,
+          "net": -1000
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 10000,
+          "net": -10000
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 4000,
+          "net": -4000
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "40800",
+      "description": "Surveying",
+      "debit": 0,
+      "credit": 86631.99,
+      "net": -86631.99,
+      "count": 13,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 12000,
+          "net": -12000
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 4000,
+          "net": -4000
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 8500,
+          "net": -8500
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 6500,
+          "net": -6500
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 1256.33,
+          "net": -1256.33
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 5500,
+          "net": -5500
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 11375.66,
+          "net": -11375.66
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 10000,
+          "net": -10000
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 27500,
+          "net": -27500
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "21080",
+      "description": "Mastercard Payable",
+      "debit": 24075,
+      "credit": 53089.2,
+      "net": -29014.2,
+      "count": 4,
+      "periods": {
+        "2021-06": {
+          "debit": 24075,
+          "credit": 0,
+          "net": 24075
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 29014.2,
+          "net": -29014.2
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 24075,
+          "net": -24075
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "15400",
+      "description": "Lumber",
+      "debit": 45781.84,
+      "credit": 27777.12,
+      "net": 18004.72,
+      "count": 32,
+      "periods": {
+        "2021-03": {
+          "debit": 8000,
+          "credit": 3690.45,
+          "net": 4309.55
+        },
+        "2021-04": {
+          "debit": 466.52,
+          "credit": 1519.55,
+          "net": -1053.03
+        },
+        "2021-05": {
+          "debit": 7276,
+          "credit": 653.1,
+          "net": 6622.9
+        },
+        "2021-06": {
+          "debit": 12929,
+          "credit": 7920.7,
+          "net": 5008.3
+        },
+        "2021-07": {
+          "debit": 3206.79,
+          "credit": 2218.6,
+          "net": 988.19
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 4971.38,
+          "net": -4971.38
+        },
+        "2021-08": {
+          "debit": 4254.9,
+          "credit": 4797.52,
+          "net": -542.62
+        },
+        "2021-09": {
+          "debit": 9648.63,
+          "credit": 1800.02,
+          "net": 7848.61
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 205.8,
+          "net": -205.8
+        }
+      },
+      "category": "assets",
+      "fs_line": "inventory",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "23150",
+      "description": "GST Paid on Purchases",
+      "debit": 19416.8,
+      "credit": 52393.16,
+      "net": -32976.36,
+      "count": 115,
+      "periods": {
+        "2020-12": {
+          "debit": 1337.7,
+          "credit": 0,
+          "net": 1337.7
+        },
+        "2021-03": {
+          "debit": 1637.32,
+          "credit": 0,
+          "net": 1637.32
+        },
+        "2021-04": {
+          "debit": 1279.22,
+          "credit": 0,
+          "net": 1279.22
+        },
+        "2021-01": {
+          "debit": 941.74,
+          "credit": 0,
+          "net": 941.74
+        },
+        "2021-05": {
+          "debit": 3826.64,
+          "credit": 0,
+          "net": 3826.64
+        },
+        "2021-06": {
+          "debit": 5004.48,
+          "credit": 0,
+          "net": 5004.48
+        },
+        "2021-07": {
+          "debit": 1725.15,
+          "credit": 52393.16,
+          "net": -50668.01
+        },
+        "2021-08": {
+          "debit": 1866.28,
+          "credit": 0,
+          "net": 1866.28
+        },
+        "2021-09": {
+          "debit": 1365.14,
+          "credit": 0,
+          "net": 1365.14
+        },
+        "2021-02": {
+          "debit": 433.13,
+          "credit": 0,
+          "net": 433.13
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "23000",
+      "description": "PST Payable",
+      "debit": 32734.38,
+      "credit": 38039.57,
+      "net": -5305.19,
+      "count": 47,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 390.26,
+          "net": -390.26
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 5113.15,
+          "net": -5113.15
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 4123.95,
+          "net": -4123.95
+        },
+        "2021-07": {
+          "debit": 32734.38,
+          "credit": 4960.87,
+          "net": 27773.51
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 2111.9,
+          "net": -2111.9
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 10327.5,
+          "net": -10327.5
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 5663.72,
+          "net": -5663.72
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 954.14,
+          "net": -954.14
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 4394.08,
+          "net": -4394.08
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "42300",
+      "description": "Sales: Lumber",
+      "debit": 0,
+      "credit": 65923.49,
+      "net": -65923.49,
+      "count": 19,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 3199.25,
+          "net": -3199.25
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 1960,
+          "net": -1960
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 16510,
+          "net": -16510
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 6837.5,
+          "net": -6837.5
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 11325,
+          "net": -11325
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 11801.5,
+          "net": -11801.5
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 5795.74,
+          "net": -5795.74
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 777,
+          "net": -777
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 7717.5,
+          "net": -7717.5
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "56100",
+      "description": "Accounting & Legal",
+      "debit": 48958.69,
+      "credit": 0,
+      "net": 48958.69,
+      "count": 35,
+      "periods": {
+        "2021-03": {
+          "debit": 5504.61,
+          "credit": 0,
+          "net": 5504.61
+        },
+        "2021-01": {
+          "debit": 1725.38,
+          "credit": 0,
+          "net": 1725.38
+        },
+        "2021-04": {
+          "debit": 5076,
+          "credit": 0,
+          "net": 5076
+        },
+        "2021-05": {
+          "debit": 5184.06,
+          "credit": 0,
+          "net": 5184.06
+        },
+        "2021-06": {
+          "debit": 5169.31,
+          "credit": 0,
+          "net": 5169.31
+        },
+        "2021-07": {
+          "debit": 5825.54,
+          "credit": 0,
+          "net": 5825.54
+        },
+        "2021-08": {
+          "debit": 9436.25,
+          "credit": 0,
+          "net": 9436.25
+        },
+        "2021-09": {
+          "debit": 6098.5,
+          "credit": 0,
+          "net": 6098.5
+        },
+        "2021-02": {
+          "debit": 4939.04,
+          "credit": 0,
+          "net": 4939.04
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "21850",
+      "description": "CPP Payable",
+      "debit": 21487.5,
+      "credit": 23489.28,
+      "net": -2001.78,
+      "count": 96,
+      "periods": {
+        "2021-03": {
+          "debit": 13321.42,
+          "credit": 2603.44,
+          "net": 10717.98
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 2679.8,
+          "net": -2679.8
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 2798.26,
+          "net": -2798.26
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 1661.06,
+          "net": -1661.06
+        },
+        "2021-06": {
+          "debit": 8166.08,
+          "credit": 2688.02,
+          "net": 5478.06
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 2840.42,
+          "net": -2840.42
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 2840.42,
+          "net": -2840.42
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 2840.42,
+          "net": -2840.42
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 2537.44,
+          "net": -2537.44
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "42400",
+      "description": "Sales: Roofing",
+      "debit": 0,
+      "credit": 40980,
+      "net": -40980,
+      "count": 8,
+      "periods": {
+        "2021-05": {
+          "debit": 0,
+          "credit": 1720,
+          "net": -1720
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 3870,
+          "net": -3870
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 12600,
+          "net": -12600
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 215,
+          "net": -215
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 10750,
+          "net": -10750
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 2150,
+          "net": -2150
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 8600,
+          "net": -8600
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 1075,
+          "net": -1075
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "42100",
+      "description": "Sales: Drywall",
+      "debit": 0,
+      "credit": 38873.4,
+      "net": -38873.4,
+      "count": 15,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 1272.5,
+          "net": -1272.5
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 23840,
+          "net": -23840
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 283.5,
+          "net": -283.5
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 2081.6,
+          "net": -2081.6
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 4500,
+          "net": -4500
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 1488.8,
+          "net": -1488.8
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 1834.5,
+          "net": -1834.5
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 3572.5,
+          "net": -3572.5
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "40900",
+      "description": "Other Services",
+      "debit": 0,
+      "credit": 34860,
+      "net": -34860,
+      "count": 6,
+      "periods": {
+        "2021-05": {
+          "debit": 0,
+          "credit": 560,
+          "net": -560
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 9000,
+          "net": -9000
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 7000,
+          "net": -7000
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 5800,
+          "net": -5800
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 10000,
+          "net": -10000
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "22200",
+      "description": "RRSP Payable",
+      "debit": 15649.6,
+      "credit": 16860.25,
+      "net": -1210.65,
+      "count": 129,
+      "periods": {
+        "2021-03": {
+          "debit": 9650.65,
+          "credit": 1704.85,
+          "net": 7945.8
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 1999.65,
+          "net": -1999.65
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 1999.65,
+          "net": -1999.65
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 1178,
+          "net": -1178
+        },
+        "2021-06": {
+          "debit": 5998.95,
+          "credit": 1999.65,
+          "net": 3999.3
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 2091.2,
+          "net": -2091.2
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 2091.2,
+          "net": -2091.2
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 2091.2,
+          "net": -2091.2
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 1704.85,
+          "net": -1704.85
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "50400",
+      "description": "Material: Roofing",
+      "debit": 31647.06,
+      "credit": 0.06,
+      "net": 31647,
+      "count": 9,
+      "periods": {
+        "2021-05": {
+          "debit": 1328.95,
+          "credit": 0,
+          "net": 1328.95
+        },
+        "2021-06": {
+          "debit": 2990.14,
+          "credit": 0,
+          "net": 2990.14
+        },
+        "2021-07": {
+          "debit": 9699.4,
+          "credit": 0,
+          "net": 9699.4
+        },
+        "2021-02": {
+          "debit": 166.12,
+          "credit": 0,
+          "net": 166.12
+        },
+        "2021-08": {
+          "debit": 8317.89,
+          "credit": 0.06,
+          "net": 8317.83
+        },
+        "2021-09": {
+          "debit": 1669.2,
+          "credit": 0,
+          "net": 1669.2
+        },
+        "2021-01": {
+          "debit": 6644.76,
+          "credit": 0,
+          "net": 6644.76
+        },
+        "2021-03": {
+          "debit": 830.6,
+          "credit": 0,
+          "net": 830.6
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "21800",
+      "description": "EI Payable",
+      "debit": 14104.7,
+      "credit": 15122.56,
+      "net": -1017.86,
+      "count": 129,
+      "periods": {
+        "2021-03": {
+          "debit": 8732.57,
+          "credit": 1589.19,
+          "net": 7143.38
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 1811,
+          "net": -1811
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 1746.87,
+          "net": -1746.87
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 1103.55,
+          "net": -1103.55
+        },
+        "2021-06": {
+          "debit": 5372.13,
+          "credit": 1814.26,
+          "net": 3557.87
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 1894.67,
+          "net": -1894.67
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 1873.59,
+          "net": -1873.59
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 1861.76,
+          "net": -1861.76
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 1427.67,
+          "net": -1427.67
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "54950",
+      "description": "Subcontractors",
+      "debit": 28445.04,
+      "credit": 0,
+      "net": 28445.04,
+      "count": 10,
+      "periods": {
+        "2021-05": {
+          "debit": 6075,
+          "credit": 0,
+          "net": 6075
+        },
+        "2021-07": {
+          "debit": 13370.04,
+          "credit": 0,
+          "net": 13370.04
+        },
+        "2021-01": {
+          "debit": 6000,
+          "credit": 0,
+          "net": 6000
+        },
+        "2021-08": {
+          "debit": 2000,
+          "credit": 0,
+          "net": 2000
+        },
+        "2021-03": {
+          "debit": 1000,
+          "credit": 0,
+          "net": 1000
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "50300",
+      "description": "Material: Lumber",
+      "debit": 27777.12,
+      "credit": 0,
+      "net": 27777.12,
+      "count": 19,
+      "periods": {
+        "2021-04": {
+          "debit": 1519.55,
+          "credit": 0,
+          "net": 1519.55
+        },
+        "2021-05": {
+          "debit": 653.1,
+          "credit": 0,
+          "net": 653.1
+        },
+        "2021-06": {
+          "debit": 7920.7,
+          "credit": 0,
+          "net": 7920.7
+        },
+        "2021-07": {
+          "debit": 2218.6,
+          "credit": 0,
+          "net": 2218.6
+        },
+        "2021-02": {
+          "debit": 4971.38,
+          "credit": 0,
+          "net": 4971.38
+        },
+        "2021-08": {
+          "debit": 4797.52,
+          "credit": 0,
+          "net": 4797.52
+        },
+        "2021-09": {
+          "debit": 1800.02,
+          "credit": 0,
+          "net": 1800.02
+        },
+        "2021-01": {
+          "debit": 205.8,
+          "credit": 0,
+          "net": 205.8
+        },
+        "2021-03": {
+          "debit": 3690.45,
+          "credit": 0,
+          "net": 3690.45
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "57650",
+      "description": "Repair & Maintenance",
+      "debit": 27454.8,
+      "credit": 0,
+      "net": 27454.8,
+      "count": 26,
+      "periods": {
+        "2021-03": {
+          "debit": 1552.5,
+          "credit": 0,
+          "net": 1552.5
+        },
+        "2021-04": {
+          "debit": 2911.94,
+          "credit": 0,
+          "net": 2911.94
+        },
+        "2021-01": {
+          "debit": 1070,
+          "credit": 0,
+          "net": 1070
+        },
+        "2021-05": {
+          "debit": 3034.91,
+          "credit": 0,
+          "net": 3034.91
+        },
+        "2021-06": {
+          "debit": 3335.83,
+          "credit": 0,
+          "net": 3335.83
+        },
+        "2021-07": {
+          "debit": 3264.15,
+          "credit": 0,
+          "net": 3264.15
+        },
+        "2021-08": {
+          "debit": 5927.13,
+          "credit": 0,
+          "net": 5927.13
+        },
+        "2021-09": {
+          "debit": 3265.04,
+          "credit": 0,
+          "net": 3265.04
+        },
+        "2021-02": {
+          "debit": 3093.3,
+          "credit": 0,
+          "net": 3093.3
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "56600",
+      "description": "Amortization Expense",
+      "debit": 24784.58,
+      "credit": 0,
+      "net": 24784.58,
+      "count": 9,
+      "periods": {
+        "2021-03": {
+          "debit": 2691.92,
+          "credit": 0,
+          "net": 2691.92
+        },
+        "2021-04": {
+          "debit": 2691.92,
+          "credit": 0,
+          "net": 2691.92
+        },
+        "2021-05": {
+          "debit": 2803.38,
+          "credit": 0,
+          "net": 2803.38
+        },
+        "2021-06": {
+          "debit": 2803.38,
+          "credit": 0,
+          "net": 2803.38
+        },
+        "2021-01": {
+          "debit": 2691.92,
+          "credit": 0,
+          "net": 2691.92
+        },
+        "2021-07": {
+          "debit": 2803.38,
+          "credit": 0,
+          "net": 2803.38
+        },
+        "2021-08": {
+          "debit": 2803.38,
+          "credit": 0,
+          "net": 2803.38
+        },
+        "2021-09": {
+          "debit": 2803.38,
+          "credit": 0,
+          "net": 2803.38
+        },
+        "2021-02": {
+          "debit": 2691.92,
+          "credit": 0,
+          "net": 2691.92
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "18550",
+      "description": "Accum Amort: Building",
+      "debit": 0,
+      "credit": 22500,
+      "net": -22500,
+      "count": 9,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 2500,
+          "net": -2500
+        }
+      },
+      "category": "assets",
+      "fs_line": "fixed_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "57900",
+      "description": "Utilities",
+      "debit": 22220.31,
+      "credit": 0,
+      "net": 22220.31,
+      "count": 27,
+      "periods": {
+        "2021-04": {
+          "debit": 2780.6,
+          "credit": 0,
+          "net": 2780.6
+        },
+        "2021-01": {
+          "debit": 1250,
+          "credit": 0,
+          "net": 1250
+        },
+        "2021-05": {
+          "debit": 1396.78,
+          "credit": 0,
+          "net": 1396.78
+        },
+        "2021-06": {
+          "debit": 1270.5,
+          "credit": 0,
+          "net": 1270.5
+        },
+        "2021-07": {
+          "debit": 1896,
+          "credit": 0,
+          "net": 1896
+        },
+        "2021-08": {
+          "debit": 5666.34,
+          "credit": 0,
+          "net": 5666.34
+        },
+        "2021-09": {
+          "debit": 1970.87,
+          "credit": 0,
+          "net": 1970.87
+        },
+        "2021-02": {
+          "debit": 1000.1,
+          "credit": 0,
+          "net": 1000.1
+        },
+        "2021-03": {
+          "debit": 4989.12,
+          "credit": 0,
+          "net": 4989.12
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "21700",
+      "description": "Vacation payable",
+      "debit": 7640.69,
+      "credit": 11862.95,
+      "net": -4222.26,
+      "count": 127,
+      "periods": {
+        "2021-03": {
+          "debit": 856.8,
+          "credit": 1134.58,
+          "net": -277.78
+        },
+        "2021-04": {
+          "debit": 398.46,
+          "credit": 1461.38,
+          "net": -1062.92
+        },
+        "2021-05": {
+          "debit": 999.46,
+          "credit": 1474.82,
+          "net": -475.36
+        },
+        "2021-01": {
+          "debit": 454.4,
+          "credit": 766.8,
+          "net": -312.4
+        },
+        "2021-06": {
+          "debit": 641.28,
+          "credit": 1448.42,
+          "net": -807.14
+        },
+        "2021-07": {
+          "debit": 471.34,
+          "credit": 1521.98,
+          "net": -1050.64
+        },
+        "2021-08": {
+          "debit": 1592.18,
+          "credit": 1494.77,
+          "net": 97.41
+        },
+        "2021-09": {
+          "debit": 698.77,
+          "credit": 1445.62,
+          "net": -746.85
+        },
+        "2021-02": {
+          "debit": 1528,
+          "credit": 1114.58,
+          "net": 413.42
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "21930",
+      "description": "Quebec Income Tax Payable",
+      "debit": 9364.88,
+      "credit": 8800.89,
+      "net": 563.99,
+      "count": 26,
+      "periods": {
+        "2021-03": {
+          "debit": 6009.71,
+          "credit": 702.14,
+          "net": 5307.57
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 1118.39,
+          "net": -1118.39
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 1118.39,
+          "net": -1118.39
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 702.14,
+          "net": -702.14
+        },
+        "2021-06": {
+          "debit": 3355.17,
+          "credit": 1118.39,
+          "net": 2236.78
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 1118.39,
+          "net": -1118.39
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 1113.1,
+          "net": -1113.1
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 1107.81,
+          "net": -1107.81
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 702.14,
+          "net": -702.14
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "57800",
+      "description": "Bell",
+      "debit": 16849.34,
+      "credit": 0,
+      "net": 16849.34,
+      "count": 27,
+      "periods": {
+        "2021-01": {
+          "debit": 826.33,
+          "credit": 0,
+          "net": 826.33
+        },
+        "2021-04": {
+          "debit": 1300,
+          "credit": 0,
+          "net": 1300
+        },
+        "2021-05": {
+          "debit": 1500.06,
+          "credit": 0,
+          "net": 1500.06
+        },
+        "2021-06": {
+          "debit": 1355,
+          "credit": 0,
+          "net": 1355
+        },
+        "2021-07": {
+          "debit": 1789.08,
+          "credit": 0,
+          "net": 1789.08
+        },
+        "2021-08": {
+          "debit": 3960.53,
+          "credit": 0,
+          "net": 3960.53
+        },
+        "2021-09": {
+          "debit": 1866.34,
+          "credit": 0,
+          "net": 1866.34
+        },
+        "2021-02": {
+          "debit": 1296,
+          "credit": 0,
+          "net": 1296
+        },
+        "2021-03": {
+          "debit": 2956,
+          "credit": 0,
+          "net": 2956
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "57600",
+      "description": "Rent",
+      "debit": 15515,
+      "credit": 0,
+      "net": 15515,
+      "count": 9,
+      "periods": {
+        "2021-01": {
+          "debit": 1819,
+          "credit": 0,
+          "net": 1819
+        },
+        "2021-04": {
+          "debit": 1712,
+          "credit": 0,
+          "net": 1712
+        },
+        "2021-05": {
+          "debit": 1712,
+          "credit": 0,
+          "net": 1712
+        },
+        "2021-06": {
+          "debit": 1712,
+          "credit": 0,
+          "net": 1712
+        },
+        "2021-07": {
+          "debit": 1712,
+          "credit": 0,
+          "net": 1712
+        },
+        "2021-08": {
+          "debit": 1712,
+          "credit": 0,
+          "net": 1712
+        },
+        "2021-09": {
+          "debit": 1712,
+          "credit": 0,
+          "net": 1712
+        },
+        "2021-02": {
+          "debit": 1712,
+          "credit": 0,
+          "net": 1712
+        },
+        "2021-03": {
+          "debit": 1712,
+          "credit": 0,
+          "net": 1712
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "54900",
+      "description": "Medical - Employers Share",
+      "debit": 13629.02,
+      "credit": 0,
+      "net": 13629.02,
+      "count": 117,
+      "periods": {
+        "2021-03": {
+          "debit": 495,
+          "credit": 0,
+          "net": 495
+        },
+        "2021-04": {
+          "debit": 3714.62,
+          "credit": 0,
+          "net": 3714.62
+        },
+        "2021-05": {
+          "debit": 585,
+          "credit": 0,
+          "net": 585
+        },
+        "2021-01": {
+          "debit": 360,
+          "credit": 0,
+          "net": 360
+        },
+        "2021-06": {
+          "debit": 585,
+          "credit": 0,
+          "net": 585
+        },
+        "2021-07": {
+          "debit": 6134.4,
+          "credit": 0,
+          "net": 6134.4
+        },
+        "2021-08": {
+          "debit": 630,
+          "credit": 0,
+          "net": 630
+        },
+        "2021-09": {
+          "debit": 630,
+          "credit": 0,
+          "net": 630
+        },
+        "2021-02": {
+          "debit": 495,
+          "credit": 0,
+          "net": 495
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "21870",
+      "description": "QPP Payable",
+      "debit": 6372,
+      "credit": 6110.52,
+      "net": 261.48,
+      "count": 26,
+      "periods": {
+        "2021-03": {
+          "debit": 4002.9,
+          "credit": 457.44,
+          "net": 3545.46
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 789.7,
+          "net": -789.7
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 789.7,
+          "net": -789.7
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 457.44,
+          "net": -457.44
+        },
+        "2021-06": {
+          "debit": 2369.1,
+          "credit": 789.7,
+          "net": 1579.4
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 789.7,
+          "net": -789.7
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 789.7,
+          "net": -789.7
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 789.7,
+          "net": -789.7
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 457.44,
+          "net": -457.44
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "15200",
+      "description": "Drywall",
+      "debit": 6947.64,
+      "credit": 5108.33,
+      "net": 1839.31,
+      "count": 25,
+      "periods": {
+        "2021-04": {
+          "debit": 1591.09,
+          "credit": 152.89,
+          "net": 1438.2
+        },
+        "2021-05": {
+          "debit": 642,
+          "credit": 1159.11,
+          "net": -517.11
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 145.31,
+          "net": -145.31
+        },
+        "2021-07": {
+          "debit": 517.88,
+          "credit": 1134.95,
+          "net": -617.07
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 355.2,
+          "net": -355.2
+        },
+        "2021-08": {
+          "debit": 918.07,
+          "credit": 780.67,
+          "net": 137.4
+        },
+        "2021-09": {
+          "debit": 3278.6,
+          "credit": 433.37,
+          "net": 2845.23
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 946.83,
+          "net": -946.83
+        }
+      },
+      "category": "assets",
+      "fs_line": "inventory",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "54300",
+      "description": "CPP Expense",
+      "debit": 11744.64,
+      "credit": 0,
+      "net": 11744.64,
+      "count": 94,
+      "periods": {
+        "2021-03": {
+          "debit": 1301.72,
+          "credit": 0,
+          "net": 1301.72
+        },
+        "2021-04": {
+          "debit": 1339.9,
+          "credit": 0,
+          "net": 1339.9
+        },
+        "2021-05": {
+          "debit": 1399.13,
+          "credit": 0,
+          "net": 1399.13
+        },
+        "2021-01": {
+          "debit": 830.53,
+          "credit": 0,
+          "net": 830.53
+        },
+        "2021-06": {
+          "debit": 1344.01,
+          "credit": 0,
+          "net": 1344.01
+        },
+        "2021-07": {
+          "debit": 1420.21,
+          "credit": 0,
+          "net": 1420.21
+        },
+        "2021-08": {
+          "debit": 1420.21,
+          "credit": 0,
+          "net": 1420.21
+        },
+        "2021-09": {
+          "debit": 1420.21,
+          "credit": 0,
+          "net": 1420.21
+        },
+        "2021-02": {
+          "debit": 1268.72,
+          "credit": 0,
+          "net": 1268.72
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "22000",
+      "description": "WCB Payable",
+      "debit": 5436.67,
+      "credit": 5782.45,
+      "net": -345.78,
+      "count": 101,
+      "periods": {
+        "2021-03": {
+          "debit": 3418.97,
+          "credit": 606.98,
+          "net": 2811.99
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 688.68,
+          "net": -688.68
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 687.28,
+          "net": -687.28
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 474.68,
+          "net": -474.68
+        },
+        "2021-06": {
+          "debit": 2017.7,
+          "credit": 641.74,
+          "net": 1375.96
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 676.14,
+          "net": -676.14
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 693.74,
+          "net": -693.74
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 687.15,
+          "net": -687.15
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 626.06,
+          "net": -626.06
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "10870",
+      "description": "American Express",
+      "debit": 10374,
+      "credit": 0,
+      "net": 10374,
+      "count": 2,
+      "periods": {
+        "2021-02": {
+          "debit": 5434,
+          "credit": 0,
+          "net": 5434
+        },
+        "2021-09": {
+          "debit": 4940,
+          "credit": 0,
+          "net": 4940
+        }
+      },
+      "category": "assets",
+      "fs_line": "cash",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "54200",
+      "description": "EI Expense",
+      "debit": 8821.52,
+      "credit": 0,
+      "net": 8821.52,
+      "count": 127,
+      "periods": {
+        "2021-03": {
+          "debit": 927.03,
+          "credit": 0,
+          "net": 927.03
+        },
+        "2021-04": {
+          "debit": 1056.42,
+          "credit": 0,
+          "net": 1056.42
+        },
+        "2021-05": {
+          "debit": 1019.01,
+          "credit": 0,
+          "net": 1019.01
+        },
+        "2021-01": {
+          "debit": 643.74,
+          "credit": 0,
+          "net": 643.74
+        },
+        "2021-06": {
+          "debit": 1058.32,
+          "credit": 0,
+          "net": 1058.32
+        },
+        "2021-07": {
+          "debit": 1105.23,
+          "credit": 0,
+          "net": 1105.23
+        },
+        "2021-08": {
+          "debit": 1092.93,
+          "credit": 0,
+          "net": 1092.93
+        },
+        "2021-09": {
+          "debit": 1086.03,
+          "credit": 0,
+          "net": 1086.03
+        },
+        "2021-02": {
+          "debit": 832.81,
+          "credit": 0,
+          "net": 832.81
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "10670",
+      "description": "TD Bank: US Dollar",
+      "debit": 7799.88,
+      "credit": 0,
+      "net": 7799.88,
+      "count": 2,
+      "periods": {
+        "2021-06": {
+          "debit": 4099.88,
+          "credit": 0,
+          "net": 4099.88
+        },
+        "2021-09": {
+          "debit": 3700,
+          "credit": 0,
+          "net": 3700
+        }
+      },
+      "category": "assets",
+      "fs_line": "cash",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "21050",
+      "description": "AMEX Payable",
+      "debit": 0,
+      "credit": 6391.91,
+      "net": -6391.91,
+      "count": 1,
+      "periods": {
+        "2021-07": {
+          "debit": 0,
+          "credit": 6391.91,
+          "net": -6391.91
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "21100",
+      "description": "Visa Payable",
+      "debit": 1610.42,
+      "credit": 4651.47,
+      "net": -3041.05,
+      "count": 3,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 1596.29,
+          "net": -1596.29
+        },
+        "2021-06": {
+          "debit": 1610.42,
+          "credit": 0,
+          "net": 1610.42
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 3055.18,
+          "net": -3055.18
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accounts_payable",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "51600",
+      "description": "Equipment Rental",
+      "debit": 6211.35,
+      "credit": 0,
+      "net": 6211.35,
+      "count": 1,
+      "periods": {
+        "2021-09": {
+          "debit": 6211.35,
+          "credit": 0,
+          "net": 6211.35
+        }
+      },
+      "category": "payroll",
+      "fs_line": "payroll",
+      "fs": "pl"
+    },
+    {
+      "account": "22100",
+      "description": "QHSF Payable",
+      "debit": 2925.43,
+      "credit": 2925.43,
+      "net": 0,
+      "count": 26,
+      "periods": {
+        "2021-03": {
+          "debit": 1831.45,
+          "credit": 208.32,
+          "net": 1623.13
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 364.66,
+          "net": -364.66
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 364.66,
+          "net": -364.66
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 208.32,
+          "net": -208.32
+        },
+        "2021-06": {
+          "debit": 1093.98,
+          "credit": 364.66,
+          "net": 729.32
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 364.66,
+          "net": -364.66
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 439.65,
+          "net": -439.65
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 402.18,
+          "net": -402.18
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 208.32,
+          "net": -208.32
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "54500",
+      "description": "WCB Expense",
+      "debit": 5782.45,
+      "credit": 0,
+      "net": 5782.45,
+      "count": 99,
+      "periods": {
+        "2021-03": {
+          "debit": 606.98,
+          "credit": 0,
+          "net": 606.98
+        },
+        "2021-04": {
+          "debit": 688.68,
+          "credit": 0,
+          "net": 688.68
+        },
+        "2021-05": {
+          "debit": 687.28,
+          "credit": 0,
+          "net": 687.28
+        },
+        "2021-01": {
+          "debit": 474.68,
+          "credit": 0,
+          "net": 474.68
+        },
+        "2021-06": {
+          "debit": 641.74,
+          "credit": 0,
+          "net": 641.74
+        },
+        "2021-07": {
+          "debit": 676.14,
+          "credit": 0,
+          "net": 676.14
+        },
+        "2021-08": {
+          "debit": 693.74,
+          "credit": 0,
+          "net": 693.74
+        },
+        "2021-09": {
+          "debit": 687.15,
+          "credit": 0,
+          "net": 687.15
+        },
+        "2021-02": {
+          "debit": 626.06,
+          "credit": 0,
+          "net": 626.06
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "50100",
+      "description": "Material: Drywall",
+      "debit": 5108.33,
+      "credit": 0.01,
+      "net": 5108.32,
+      "count": 17,
+      "periods": {
+        "2021-04": {
+          "debit": 152.89,
+          "credit": 0,
+          "net": 152.89
+        },
+        "2021-05": {
+          "debit": 1159.11,
+          "credit": 0,
+          "net": 1159.11
+        },
+        "2021-06": {
+          "debit": 145.31,
+          "credit": 0,
+          "net": 145.31
+        },
+        "2021-07": {
+          "debit": 1134.95,
+          "credit": 0,
+          "net": 1134.95
+        },
+        "2021-02": {
+          "debit": 355.2,
+          "credit": 0,
+          "net": 355.2
+        },
+        "2021-08": {
+          "debit": 780.67,
+          "credit": 0,
+          "net": 780.67
+        },
+        "2021-09": {
+          "debit": 433.37,
+          "credit": 0.01,
+          "net": 433.36
+        },
+        "2021-03": {
+          "debit": 946.83,
+          "credit": 0,
+          "net": 946.83
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "22450",
+      "description": "Medical Payable - Employers Share",
+      "debit": 0,
+      "credit": 4995,
+      "net": -4995,
+      "count": 111,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 495,
+          "net": -495
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 585,
+          "net": -585
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 585,
+          "net": -585
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 360,
+          "net": -360
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 585,
+          "net": -585
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 630,
+          "net": -630
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 630,
+          "net": -630
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 630,
+          "net": -630
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 495,
+          "net": -495
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "18200",
+      "description": "Vehicles",
+      "debit": 4708,
+      "credit": 0,
+      "net": 4708,
+      "count": 1,
+      "periods": {
+        "2021-04": {
+          "debit": 4708,
+          "credit": 0,
+          "net": 4708
+        }
+      },
+      "category": "assets",
+      "fs_line": "fixed_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "22250",
+      "description": "RRSP - Employers Share",
+      "debit": 2146,
+      "credit": 2287,
+      "net": -141,
+      "count": 113,
+      "periods": {
+        "2021-03": {
+          "debit": 1336,
+          "credit": 223,
+          "net": 1113
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 270,
+          "net": -270
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 270,
+          "net": -270
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 155,
+          "net": -155
+        },
+        "2021-06": {
+          "debit": 810,
+          "credit": 270,
+          "net": 540
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 292,
+          "net": -292
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 292,
+          "net": -292
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 292,
+          "net": -292
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 223,
+          "net": -223
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "22400",
+      "description": "Medical Payable",
+      "debit": 1254.8,
+      "credit": 2543.4,
+      "net": -1288.6,
+      "count": 128,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 264.6,
+          "net": -264.6
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 294.6,
+          "net": -294.6
+        },
+        "2021-01": {
+          "debit": 1254.8,
+          "credit": 171.6,
+          "net": 1083.2
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 294.6,
+          "net": -294.6
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 294.6,
+          "net": -294.6
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 319.6,
+          "net": -319.6
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 319.6,
+          "net": -319.6
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 319.6,
+          "net": -319.6
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 264.6,
+          "net": -264.6
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "44100",
+      "description": "Freight Revenue",
+      "debit": 0,
+      "credit": 3686,
+      "net": -3686,
+      "count": 12,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 710,
+          "net": -710
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 145,
+          "net": -145
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 75,
+          "net": -75
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 440,
+          "net": -440
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 340,
+          "net": -340
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 360,
+          "net": -360
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 766,
+          "net": -766
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 500,
+          "net": -500
+        },
+        "2021-03": {
+          "debit": 0,
+          "credit": 350,
+          "net": -350
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "54400",
+      "description": "QPP Expense",
+      "debit": 3055.26,
+      "credit": 0,
+      "net": 3055.26,
+      "count": 24,
+      "periods": {
+        "2021-03": {
+          "debit": 228.72,
+          "credit": 0,
+          "net": 228.72
+        },
+        "2021-04": {
+          "debit": 394.85,
+          "credit": 0,
+          "net": 394.85
+        },
+        "2021-05": {
+          "debit": 394.85,
+          "credit": 0,
+          "net": 394.85
+        },
+        "2021-01": {
+          "debit": 228.72,
+          "credit": 0,
+          "net": 228.72
+        },
+        "2021-06": {
+          "debit": 394.85,
+          "credit": 0,
+          "net": 394.85
+        },
+        "2021-07": {
+          "debit": 394.85,
+          "credit": 0,
+          "net": 394.85
+        },
+        "2021-08": {
+          "debit": 394.85,
+          "credit": 0,
+          "net": 394.85
+        },
+        "2021-09": {
+          "debit": 394.85,
+          "credit": 0,
+          "net": 394.85
+        },
+        "2021-02": {
+          "debit": 228.72,
+          "credit": 0,
+          "net": 228.72
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "22300",
+      "description": "Union Pension Payable",
+      "debit": 1459.85,
+      "credit": 1571.6,
+      "net": -111.75,
+      "count": 118,
+      "periods": {
+        "2021-03": {
+          "debit": 898.67,
+          "credit": 165.72,
+          "net": 732.95
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 187.06,
+          "net": -187.06
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 187.06,
+          "net": -187.06
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 117.8,
+          "net": -117.8
+        },
+        "2021-06": {
+          "debit": 561.18,
+          "credit": 187.06,
+          "net": 374.12
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 187.06,
+          "net": -187.06
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 187.06,
+          "net": -187.06
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 187.06,
+          "net": -187.06
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 165.72,
+          "net": -165.72
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "54700",
+      "description": "QHSF Expense",
+      "debit": 2925.43,
+      "credit": 0,
+      "net": 2925.43,
+      "count": 24,
+      "periods": {
+        "2021-03": {
+          "debit": 208.32,
+          "credit": 0,
+          "net": 208.32
+        },
+        "2021-04": {
+          "debit": 364.66,
+          "credit": 0,
+          "net": 364.66
+        },
+        "2021-05": {
+          "debit": 364.66,
+          "credit": 0,
+          "net": 364.66
+        },
+        "2021-01": {
+          "debit": 208.32,
+          "credit": 0,
+          "net": 208.32
+        },
+        "2021-06": {
+          "debit": 364.66,
+          "credit": 0,
+          "net": 364.66
+        },
+        "2021-07": {
+          "debit": 364.66,
+          "credit": 0,
+          "net": 364.66
+        },
+        "2021-08": {
+          "debit": 439.65,
+          "credit": 0,
+          "net": 439.65
+        },
+        "2021-09": {
+          "debit": 402.18,
+          "credit": 0,
+          "net": 402.18
+        },
+        "2021-02": {
+          "debit": 208.32,
+          "credit": 0,
+          "net": 208.32
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "44200",
+      "description": "Sales Discounts",
+      "debit": 2922.31,
+      "credit": 0,
+      "net": 2922.31,
+      "count": 11,
+      "periods": {
+        "2021-05": {
+          "debit": 200,
+          "credit": 0,
+          "net": 200
+        },
+        "2021-06": {
+          "debit": 20,
+          "credit": 0,
+          "net": 20
+        },
+        "2021-07": {
+          "debit": 570.8,
+          "credit": 0,
+          "net": 570.8
+        },
+        "2021-08": {
+          "debit": 940,
+          "credit": 0,
+          "net": 940
+        },
+        "2021-02": {
+          "debit": 110,
+          "credit": 0,
+          "net": 110
+        },
+        "2021-09": {
+          "debit": 326.51,
+          "credit": 0,
+          "net": 326.51
+        },
+        "2021-03": {
+          "debit": 755,
+          "credit": 0,
+          "net": 755
+        }
+      },
+      "category": "revenue",
+      "fs_line": "revenue",
+      "fs": "pl"
+    },
+    {
+      "account": "22350",
+      "description": "Union Pension - Employers Share",
+      "debit": 1134,
+      "credit": 1192.5,
+      "net": -58.5,
+      "count": 113,
+      "periods": {
+        "2021-03": {
+          "debit": 717,
+          "credit": 118,
+          "net": 599
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 139,
+          "net": -139
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 139,
+          "net": -139
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 89.5,
+          "net": -89.5
+        },
+        "2021-06": {
+          "debit": 417,
+          "credit": 139,
+          "net": 278
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 150,
+          "net": -150
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 150,
+          "net": -150
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 150,
+          "net": -150
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 118,
+          "net": -118
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "54800",
+      "description": "RRSP - Employers Share",
+      "debit": 2287,
+      "credit": 0,
+      "net": 2287,
+      "count": 111,
+      "periods": {
+        "2021-03": {
+          "debit": 223,
+          "credit": 0,
+          "net": 223
+        },
+        "2021-04": {
+          "debit": 270,
+          "credit": 0,
+          "net": 270
+        },
+        "2021-05": {
+          "debit": 270,
+          "credit": 0,
+          "net": 270
+        },
+        "2021-01": {
+          "debit": 155,
+          "credit": 0,
+          "net": 155
+        },
+        "2021-06": {
+          "debit": 270,
+          "credit": 0,
+          "net": 270
+        },
+        "2021-07": {
+          "debit": 292,
+          "credit": 0,
+          "net": 292
+        },
+        "2021-08": {
+          "debit": 292,
+          "credit": 0,
+          "net": 292
+        },
+        "2021-09": {
+          "debit": 292,
+          "credit": 0,
+          "net": 292
+        },
+        "2021-02": {
+          "debit": 223,
+          "credit": 0,
+          "net": 223
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "13200",
+      "description": "Prepaid Expenses",
+      "debit": 1200,
+      "credit": 900,
+      "net": 300,
+      "count": 10,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        },
+        "2020-12": {
+          "debit": 1200,
+          "credit": 0,
+          "net": 1200
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 100,
+          "net": -100
+        }
+      },
+      "category": "assets",
+      "fs_line": "other_current_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "56900",
+      "description": "Interest & Bank Charges",
+      "debit": 1343.64,
+      "credit": 0,
+      "net": 1343.64,
+      "count": 9,
+      "periods": {
+        "2021-03": {
+          "debit": 144.43,
+          "credit": 0,
+          "net": 144.43
+        },
+        "2021-04": {
+          "debit": 190.62,
+          "credit": 0,
+          "net": 190.62
+        },
+        "2021-05": {
+          "debit": 120.44,
+          "credit": 0,
+          "net": 120.44
+        },
+        "2021-06": {
+          "debit": 145.78,
+          "credit": 0,
+          "net": 145.78
+        },
+        "2021-07": {
+          "debit": 120.66,
+          "credit": 0,
+          "net": 120.66
+        },
+        "2021-01": {
+          "debit": 149.33,
+          "credit": 0,
+          "net": 149.33
+        },
+        "2021-08": {
+          "debit": 133.56,
+          "credit": 0,
+          "net": 133.56
+        },
+        "2021-09": {
+          "debit": 180.3,
+          "credit": 0,
+          "net": 180.3
+        },
+        "2021-02": {
+          "debit": 158.52,
+          "credit": 0,
+          "net": 158.52
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "22150",
+      "description": "QPIP Payable",
+      "debit": 645,
+      "credit": 645,
+      "net": 0,
+      "count": 26,
+      "periods": {
+        "2021-03": {
+          "debit": 414.06,
+          "credit": 48.46,
+          "net": 365.6
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 84.43,
+          "net": -84.43
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 84.43,
+          "net": -84.43
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 48.46,
+          "net": -48.46
+        },
+        "2021-06": {
+          "debit": 230.94,
+          "credit": 62.08,
+          "net": 168.86
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 84.43,
+          "net": -84.43
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 94.69,
+          "net": -94.69
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 89.56,
+          "net": -89.56
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 48.46,
+          "net": -48.46
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "57850",
+      "description": "Travel",
+      "debit": 1231.82,
+      "credit": 0,
+      "net": 1231.82,
+      "count": 27,
+      "periods": {
+        "2021-03": {
+          "debit": 167.98,
+          "credit": 0,
+          "net": 167.98
+        },
+        "2021-04": {
+          "debit": 122.67,
+          "credit": 0,
+          "net": 122.67
+        },
+        "2021-05": {
+          "debit": 126.54,
+          "credit": 0,
+          "net": 126.54
+        },
+        "2021-01": {
+          "debit": 132.28,
+          "credit": 0,
+          "net": 132.28
+        },
+        "2021-06": {
+          "debit": 132.28,
+          "credit": 0,
+          "net": 132.28
+        },
+        "2021-07": {
+          "debit": 150.03,
+          "credit": 0,
+          "net": 150.03
+        },
+        "2021-08": {
+          "debit": 121.26,
+          "credit": 0,
+          "net": 121.26
+        },
+        "2021-09": {
+          "debit": 160.5,
+          "credit": 0,
+          "net": 160.5
+        },
+        "2021-02": {
+          "debit": 118.28,
+          "credit": 0,
+          "net": 118.28
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "51200",
+      "description": "Item Assembly Costs",
+      "debit": 0,
+      "credit": 1200,
+      "net": -1200,
+      "count": 2,
+      "periods": {
+        "2021-09": {
+          "debit": 0,
+          "credit": 1200,
+          "net": -1200
+        }
+      },
+      "category": "payroll",
+      "fs_line": "payroll",
+      "fs": "pl"
+    },
+    {
+      "account": "54850",
+      "description": "Union - Employers Share",
+      "debit": 1192.5,
+      "credit": 0,
+      "net": 1192.5,
+      "count": 111,
+      "periods": {
+        "2021-03": {
+          "debit": 118,
+          "credit": 0,
+          "net": 118
+        },
+        "2021-04": {
+          "debit": 139,
+          "credit": 0,
+          "net": 139
+        },
+        "2021-05": {
+          "debit": 139,
+          "credit": 0,
+          "net": 139
+        },
+        "2021-01": {
+          "debit": 89.5,
+          "credit": 0,
+          "net": 89.5
+        },
+        "2021-06": {
+          "debit": 139,
+          "credit": 0,
+          "net": 139
+        },
+        "2021-07": {
+          "debit": 150,
+          "credit": 0,
+          "net": 150
+        },
+        "2021-08": {
+          "debit": 150,
+          "credit": 0,
+          "net": 150
+        },
+        "2021-09": {
+          "debit": 150,
+          "credit": 0,
+          "net": 150
+        },
+        "2021-02": {
+          "debit": 118,
+          "credit": 0,
+          "net": 118
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "56400",
+      "description": "Courier & Postage",
+      "debit": 1148.99,
+      "credit": 0,
+      "net": 1148.99,
+      "count": 27,
+      "periods": {
+        "2021-04": {
+          "debit": 84.77,
+          "credit": 0,
+          "net": 84.77
+        },
+        "2021-01": {
+          "debit": 117.7,
+          "credit": 0,
+          "net": 117.7
+        },
+        "2021-05": {
+          "debit": 80.96,
+          "credit": 0,
+          "net": 80.96
+        },
+        "2021-06": {
+          "debit": 74.9,
+          "credit": 0,
+          "net": 74.9
+        },
+        "2021-07": {
+          "debit": 101.87,
+          "credit": 0,
+          "net": 101.87
+        },
+        "2021-08": {
+          "debit": 213.99,
+          "credit": 0,
+          "net": 213.99
+        },
+        "2021-09": {
+          "debit": 105.37,
+          "credit": 0,
+          "net": 105.37
+        },
+        "2021-02": {
+          "debit": 59.13,
+          "credit": 0,
+          "net": 59.13
+        },
+        "2021-03": {
+          "debit": 310.3,
+          "credit": 0,
+          "net": 310.3
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "18400",
+      "description": "Accum Amort: Comp. Equip./Software",
+      "debit": 0,
+      "credit": 1003.14,
+      "net": -1003.14,
+      "count": 9,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        }
+      },
+      "category": "assets",
+      "fs_line": "fixed_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "56150",
+      "description": "Advertising & Promotions",
+      "debit": 944.95,
+      "credit": 0,
+      "net": 944.95,
+      "count": 9,
+      "periods": {
+        "2021-03": {
+          "debit": 108.74,
+          "credit": 0,
+          "net": 108.74
+        },
+        "2021-04": {
+          "debit": 91.63,
+          "credit": 0,
+          "net": 91.63
+        },
+        "2021-01": {
+          "debit": 108.32,
+          "credit": 0,
+          "net": 108.32
+        },
+        "2021-05": {
+          "debit": 92.37,
+          "credit": 0,
+          "net": 92.37
+        },
+        "2021-06": {
+          "debit": 96.69,
+          "credit": 0,
+          "net": 96.69
+        },
+        "2021-07": {
+          "debit": 118.05,
+          "credit": 0,
+          "net": 118.05
+        },
+        "2021-08": {
+          "debit": 112.7,
+          "credit": 0,
+          "net": 112.7
+        },
+        "2021-09": {
+          "debit": 114.13,
+          "credit": 0,
+          "net": 114.13
+        },
+        "2021-02": {
+          "debit": 102.32,
+          "credit": 0,
+          "net": 102.32
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "56850",
+      "description": "Insurance",
+      "debit": 900,
+      "credit": 0,
+      "net": 900,
+      "count": 9,
+      "periods": {
+        "2021-03": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        },
+        "2021-04": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        },
+        "2021-05": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        },
+        "2021-06": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        },
+        "2021-01": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        },
+        "2021-07": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        },
+        "2021-08": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        },
+        "2021-09": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        },
+        "2021-02": {
+          "debit": 100,
+          "credit": 0,
+          "net": 100
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "51500",
+      "description": "Purchase Discounts",
+      "debit": 0,
+      "credit": 630.4,
+      "net": -630.4,
+      "count": 5,
+      "periods": {
+        "2021-04": {
+          "debit": 0,
+          "credit": 326.29,
+          "net": -326.29
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 130.45,
+          "net": -130.45
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 173.66,
+          "net": -173.66
+        }
+      },
+      "category": "payroll",
+      "fs_line": "payroll",
+      "fs": "pl"
+    },
+    {
+      "account": "22050",
+      "description": "EHT Payable",
+      "debit": 225.9,
+      "credit": 361.44,
+      "net": -135.54,
+      "count": 18,
+      "periods": {
+        "2021-03": {
+          "debit": 90.36,
+          "credit": 45.18,
+          "net": 45.18
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 45.18,
+          "net": -45.18
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 45.18,
+          "net": -45.18
+        },
+        "2021-06": {
+          "debit": 135.54,
+          "credit": 45.18,
+          "net": 90.36
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 45.18,
+          "net": -45.18
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 45.18,
+          "net": -45.18
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 45.18,
+          "net": -45.18
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 45.18,
+          "net": -45.18
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "18250",
+      "description": "Accum. Amort: Vehicles",
+      "debit": 0,
+      "credit": 557.3,
+      "net": -557.3,
+      "count": 5,
+      "periods": {
+        "2021-05": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 111.46,
+          "net": -111.46
+        }
+      },
+      "category": "assets",
+      "fs_line": "fixed_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "57950",
+      "description": "AMEX Commissions",
+      "debit": 546,
+      "credit": 0,
+      "net": 546,
+      "count": 2,
+      "periods": {
+        "2021-02": {
+          "debit": 286,
+          "credit": 0,
+          "net": 286
+        },
+        "2021-09": {
+          "debit": 260,
+          "credit": 0,
+          "net": 260
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "57000",
+      "description": "Office Supplies",
+      "debit": 518.77,
+      "credit": 0,
+      "net": 518.77,
+      "count": 27,
+      "periods": {
+        "2021-03": {
+          "debit": 49.09,
+          "credit": 0,
+          "net": 49.09
+        },
+        "2021-04": {
+          "debit": 91.68,
+          "credit": 0,
+          "net": 91.68
+        },
+        "2021-05": {
+          "debit": 23.15,
+          "credit": 0,
+          "net": 23.15
+        },
+        "2021-01": {
+          "debit": 60.27,
+          "credit": 0,
+          "net": 60.27
+        },
+        "2021-06": {
+          "debit": 49.93,
+          "credit": 0,
+          "net": 49.93
+        },
+        "2021-07": {
+          "debit": 48.75,
+          "credit": 0,
+          "net": 48.75
+        },
+        "2021-08": {
+          "debit": 91.16,
+          "credit": 0,
+          "net": 91.16
+        },
+        "2021-09": {
+          "debit": 56.35,
+          "credit": 0,
+          "net": 56.35
+        },
+        "2021-02": {
+          "debit": 48.39,
+          "credit": 0,
+          "net": 48.39
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "17200",
+      "description": "Accum Amort: Furniture & Fixtures",
+      "debit": 0,
+      "credit": 481.32,
+      "net": -481.32,
+      "count": 9,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 53.48,
+          "net": -53.48
+        }
+      },
+      "category": "assets",
+      "fs_line": "fixed_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "59900",
+      "description": "Licenses",
+      "debit": 450,
+      "credit": 0,
+      "net": 450,
+      "count": 27,
+      "periods": {
+        "2021-03": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        },
+        "2021-04": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        },
+        "2021-05": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        },
+        "2021-01": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        },
+        "2021-06": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        },
+        "2021-07": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        },
+        "2021-08": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        },
+        "2021-09": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        },
+        "2021-02": {
+          "debit": 50,
+          "credit": 0,
+          "net": 50
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "51700",
+      "description": "Freight Expense",
+      "debit": 434.72,
+      "credit": 0,
+      "net": 434.72,
+      "count": 12,
+      "periods": {
+        "2020-12": {
+          "debit": 20,
+          "credit": 0,
+          "net": 20
+        },
+        "2021-04": {
+          "debit": 53.5,
+          "credit": 0,
+          "net": 53.5
+        },
+        "2021-05": {
+          "debit": 79.2,
+          "credit": 0,
+          "net": 79.2
+        },
+        "2021-01": {
+          "debit": 30,
+          "credit": 0,
+          "net": 30
+        },
+        "2021-06": {
+          "debit": 18,
+          "credit": 0,
+          "net": 18
+        },
+        "2021-07": {
+          "debit": 45,
+          "credit": 0,
+          "net": 45
+        },
+        "2021-08": {
+          "debit": 54.57,
+          "credit": 0,
+          "net": 54.57
+        },
+        "2021-09": {
+          "debit": 91.65,
+          "credit": 0,
+          "net": 91.65
+        },
+        "2021-03": {
+          "debit": 42.8,
+          "credit": 0,
+          "net": 42.8
+        }
+      },
+      "category": "payroll",
+      "fs_line": "payroll",
+      "fs": "pl"
+    },
+    {
+      "account": "54650",
+      "description": "QPIP Expense",
+      "debit": 378.54,
+      "credit": 0,
+      "net": 378.54,
+      "count": 23,
+      "periods": {
+        "2021-03": {
+          "debit": 28.28,
+          "credit": 0,
+          "net": 28.28
+        },
+        "2021-04": {
+          "debit": 49.27,
+          "credit": 0,
+          "net": 49.27
+        },
+        "2021-05": {
+          "debit": 49.27,
+          "credit": 0,
+          "net": 49.27
+        },
+        "2021-01": {
+          "debit": 28.28,
+          "credit": 0,
+          "net": 28.28
+        },
+        "2021-06": {
+          "debit": 31.96,
+          "credit": 0,
+          "net": 31.96
+        },
+        "2021-07": {
+          "debit": 49.27,
+          "credit": 0,
+          "net": 49.27
+        },
+        "2021-08": {
+          "debit": 59.53,
+          "credit": 0,
+          "net": 59.53
+        },
+        "2021-09": {
+          "debit": 54.4,
+          "credit": 0,
+          "net": 54.4
+        },
+        "2021-02": {
+          "debit": 28.28,
+          "credit": 0,
+          "net": 28.28
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "54600",
+      "description": "EHT Expense",
+      "debit": 361.44,
+      "credit": 0,
+      "net": 361.44,
+      "count": 16,
+      "periods": {
+        "2021-03": {
+          "debit": 45.18,
+          "credit": 0,
+          "net": 45.18
+        },
+        "2021-04": {
+          "debit": 45.18,
+          "credit": 0,
+          "net": 45.18
+        },
+        "2021-05": {
+          "debit": 45.18,
+          "credit": 0,
+          "net": 45.18
+        },
+        "2021-06": {
+          "debit": 45.18,
+          "credit": 0,
+          "net": 45.18
+        },
+        "2021-07": {
+          "debit": 45.18,
+          "credit": 0,
+          "net": 45.18
+        },
+        "2021-08": {
+          "debit": 45.18,
+          "credit": 0,
+          "net": 45.18
+        },
+        "2021-09": {
+          "debit": 45.18,
+          "credit": 0,
+          "net": 45.18
+        },
+        "2021-02": {
+          "debit": 45.18,
+          "credit": 0,
+          "net": 45.18
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "22500",
+      "description": "Short Term Disability",
+      "debit": 0,
+      "credit": 296,
+      "net": -296,
+      "count": 16,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 37,
+          "net": -37
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 37,
+          "net": -37
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 37,
+          "net": -37
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 37,
+          "net": -37
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 37,
+          "net": -37
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 37,
+          "net": -37
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 37,
+          "net": -37
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 37,
+          "net": -37
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "17700",
+      "description": "Accum Amort: Equipment",
+      "debit": 0,
+      "credit": 242.82,
+      "net": -242.82,
+      "count": 9,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        },
+        "2021-01": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 26.98,
+          "net": -26.98
+        }
+      },
+      "category": "assets",
+      "fs_line": "fixed_assets",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "56500",
+      "description": "Currency Exchange & Rounding",
+      "debit": 0,
+      "credit": 234.83,
+      "net": -234.83,
+      "count": 2,
+      "periods": {
+        "2021-06": {
+          "debit": 0,
+          "credit": 84.83,
+          "net": -84.83
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 150,
+          "net": -150
+        }
+      },
+      "category": "cogs",
+      "fs_line": "cost_of_goods_sold",
+      "fs": "pl"
+    },
+    {
+      "account": "22600",
+      "description": "Long Term Disability",
+      "debit": 0,
+      "credit": 184,
+      "net": -184,
+      "count": 16,
+      "periods": {
+        "2021-03": {
+          "debit": 0,
+          "credit": 23,
+          "net": -23
+        },
+        "2021-04": {
+          "debit": 0,
+          "credit": 23,
+          "net": -23
+        },
+        "2021-05": {
+          "debit": 0,
+          "credit": 23,
+          "net": -23
+        },
+        "2021-06": {
+          "debit": 0,
+          "credit": 23,
+          "net": -23
+        },
+        "2021-07": {
+          "debit": 0,
+          "credit": 23,
+          "net": -23
+        },
+        "2021-08": {
+          "debit": 0,
+          "credit": 23,
+          "net": -23
+        },
+        "2021-09": {
+          "debit": 0,
+          "credit": 23,
+          "net": -23
+        },
+        "2021-02": {
+          "debit": 0,
+          "credit": 23,
+          "net": -23
+        }
+      },
+      "category": "liabilities",
+      "fs_line": "accrued_liabilities",
+      "fs": "balance_sheet"
+    },
+    {
+      "account": "51300",
+      "description": "Adjustment Write-off",
+      "debit": 100.14,
+      "credit": 0,
+      "net": 100.14,
+      "count": 1,
+      "periods": {
+        "2021-03": {
+          "debit": 100.14,
+          "credit": 0,
+          "net": 100.14
+        }
+      },
+      "category": "payroll",
+      "fs_line": "payroll",
+      "fs": "pl"
+    },
+    {
+      "account": "5660",
+      "description": "Amortization Expense",
+      "debit": 0,
+      "credit": 3,
+      "net": -3,
+      "count": 3,
+      "periods": {
+        "2021-06": {
+          "debit": 0,
+          "credit": 3,
+          "net": -3
+        }
+      },
+      "category": "unclassified",
+      "fs_line": "unclassified",
+      "fs": "other"
+    }
+  ],
+  "transaction_types": [],
+  "top_counterparties": [
+    {
+      "memo": "Bayswater School Board",
+      "debit": 292113.61,
+      "credit": 0,
+      "count": 41
+    },
+    {
+      "memo": "International Oil",
+      "debit": 243882.07,
+      "credit": 0,
+      "count": 58
+    },
+    {
+      "memo": "Receiver General",
+      "debit": 180241.12,
+      "credit": 0,
+      "count": 11
+    },
+    {
+      "memo": "Jordan Lighting Corp.",
+      "debit": 151016.35,
+      "credit": 0,
+      "count": 20
+    },
+    {
+      "memo": "Revaluation of Motor Grader",
+      "debit": 150000,
+      "credit": 0,
+      "count": 2
+    },
+    {
+      "memo": "Construction Concrete Corp",
+      "debit": 133506.72,
+      "credit": 0,
+      "count": 39
+    },
+    {
+      "memo": "Dunwoody Wire & Cable",
+      "debit": 123557.26,
+      "credit": 0,
+      "count": 12
+    },
+    {
+      "memo": "Village Realty",
+      "debit": 117000,
+      "credit": 0,
+      "count": 9
+    },
+    {
+      "memo": "Transfer to payroll account",
+      "debit": 114500,
+      "credit": 0,
+      "count": 6
+    },
+    {
+      "memo": "Fogarty Motors",
+      "debit": 110720.11,
+      "credit": 0,
+      "count": 29
+    },
+    {
+      "memo": "trfr to payroll",
+      "debit": 106500,
+      "credit": 0,
+      "count": 8
+    },
+    {
+      "memo": "Ocean View Apartments",
+      "debit": 103493.88,
+      "credit": 0,
+      "count": 36
+    },
+    {
+      "memo": "Kiwi Lumber",
+      "debit": 102606.85,
+      "credit": 0,
+      "count": 36
+    },
+    {
+      "memo": "Revaluation of Refurbished Compressor and Nailer",
+      "debit": 100000,
+      "credit": 0,
+      "count": 1
+    },
+    {
+      "memo": "Belvedere Nursing Home",
+      "debit": 97808.14,
+      "credit": 0,
+      "count": 14
+    },
+    {
+      "memo": "Lowland Brewery Inc.",
+      "debit": 81872.37,
+      "credit": 0,
+      "count": 43
+    },
+    {
+      "memo": "Brown, Jerome B.",
+      "debit": 81360.46,
+      "credit": 0,
+      "count": 16
+    },
+    {
+      "memo": "Ashburton Reinforcing",
+      "debit": 80722.38,
+      "credit": 0,
+      "count": 22
+    },
+    {
+      "memo": "Hannah's Import Inc.",
+      "debit": 79127.88,
+      "credit": 0,
+      "count": 32
+    },
+    {
+      "memo": "Askew Shopping Centre",
+      "debit": 75859.18,
+      "credit": 0,
+      "count": 25
+    }
+  ],
+  "monthly_pl": {
+    "2021-04": {
+      "expenses": 63618.81,
+      "revenue": 81590.05,
+      "cogs": 63891.6,
+      "gross_profit": 17698.45,
+      "gross_margin_pct": 21.7,
+      "payroll": -272.79,
+      "opex": 0,
+      "ebitda": 17971.24,
+      "ebitda_margin_pct": 22,
+      "net_profit": 17971.24,
+      "net_margin_pct": 22
+    },
+    "2021-05": {
+      "expenses": 74710.76,
+      "revenue": 114905,
+      "cogs": 74631.56,
+      "gross_profit": 40273.44,
+      "gross_margin_pct": 35,
+      "payroll": 79.2,
+      "opex": 0,
+      "ebitda": 40194.24,
+      "ebitda_margin_pct": 35,
+      "net_profit": 40194.24,
+      "net_margin_pct": 35
+    },
+    "2021-06": {
+      "expenses": 82514.63,
+      "revenue": 118293.5,
+      "cogs": 82496.63,
+      "gross_profit": 35796.87,
+      "gross_margin_pct": 30.3,
+      "payroll": 18,
+      "opex": 0,
+      "ebitda": 35778.87,
+      "ebitda_margin_pct": 30.2,
+      "net_profit": 35778.87,
+      "net_margin_pct": 30.2
+    },
+    "2021-07": {
+      "expenses": 101599.23,
+      "revenue": 134965.17,
+      "cogs": 101684.68,
+      "gross_profit": 33280.49,
+      "gross_margin_pct": 24.7,
+      "payroll": -85.45,
+      "opex": 0,
+      "ebitda": 33365.94,
+      "ebitda_margin_pct": 24.7,
+      "net_profit": 33365.94,
+      "net_margin_pct": 24.7
+    },
+    "2021-02": {
+      "expenses": 56531.45,
+      "revenue": 76560,
+      "cogs": 56531.45,
+      "gross_profit": 20028.55,
+      "gross_margin_pct": 26.2,
+      "payroll": 0,
+      "opex": 0,
+      "ebitda": 20028.55,
+      "ebitda_margin_pct": 26.2,
+      "net_profit": 20028.55,
+      "net_margin_pct": 26.2
+    },
+    "2021-08": {
+      "expenses": 116663.52,
+      "revenue": 192069.45,
+      "cogs": 116608.95,
+      "gross_profit": 75460.5,
+      "gross_margin_pct": 39.3,
+      "payroll": 54.57,
+      "opex": 0,
+      "ebitda": 75405.93,
+      "ebitda_margin_pct": 39.3,
+      "net_profit": 75405.93,
+      "net_margin_pct": 39.3
+    },
+    "2021-09": {
+      "expenses": 82434.97,
+      "revenue": 126309.95,
+      "cogs": 77505.63,
+      "gross_profit": 48804.32,
+      "gross_margin_pct": 38.6,
+      "payroll": 4929.34,
+      "opex": 0,
+      "ebitda": 43874.98,
+      "ebitda_margin_pct": 34.7,
+      "net_profit": 43874.98,
+      "net_margin_pct": 34.7
+    },
+    "2021-01": {
+      "expenses": 50563.23,
+      "revenue": 72670.6,
+      "cogs": 50533.23,
+      "gross_profit": 22137.37,
+      "gross_margin_pct": 30.5,
+      "payroll": 30,
+      "opex": 0,
+      "ebitda": 22107.37,
+      "ebitda_margin_pct": 30.4,
+      "net_profit": 22107.37,
+      "net_margin_pct": 30.4
+    },
+    "2021-03": {
+      "expenses": 80511.23,
+      "revenue": 104765,
+      "cogs": 80368.29,
+      "gross_profit": 24396.71,
+      "gross_margin_pct": 23.3,
+      "payroll": 142.94,
+      "opex": 0,
+      "ebitda": 24253.77,
+      "ebitda_margin_pct": 23.2,
+      "net_profit": 24253.77,
+      "net_margin_pct": 23.2
+    },
+    "2020-12": {
+      "expenses": 20,
+      "revenue": 0,
+      "cogs": 0,
+      "gross_profit": 0,
+      "gross_margin_pct": 0,
+      "payroll": 20,
+      "opex": 0,
+      "ebitda": -20,
+      "ebitda_margin_pct": 0,
+      "net_profit": -20,
+      "net_margin_pct": 0
+    }
+  },
+  "category_totals": {
+    "assets": {
+      "debit": 2802807.97,
+      "credit": 2260020.6300000004,
+      "net": 542787.3400000001,
+      "count": 17
+    },
+    "liabilities": {
+      "debit": 651994.0700000001,
+      "credit": 606817.52,
+      "net": 45176.54999999999,
+      "count": 25
+    },
+    "revenue": {
+      "debit": 2922.31,
+      "credit": 1025051.03,
+      "net": -1022128.72,
+      "count": 11
+    },
+    "cogs": {
+      "debit": 704487.1699999999,
+      "credit": 235.15,
+      "net": 704252.02,
+      "count": 31
+    },
+    "unclassified": {
+      "debit": 0,
+      "credit": 275003,
+      "net": -275003,
+      "count": 2
+    },
+    "payroll": {
+      "debit": 6746.210000000001,
+      "credit": 1830.4,
+      "net": 4915.810000000001,
+      "count": 5
+    }
+  },
+  "source_document": {
+    "company_id": "co_1773688742170",
+    "dataset_id": "ds_1773688809377",
+    "filename": "Sample GL Data 3.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:20:09.403Z",
+    "size_bytes": 193656
+  }
+}

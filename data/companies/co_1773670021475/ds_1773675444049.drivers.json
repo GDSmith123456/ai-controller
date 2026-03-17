@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T15:37:24.109Z",
+  "source_document": {
+    "company_id": "co_1773670021475",
+    "dataset_id": "ds_1773675444049",
+    "filename": "consulting_company_PandL.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T15:37:24.058Z",
+    "size_bytes": 12434
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773675444049",
+    "filename": "consulting_company_PandL.xlsx",
+    "document_type": "profit_loss",
+    "currency": "unknown",
+    "record_count": 25
+  },
+  "driver_discovery": {
+    "revenue": [
+      {
+        "insight": "Top account concentration is a likely performance driver",
+        "evidence": {
+          "top_3_spend_labels": [
+            "Scenario",
+            "Metric",
+            "Consulting Revenue"
+          ]
+        }
+      }
+    ],
+    "costs": [],
+    "cash_movement": [
+      {
+        "insight": "Inflow/outflow posting pattern is not currently adverse",
+        "evidence": {
+          "debit_total": 0,
+          "credit_total": 0
+        }
+      }
+    ],
+    "margin_change": [],
+    "working_capital_stress": []
+  },
+  "quick_alerts": []
+}

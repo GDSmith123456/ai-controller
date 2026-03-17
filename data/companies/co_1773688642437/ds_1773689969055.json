@@ -1,0 +1,127 @@
+[
+  {
+    "_id": 0,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Scenario"
+  },
+  {
+    "_id": 1,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Metric"
+  },
+  {
+    "_id": 2,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Consulting Revenue"
+  },
+  {
+    "_id": 3,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Salaries Expense"
+  },
+  {
+    "_id": 4,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Benefits Expense"
+  },
+  {
+    "_id": 5,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Payroll Tax Expense"
+  },
+  {
+    "_id": 6,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Subcontractor Expense"
+  },
+  {
+    "_id": 7,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Gross Profit"
+  },
+  {
+    "_id": 8,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Gross Margin %"
+  },
+  {
+    "_id": 9,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Software & Cloud Expense"
+  },
+  {
+    "_id": 10,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Office Rent Expense"
+  },
+  {
+    "_id": 11,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Travel & Entertainment"
+  },
+  {
+    "_id": 12,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Marketing Expense"
+  },
+  {
+    "_id": 13,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Insurance Expense"
+  },
+  {
+    "_id": 14,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "General & Admin Expense"
+  },
+  {
+    "_id": 15,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "EBITDA"
+  },
+  {
+    "_id": 16,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "EBITDA Margin %"
+  },
+  {
+    "_id": 17,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Depreciation Expense"
+  },
+  {
+    "_id": 18,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Interest Expense"
+  },
+  {
+    "_id": 19,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Net Income"
+  },
+  {
+    "_id": 20,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Staff Count"
+  },
+  {
+    "_id": 21,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "People Cost per FTE"
+  },
+  {
+    "_id": 22,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Revenue per FTE"
+  },
+  {
+    "_id": 23,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "Ending Bank Balance"
+  },
+  {
+    "_id": 24,
+    "_sheet": "P&L",
+    "Profit & Loss - Horizon Advisory Partners (Consulting)": "AI Controller Forecast Flag"
+  }
+]

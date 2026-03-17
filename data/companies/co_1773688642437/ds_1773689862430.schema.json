@@ -1,0 +1,69 @@
+{
+  "document_type": "cash_flow",
+  "description": "This data represents a bank statement detailing transactions including money in, money out, and balance over a specific period. (filename-classified as cash_flow)",
+  "fiscal_year_hint": "2023",
+  "currency": "USD",
+  "fields": {
+    "Date": {
+      "type": "date",
+      "role": "transaction_date",
+      "required": true
+    },
+    "Description": {
+      "type": "string",
+      "role": "description",
+      "required": true
+    },
+    "Reference": {
+      "type": "string",
+      "role": "reference",
+      "required": true
+    },
+    "Money In": {
+      "type": "amount",
+      "role": "credit_amount",
+      "required": true
+    },
+    "Money Out": {
+      "type": "amount",
+      "role": "debit_amount",
+      "required": true
+    },
+    "Balance": {
+      "type": "amount",
+      "role": "balance",
+      "required": true
+    },
+    "Period": {
+      "type": "period",
+      "role": "period_label",
+      "required": true
+    }
+  },
+  "primary_key_fields": [
+    "Date",
+    "Reference"
+  ],
+  "date_field": "Date",
+  "amount_fields": [
+    "Money In",
+    "Money Out",
+    "Balance"
+  ],
+  "grouping_fields": [
+    "Description",
+    "Period"
+  ],
+  "calculations_possible": [
+    "monthly_totals",
+    "account_balances"
+  ],
+  "source_document": {
+    "company_id": "co_1773688642437",
+    "dataset_id": "ds_1773689862430",
+    "filename": "consulting_company_Bank_Statement.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:37:42.432Z",
+    "size_bytes": 17895
+  }
+}

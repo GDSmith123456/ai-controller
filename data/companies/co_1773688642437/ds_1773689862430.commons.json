@@ -1,0 +1,540 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T19:40:24.387Z",
+  "source_document": {
+    "company_id": "co_1773688642437",
+    "dataset_id": "ds_1773689862430",
+    "filename": "consulting_company_Bank_Statement.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:37:42.432Z",
+    "size_bytes": 17895
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773689862430",
+    "filename": "consulting_company_Bank_Statement.xlsx",
+    "document_type": "cash_flow",
+    "currency": "USD",
+    "record_count": 272
+  },
+  "kpi_summary_overall": {
+    "date_range": {
+      "from": "2022-12-31",
+      "to": "2024-12-30"
+    },
+    "periods": {
+      "months": 25,
+      "weeks": 96,
+      "years": 3
+    },
+    "totals_snapshot": {
+      "Money In": 17688150.31,
+      "Money Out": 17388150.31,
+      "Balance": 63898513.14
+    }
+  },
+  "top_5_highest_spend": [
+    {
+      "label": "Payroll and related costs",
+      "total_spend": 12706950.31,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 564936.35,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Apex Interim Advisors contractor serv",
+      "total_spend": 737840,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 139380,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "BluePeak Solutions contractor services",
+      "total_spend": 704720,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 135240,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Office rent",
+      "total_spend": 687000,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 30500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "DataSprint Contractors contractor ser",
+      "total_spend": 671600,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 131100,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "top_10_highest_spend": [
+    {
+      "label": "Payroll and related costs",
+      "total_spend": 12706950.31,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 564936.35,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Apex Interim Advisors contractor serv",
+      "total_spend": 737840,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 139380,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "BluePeak Solutions contractor services",
+      "total_spend": 704720,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 135240,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Office rent",
+      "total_spend": 687000,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 30500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "DataSprint Contractors contractor ser",
+      "total_spend": 671600,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 131100,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "BrightLine Media marketing services",
+      "total_spend": 204000,
+      "transaction_count": 12,
+      "is_single_transaction": false,
+      "largest_single_transaction": 18500,
+      "period_profile": {
+        "months_observed": 12,
+        "weeks_observed": 12,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Motive Events marketing services",
+      "total_spend": 186000,
+      "transaction_count": 12,
+      "is_single_transaction": false,
+      "largest_single_transaction": 17000,
+      "period_profile": {
+        "months_observed": 12,
+        "weeks_observed": 12,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Loan principal and interest",
+      "total_spend": 145200,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 18900,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Hilton Corporate Lodging travel",
+      "total_spend": 139650,
+      "transaction_count": 12,
+      "is_single_transaction": false,
+      "largest_single_transaction": 14725,
+      "period_profile": {
+        "months_observed": 12,
+        "weeks_observed": 12,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Atlassian subscriptions",
+      "total_spend": 139500,
+      "transaction_count": 6,
+      "is_single_transaction": false,
+      "largest_single_transaction": 27250,
+      "period_profile": {
+        "months_observed": 6,
+        "weeks_observed": 6,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "bottom_5_lowest_spend": [
+    {
+      "label": "Capital expenditure - equipment",
+      "total_spend": 44000,
+      "transaction_count": 2,
+      "is_single_transaction": false,
+      "largest_single_transaction": 26000,
+      "period_profile": {
+        "months_observed": 2,
+        "weeks_observed": 2,
+        "years_observed": 2,
+        "likely_frequency": "yearly"
+      }
+    },
+    {
+      "label": "LegalVision general admin",
+      "total_spend": 112860,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 17415,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "KPMG Advisory general admin",
+      "total_spend": 115380,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 17730,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Air New Zealand Corporate Travel travel",
+      "total_spend": 124450,
+      "transaction_count": 12,
+      "is_single_transaction": false,
+      "largest_single_transaction": 14725,
+      "period_profile": {
+        "months_observed": 12,
+        "weeks_observed": 12,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Business insurance",
+      "total_spend": 125400,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 5500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "bottom_10_lowest_spend": [
+    {
+      "label": "Capital expenditure - equipment",
+      "total_spend": 44000,
+      "transaction_count": 2,
+      "is_single_transaction": false,
+      "largest_single_transaction": 26000,
+      "period_profile": {
+        "months_observed": 2,
+        "weeks_observed": 2,
+        "years_observed": 2,
+        "likely_frequency": "yearly"
+      }
+    },
+    {
+      "label": "LegalVision general admin",
+      "total_spend": 112860,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 17415,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "KPMG Advisory general admin",
+      "total_spend": 115380,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 17730,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Air New Zealand Corporate Travel travel",
+      "total_spend": 124450,
+      "transaction_count": 12,
+      "is_single_transaction": false,
+      "largest_single_transaction": 14725,
+      "period_profile": {
+        "months_observed": 12,
+        "weeks_observed": 12,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Business insurance",
+      "total_spend": 125400,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 5500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "OfficeMax Business general admin",
+      "total_spend": 134100,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 22095,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Microsoft subscriptions",
+      "total_spend": 135000,
+      "transaction_count": 6,
+      "is_single_transaction": false,
+      "largest_single_transaction": 26500,
+      "period_profile": {
+        "months_observed": 6,
+        "weeks_observed": 6,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "AWS subscriptions",
+      "total_spend": 136500,
+      "transaction_count": 6,
+      "is_single_transaction": false,
+      "largest_single_transaction": 26750,
+      "period_profile": {
+        "months_observed": 6,
+        "weeks_observed": 6,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "HubSpot subscriptions",
+      "total_spend": 138000,
+      "transaction_count": 6,
+      "is_single_transaction": false,
+      "largest_single_transaction": 27000,
+      "period_profile": {
+        "months_observed": 6,
+        "weeks_observed": 6,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Atlassian subscriptions",
+      "total_spend": 139500,
+      "transaction_count": 6,
+      "is_single_transaction": false,
+      "largest_single_transaction": 27250,
+      "period_profile": {
+        "months_observed": 6,
+        "weeks_observed": 6,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "top_10_largest_transactions": [
+    {
+      "label": "Payroll and related costs",
+      "spend": 564936.35,
+      "date": "2024-03-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 558307.75,
+      "date": "2024-06-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 554171.2,
+      "date": "2024-12-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 552463.45,
+      "date": "2024-08-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 550882.2,
+      "date": "2024-01-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 550660.83,
+      "date": "2024-02-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 548946.75,
+      "date": "2024-09-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 546480,
+      "date": "2024-04-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 546024.6,
+      "date": "2024-10-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 544803.88,
+      "date": "2024-05-26"
+    }
+  ],
+  "alerts": [
+    "Large outlier transactions detected (10)"
+  ],
+  "exceptions": [
+    {
+      "label": "Payroll and related costs",
+      "spend": 564936.35,
+      "date": "2024-03-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 558307.75,
+      "date": "2024-06-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 554171.2,
+      "date": "2024-12-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 552463.45,
+      "date": "2024-08-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 550882.2,
+      "date": "2024-01-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 550660.83,
+      "date": "2024-02-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 548946.75,
+      "date": "2024-09-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 546480,
+      "date": "2024-04-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 546024.6,
+      "date": "2024-10-26"
+    },
+    {
+      "label": "Payroll and related costs",
+      "spend": 544803.88,
+      "date": "2024-05-26"
+    }
+  ]
+}

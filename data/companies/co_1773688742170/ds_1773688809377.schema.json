@@ -1,0 +1,80 @@
+{
+  "document_type": "general_ledger",
+  "description": "This data represents a general ledger with transaction details including accounts, dates, and debit/credit amounts.",
+  "fiscal_year_hint": "2020",
+  "currency": "USD",
+  "fields": {
+    "account": {
+      "type": "account_code",
+      "role": "account_code",
+      "required": true
+    },
+    "account_description": {
+      "type": "string",
+      "role": "account_name",
+      "required": true
+    },
+    "entered date": {
+      "type": "date",
+      "role": "entry_date",
+      "required": true
+    },
+    "effective date": {
+      "type": "date",
+      "role": "effective_date",
+      "required": true
+    },
+    "memo": {
+      "type": "string",
+      "role": "memo",
+      "required": false
+    },
+    "source": {
+      "type": "integer",
+      "role": "source",
+      "required": false
+    },
+    "transaction": {
+      "type": "string",
+      "role": "reference",
+      "required": true
+    },
+    "debit": {
+      "type": "amount",
+      "role": "debit_amount",
+      "required": true
+    },
+    "credit": {
+      "type": "amount",
+      "role": "credit_amount",
+      "required": true
+    }
+  },
+  "primary_key_fields": [
+    "account",
+    "entered date",
+    "transaction"
+  ],
+  "date_field": "entered date",
+  "amount_fields": [
+    "debit",
+    "credit"
+  ],
+  "grouping_fields": [
+    "account",
+    "account_description",
+    "transaction"
+  ],
+  "calculations_possible": [
+    "monthly_totals",
+    "account_balances"
+  ],
+  "source_document": {
+    "company_id": "co_1773688742170",
+    "dataset_id": "ds_1773688809377",
+    "filename": "Sample GL Data 3.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:20:09.403Z",
+    "size_bytes": 193656
+  }
+}

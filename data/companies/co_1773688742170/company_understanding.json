@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "generated_at": "2023-10-05T14:48:00Z",
+  "company_context": {
+    "name": "Gamma",
+    "business": "Selling hardware",
+    "lifecycle": "established",
+    "description": "Selling Hardware"
+  },
+  "inferred": {
+    "industry": "Hardware Retail",
+    "business_model": "Selling physical hardware products to consumers and businesses",
+    "revenue_drivers": [
+      "product sales volume",
+      "average transaction value",
+      "market expansion",
+      "customer retention"
+    ],
+    "cost_structure": [
+      "cost of goods sold",
+      "inventory management",
+      "logistics and distribution",
+      "retail operations"
+    ],
+    "cash_cycle": [
+      "inventory turnover",
+      "accounts receivable collection",
+      "supplier payment terms",
+      "seasonal sales fluctuations"
+    ],
+    "good_performance": [
+      "high sales growth",
+      "efficient inventory turnover",
+      "strong customer loyalty",
+      "expanding market share"
+    ],
+    "bad_performance": [
+      "declining sales",
+      "excess inventory",
+      "poor cash flow management",
+      "high return rates"
+    ],
+    "key_kpis": [
+      "sales growth rate",
+      "gross margin",
+      "inventory turnover ratio",
+      "customer satisfaction score"
+    ]
+  }
+}

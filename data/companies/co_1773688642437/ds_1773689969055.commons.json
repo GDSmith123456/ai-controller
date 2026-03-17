@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-16T19:39:29.316Z",
+  "source_document": {
+    "company_id": "co_1773688642437",
+    "dataset_id": "ds_1773689969055",
+    "filename": "consulting_company_PandL.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-16T19:39:29.079Z",
+    "size_bytes": 12434
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773689969055",
+    "filename": "consulting_company_PandL.xlsx",
+    "document_type": "profit_loss",
+    "currency": "unknown",
+    "record_count": 25
+  },
+  "kpi_summary_overall": {
+    "date_range": {
+      "from": null,
+      "to": null
+    },
+    "periods": {
+      "months": 0,
+      "weeks": 0,
+      "years": 0
+    },
+    "totals_snapshot": {}
+  },
+  "top_5_highest_spend": [
+    {
+      "label": "Scenario",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Metric",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Consulting Revenue",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Salaries Expense",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Benefits Expense",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    }
+  ],
+  "top_10_highest_spend": [
+    {
+      "label": "Scenario",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Metric",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Consulting Revenue",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Salaries Expense",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Benefits Expense",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Payroll Tax Expense",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Subcontractor Expense",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Gross Profit",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Gross Margin %",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    },
+    {
+      "label": "Software & Cloud Expense",
+      "total_spend": 0,
+      "transaction_count": 1,
+      "is_single_transaction": true,
+      "largest_single_transaction": 0,
+      "period_profile": {
+        "months_observed": 0,
+        "weeks_observed": 0,
+        "years_observed": 0,
+        "likely_frequency": "sporadic"
+      }
+    }
+  ],
+  "bottom_5_lowest_spend": [],
+  "bottom_10_lowest_spend": [],
+  "top_10_largest_transactions": [],
+  "alerts": [
+    "No date field mapped; period analysis is limited",
+    "No clear amount field mapped"
+  ],
+  "exceptions": []
+}

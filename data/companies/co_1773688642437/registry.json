@@ -1,0 +1,90 @@
+{
+  "datasets": {
+    "ds_1773689231320": {
+      "id": "ds_1773689231320",
+      "filename": "consulting_company_GL.xlsx",
+      "ext": ".xlsx",
+      "uploadedAt": "2026-03-16T19:27:11.332Z",
+      "sizeBytes": 69765,
+      "document_type": "general_ledger",
+      "description": "This data represents the general ledger entries for a consulting company, detailing transactions with debit and credit amounts.",
+      "recordCount": 1248,
+      "schema_fields": 10,
+      "currency": "USD",
+      "calculations": [
+        "monthly_totals",
+        "account_balances"
+      ],
+      "oaiFileId": "file-NzaeSoHVh3Hs9HBVJYPS4y",
+      "oaiFileIds": [
+        "file-NzaeSoHVh3Hs9HBVJYPS4y",
+        "file-CgSqgbcBJdLApSEMVFZuYU",
+        "file-2mzVYM37o9jr4fgwEYji6b",
+        "file-RgKtgf56moc6Dskd5ezqG8",
+        "file-ChDdsWBmND4kZ95Z5LLiUX",
+        "file-XXMth81xfJURTmrUV3RvQb",
+        "file-CccLZG1xTUaGjUijXeh8bQ",
+        "file-VzSWrVqbpq2PnVV35vfvWn",
+        "file-1oy69RxKjZcU2yCyWyb6th",
+        "file-Wy7Bvi9WdzhAvmXqW4qNCK"
+      ]
+    },
+    "ds_1773689862430": {
+      "id": "ds_1773689862430",
+      "filename": "consulting_company_Bank_Statement.xlsx",
+      "ext": ".xlsx",
+      "uploadedAt": "2026-03-16T19:37:42.432Z",
+      "sizeBytes": 17895,
+      "document_type": "cash_flow",
+      "description": "This data represents a bank statement detailing transactions including money in, money out, and balance over a specific period. (filename-classified as cash_flow)",
+      "recordCount": 272,
+      "schema_fields": 7,
+      "currency": "USD",
+      "calculations": [
+        "monthly_totals",
+        "account_balances"
+      ],
+      "oaiFileId": "file-4uxXzgNiGez8ur2nQWGwHS",
+      "oaiFileIds": [
+        "file-4uxXzgNiGez8ur2nQWGwHS",
+        "file-SA216teKdBSn2eshWuAagu",
+        "file-NpoDxhqgewmQ2tbmFKo4Sr",
+        "file-EUsAZQrnEji2S9B9NyF1DE",
+        "file-EFM3N4AYAKLvyipBYEb15L",
+        "file-NeFwddkYFh75MpWLykWGZp",
+        "file-YQJndB1p5zLzn6EJLLZN8r",
+        "file-HtTfJ9ccU1b8wWzqCBFNHQ",
+        "file-EGzCt2MrRqCeHmch9AnayK",
+        "file-JtByFpQ5T8orAr1Q6YstSm"
+      ]
+    },
+    "ds_1773689969055": {
+      "id": "ds_1773689969055",
+      "filename": "consulting_company_PandL.xlsx",
+      "ext": ".xlsx",
+      "uploadedAt": "2026-03-16T19:39:29.079Z",
+      "sizeBytes": 12434,
+      "document_type": "profit_loss",
+      "description": "This data represents a Profit & Loss statement for Horizon Advisory Partners, a consulting company.",
+      "recordCount": 25,
+      "schema_fields": 1,
+      "currency": null,
+      "calculations": [
+        "pl_summary"
+      ],
+      "oaiFileId": "file-HXm9TE9SqoQX9D8N6hVdeZ",
+      "oaiFileIds": [
+        "file-HXm9TE9SqoQX9D8N6hVdeZ",
+        "file-Re2riAWzAMH88VQNsJRnZa",
+        "file-Ad6q4AYFZRZQ8948ej2nvY",
+        "file-EZ8TK2pcgq3W3Hd8G1VBNV",
+        "file-PggbpPeEM7HfFiG3hqyZtb",
+        "file-W8JnKnQT1SNFW6LTpqEjuk",
+        "file-WMo8T3EJD31QD4QRyU39CK",
+        "file-43sHHXYp9fNCkmnudAfabA",
+        "file-1nT4YMVFkUQFkn3b6wFySh",
+        "file-TqRsJVw9C1H4nMvsieHhM3"
+      ]
+    }
+  }
+}
