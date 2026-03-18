@@ -1,0 +1,84 @@
+{
+  "document_type": "general_ledger",
+  "description": "This data represents the general ledger entries for a consulting company, detailing transactions with debit and credit amounts.",
+  "fiscal_year_hint": "2022",
+  "currency": "USD",
+  "fields": {
+    "account": {
+      "type": "account_code",
+      "role": "account_code",
+      "required": true
+    },
+    "account_description": {
+      "type": "string",
+      "role": "account_name",
+      "required": true
+    },
+    "Entered Date": {
+      "type": "date",
+      "role": "entry_date",
+      "required": true
+    },
+    "Effective Date": {
+      "type": "date",
+      "role": "effective_date",
+      "required": true
+    },
+    "memo": {
+      "type": "string",
+      "role": "memo",
+      "required": false
+    },
+    "source": {
+      "type": "string",
+      "role": "source",
+      "required": false
+    },
+    "type": {
+      "type": "string",
+      "role": "type_code",
+      "required": false
+    },
+    "transaction": {
+      "type": "string",
+      "role": "reference",
+      "required": true
+    },
+    "debit": {
+      "type": "amount",
+      "role": "debit_amount",
+      "required": true
+    },
+    "credit": {
+      "type": "amount",
+      "role": "credit_amount",
+      "required": true
+    }
+  },
+  "primary_key_fields": [
+    "account",
+    "transaction",
+    "Entered Date"
+  ],
+  "date_field": "Entered Date",
+  "amount_fields": [
+    "debit",
+    "credit"
+  ],
+  "grouping_fields": [
+    "account",
+    "type"
+  ],
+  "calculations_possible": [
+    "monthly_totals",
+    "account_balances"
+  ],
+  "source_document": {
+    "company_id": "co_1773821547420",
+    "dataset_id": "ds_1773821923173",
+    "filename": "consulting_company_GL.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-18T08:18:43.182Z",
+    "size_bytes": 69765
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-18T08:18:43.227Z",
+  "source_document": {
+    "company_id": "co_1773821547420",
+    "dataset_id": "ds_1773821923173",
+    "filename": "consulting_company_GL.xlsx",
+    "extension": ".xlsx",
+    "uploaded_at": "2026-03-18T08:18:43.182Z",
+    "size_bytes": 69765
+  },
+  "dataset_context": {
+    "dataset_id": "ds_1773821923173",
+    "filename": "consulting_company_GL.xlsx",
+    "document_type": "general_ledger",
+    "currency": "USD",
+    "record_count": 1248
+  },
+  "kpi_summary_overall": {
+    "date_range": {
+      "from": "2022-12-31",
+      "to": "2024-12-30"
+    },
+    "periods": {
+      "months": 25,
+      "weeks": 106,
+      "years": 3
+    },
+    "totals_snapshot": {
+      "debit": 67731251.16,
+      "credit": 67731251.16,
+      "difference": 0
+    },
+    "balanced": true
+  },
+  "top_5_highest_spend": [
+    {
+      "label": "Operating Bank",
+      "total_spend": 17688150.31,
+      "transaction_count": 272,
+      "is_single_transaction": false,
+      "largest_single_transaction": 530640,
+      "period_profile": {
+        "months_observed": 25,
+        "weeks_observed": 96,
+        "years_observed": 3,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Accounts Receivable",
+      "total_spend": 14576000,
+      "transaction_count": 48,
+      "is_single_transaction": false,
+      "largest_single_transaction": 737000,
+      "period_profile": {
+        "months_observed": 25,
+        "weeks_observed": 48,
+        "years_observed": 3,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Accrued Payroll",
+      "total_spend": 10045020,
+      "transaction_count": 48,
+      "is_single_transaction": false,
+      "largest_single_transaction": 446590,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 31,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Salaries Expense",
+      "total_spend": 10045020,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 446590,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Accounts Payable",
+      "total_spend": 4541200,
+      "transaction_count": 368,
+      "is_single_transaction": false,
+      "largest_single_transaction": 139380,
+      "period_profile": {
+        "months_observed": 25,
+        "weeks_observed": 106,
+        "years_observed": 3,
+        "likely_frequency": "weekly"
+      }
+    }
+  ],
+  "top_10_highest_spend": [
+    {
+      "label": "Operating Bank",
+      "total_spend": 17688150.31,
+      "transaction_count": 272,
+      "is_single_transaction": false,
+      "largest_single_transaction": 530640,
+      "period_profile": {
+        "months_observed": 25,
+        "weeks_observed": 96,
+        "years_observed": 3,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Accounts Receivable",
+      "total_spend": 14576000,
+      "transaction_count": 48,
+      "is_single_transaction": false,
+      "largest_single_transaction": 737000,
+      "period_profile": {
+        "months_observed": 25,
+        "weeks_observed": 48,
+        "years_observed": 3,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Accrued Payroll",
+      "total_spend": 10045020,
+      "transaction_count": 48,
+      "is_single_transaction": false,
+      "largest_single_transaction": 446590,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 31,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Salaries Expense",
+      "total_spend": 10045020,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 446590,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Accounts Payable",
+      "total_spend": 4541200,
+      "transaction_count": 368,
+      "is_single_transaction": false,
+      "largest_single_transaction": 139380,
+      "period_profile": {
+        "months_observed": 25,
+        "weeks_observed": 106,
+        "years_observed": 3,
+        "likely_frequency": "weekly"
+      }
+    },
+    {
+      "label": "Accrued Benefits & Taxes",
+      "total_spend": 2661930.31,
+      "transaction_count": 48,
+      "is_single_transaction": false,
+      "largest_single_transaction": 118346.35,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 31,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Subcontractor Expense",
+      "total_spend": 2298000,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 151500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Benefits Expense",
+      "total_spend": 1607203.2,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 71454.4,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Payroll Tax Expense",
+      "total_spend": 1054727.11,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 46891.95,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Office Rent Expense",
+      "total_spend": 687000,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 30500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 3,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "bottom_5_lowest_spend": [
+    {
+      "label": "Office Equipment",
+      "total_spend": 44000,
+      "transaction_count": 2,
+      "is_single_transaction": false,
+      "largest_single_transaction": 26000,
+      "period_profile": {
+        "months_observed": 2,
+        "weeks_observed": 2,
+        "years_observed": 2,
+        "likely_frequency": "yearly"
+      }
+    },
+    {
+      "label": "Interest Expense",
+      "total_spend": 49200,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 2300,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Bank Loan",
+      "total_spend": 96000,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 12000,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Depreciation Expense",
+      "total_spend": 100800,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 4200,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Insurance Expense",
+      "total_spend": 125400,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 5500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "bottom_10_lowest_spend": [
+    {
+      "label": "Office Equipment",
+      "total_spend": 44000,
+      "transaction_count": 2,
+      "is_single_transaction": false,
+      "largest_single_transaction": 26000,
+      "period_profile": {
+        "months_observed": 2,
+        "weeks_observed": 2,
+        "years_observed": 2,
+        "likely_frequency": "yearly"
+      }
+    },
+    {
+      "label": "Interest Expense",
+      "total_spend": 49200,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 2300,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Bank Loan",
+      "total_spend": 96000,
+      "transaction_count": 8,
+      "is_single_transaction": false,
+      "largest_single_transaction": 12000,
+      "period_profile": {
+        "months_observed": 8,
+        "weeks_observed": 8,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Depreciation Expense",
+      "total_spend": 100800,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 4200,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Insurance Expense",
+      "total_spend": 125400,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 5500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Travel & Entertainment",
+      "total_spend": 278000,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 15500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Marketing Expense",
+      "total_spend": 390000,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 18500,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "General & Admin Expense",
+      "total_spend": 402600,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 24550,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Deferred Revenue",
+      "total_spend": 492000.23,
+      "transaction_count": 48,
+      "is_single_transaction": false,
+      "largest_single_transaction": 22000,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 48,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    },
+    {
+      "label": "Software & Cloud Expense",
+      "total_spend": 549000,
+      "transaction_count": 24,
+      "is_single_transaction": false,
+      "largest_single_transaction": 27250,
+      "period_profile": {
+        "months_observed": 24,
+        "weeks_observed": 24,
+        "years_observed": 2,
+        "likely_frequency": "monthly"
+      }
+    }
+  ],
+  "top_10_largest_transactions": [
+    {
+      "label": "Accounts Receivable",
+      "spend": 737000,
+      "date": "2023-02-28"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 731000,
+      "date": "2023-01-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 720000,
+      "date": "2022-12-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 709000,
+      "date": "2023-04-30"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 708000,
+      "date": "2023-03-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 685000,
+      "date": "2023-05-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 666000,
+      "date": "2023-11-30"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 662000,
+      "date": "2023-07-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 651000,
+      "date": "2023-06-30"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 650000,
+      "date": "2023-10-31"
+    }
+  ],
+  "alerts": [
+    "Large outlier transactions detected (10)"
+  ],
+  "exceptions": [
+    {
+      "label": "Accounts Receivable",
+      "spend": 737000,
+      "date": "2023-02-28"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 731000,
+      "date": "2023-01-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 720000,
+      "date": "2022-12-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 709000,
+      "date": "2023-04-30"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 708000,
+      "date": "2023-03-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 685000,
+      "date": "2023-05-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 666000,
+      "date": "2023-11-30"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 662000,
+      "date": "2023-07-31"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 651000,
+      "date": "2023-06-30"
+    },
+    {
+      "label": "Accounts Receivable",
+      "spend": 650000,
+      "date": "2023-10-31"
+    }
+  ]
+}

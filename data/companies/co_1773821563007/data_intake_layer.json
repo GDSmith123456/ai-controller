@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-18T08:17:59.337Z",
+  "company_context": {
+    "company_id": "co_1773821563007",
+    "name": "New Test",
+    "business": "Selling of hardware",
+    "lifecycle": "established"
+  },
+  "summary": {
+    "total_datasets_received": 0,
+    "missing_recommended_data": [
+      "general_ledger",
+      "profit_loss",
+      "balance_sheet",
+      "bank_statements",
+      "ap_ar",
+      "payroll",
+      "budgets"
+    ],
+    "overall_quality_assessment": "low",
+    "inferable_despite_gaps": []
+  },
+  "coverage": {
+    "general_ledger": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "profit_loss": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "balance_sheet": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "bank_statements": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "ap_ar": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "payroll": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "budgets": {
+      "present": false,
+      "dataset_ids": []
+    }
+  },
+  "received_documents": []
+}

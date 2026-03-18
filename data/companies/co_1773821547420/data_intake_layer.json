@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "generated_at": "2026-03-18T08:30:29.873Z",
+  "company_context": {
+    "company_id": "co_1773821547420",
+    "name": "New Test",
+    "business": "Selling of hardware",
+    "lifecycle": "established"
+  },
+  "summary": {
+    "total_datasets_received": 1,
+    "missing_recommended_data": [
+      "profit_loss",
+      "balance_sheet",
+      "bank_statements",
+      "ap_ar",
+      "payroll",
+      "budgets"
+    ],
+    "overall_quality_assessment": "low",
+    "inferable_despite_gaps": [
+      "Performance trend and variance analysis"
+    ]
+  },
+  "coverage": {
+    "general_ledger": {
+      "present": true,
+      "dataset_ids": [
+        "ds_1773821923173"
+      ]
+    },
+    "profit_loss": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "balance_sheet": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "bank_statements": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "ap_ar": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "payroll": {
+      "present": false,
+      "dataset_ids": []
+    },
+    "budgets": {
+      "present": false,
+      "dataset_ids": []
+    }
+  },
+  "received_documents": [
+    {
+      "dataset_id": "ds_1773821923173",
+      "filename": "consulting_company_GL.xlsx",
+      "uploaded_at": "2026-03-18T08:18:43.182Z",
+      "detected_document_type": "general_ledger",
+      "mapped_bucket": "general_ledger",
+      "record_count": 1248,
+      "schema_fields": 10,
+      "currency": "USD",
+      "checks": {
+        "missing_information": [],
+        "low_quality": [],
+        "inconsistencies": [],
+        "inferable_despite_gaps": [
+          "Period-level movement analysis is still possible",
+          "Account-level concentration and outlier checks are still possible"
+        ]
+      }
+    }
+  ]
+}

@@ -121,6 +121,67 @@
       "createdAt": "2026-03-16T19:19:02.170Z",
       "vectorStoreId": "vs_69b857a5eeb48191ab4dff7139b063b8",
       "assistantId": "asst_Y8HhgOfGz4pdfaPBPnkQMgFN"
+    },
+    "co_1773821547420": {
+      "id": "co_1773821547420",
+      "name": "New Test",
+      "description": "Writers",
+      "business": "Selling of hardware",
+      "lifecycle": "established",
+      "companyUnderstanding": {
+        "version": 1,
+        "generated_at": "2023-10-25T14:30:00Z",
+        "company_context": {
+          "name": "New Test",
+          "business": "Selling of hardware",
+          "lifecycle": "established",
+          "description": "Writers"
+        },
+        "inferred": {
+          "industry": "Retail",
+          "business_model": "Selling physical products through direct sales or distribution channels",
+          "revenue_drivers": [
+            "product sales volume",
+            "average transaction value",
+            "seasonal promotions",
+            "customer loyalty programs"
+          ],
+          "cost_structure": [
+            "cost of goods sold",
+            "inventory management",
+            "logistics and distribution",
+            "retail space leasing"
+          ],
+          "cash_cycle": [
+            "inventory turnover",
+            "accounts receivable collection",
+            "accounts payable terms",
+            "seasonal cash flow fluctuations"
+          ],
+          "good_performance": [
+            "high inventory turnover",
+            "strong sales growth",
+            "positive cash flow",
+            "high customer satisfaction"
+          ],
+          "bad_performance": [
+            "excess inventory",
+            "declining sales",
+            "negative cash flow",
+            "low customer retention"
+          ],
+          "key_kpis": [
+            "sales growth rate",
+            "gross margin",
+            "inventory turnover ratio",
+            "customer acquisition cost"
+          ]
+        }
+      },
+      "logoDataUrl": "",
+      "createdAt": "2026-03-18T08:12:27.420Z",
+      "vectorStoreId": "vs_69ba5fdb0bf88191827620dec4b033e6",
+      "assistantId": "asst_fRiGwZTyMFwKlJLa2IIEmzfl"
     }
   },
   "threads": {

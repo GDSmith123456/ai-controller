@@ -1,0 +1,33 @@
+{
+  "datasets": {
+    "ds_1773821923173": {
+      "id": "ds_1773821923173",
+      "filename": "consulting_company_GL.xlsx",
+      "ext": ".xlsx",
+      "uploadedAt": "2026-03-18T08:18:43.182Z",
+      "sizeBytes": 69765,
+      "document_type": "general_ledger",
+      "description": "This data represents the general ledger entries for a consulting company, detailing transactions with debit and credit amounts.",
+      "recordCount": 1248,
+      "schema_fields": 10,
+      "currency": "USD",
+      "calculations": [
+        "monthly_totals",
+        "account_balances"
+      ],
+      "oaiFileId": "file-9dN4M7t4Qo4cam9NQdkgoX",
+      "oaiFileIds": [
+        "file-9dN4M7t4Qo4cam9NQdkgoX",
+        "file-GP54q9rpEM3mhCY3hXV5bU",
+        "file-Kz68qrjbXVxWoKZ7YiCJk9",
+        "file-HH7EEhvbRFvQj1dZ2bMg2x",
+        "file-QggxAwS6erzhgcHHVvnQrG",
+        "file-XwwMtoUYs6JZhNAqYn9XeM",
+        "file-WG1grroiYrrrtzWyZsuTeC",
+        "file-Y1xGoyXwTamYwg9rdAQacd",
+        "file-KgVeoDc7k5CyoNrpuTEP2z",
+        "file-UEH17fPNqTcDojrgxxQkkM"
+      ]
+    }
+  }
+}

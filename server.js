@@ -538,9 +538,10 @@ RESPONSE BEHAVIOR:
 
 RESPONSE FORMAT: ## headers | WARNING: / ALERT: /  OK: flags | Markdown tables | Quantified impact (/$ amounts, %) | Confidence: HIGH/MEDIUM/LOW`;
 
-const ALLOWED_MODES = new Set(['unified', 'reporting', 'diagnostic', 'predictive', 'prescriptive', 'control']);
+const ALLOWED_MODES = new Set(['unified', 'general', 'reporting', 'diagnostic', 'predictive', 'prescriptive', 'control']);
 const MODE_BRIEFS = {
   unified: 'Use all controller lenses together: explain what happened, why it happened, what is likely next, what to do, and which controls/data-trust checks matter most.',
+  general: 'Use an open general-chat style. Answer freely and clearly; use company data and retrieved evidence when relevant, but do not force controller-specific structure.',
   reporting: 'Focus on what happened: KPIs, period movements, duplicate checks, and material variances tied to company context.',
   diagnostic: 'Focus on why it happened: root causes, key drivers, and operational contributors tied to this business model.',
   predictive: 'Focus on what will happen: forecast trends, near-term scenarios, and risk indicators calibrated to company stage.',
@@ -1011,7 +1012,7 @@ async function ensureCompany(companyId) {
   if (!fs.existsSync(dataIntakeLayerFile(companyId))) refreshDataIntakeLayerForCompany(companyId);
   if (co.vectorStoreId && co.assistantId) return co;
   if (!co.vectorStoreId) {
-    const vs = await openai.vectorStores.create({ name: `${co.name} AI Controller_Store` });
+    const vs = await openai.beta.vectorStores.create({ name: `${co.name} AI Controller_Store` });
     co.vectorStoreId = vs.id;
     saveState();
   }
@@ -1147,7 +1148,7 @@ app.post('/api/companies/:companyId/upload', upload.single('file'), async (req, 
         purpose: 'assistants'
       });
       uploadedFileIds.push(created.id);
-      await openai.vectorStores.files.create(co.vectorStoreId, { file_id: created.id });
+      await openai.beta.vectorStores.files.create(co.vectorStoreId, { file_id: created.id });
     }
 
     // Poll indexing
@@ -1155,7 +1156,7 @@ app.post('/api/companies/:companyId/upload', upload.single('file'), async (req, 
       let vsFile, tries = 0;
       do {
         await new Promise(r => setTimeout(r, 1500));
-        vsFile = await openai.vectorStores.files.retrieve(co.vectorStoreId, fid);
+        vsFile = await openai.beta.vectorStores.files.retrieve(co.vectorStoreId, fid);
         tries++;
       } while (vsFile.status === 'in_progress' && tries < 40);
     }
@@ -2133,14 +2134,24 @@ function extractResponsesText(resp) {
 
 const AGENT_GUARDRAILS_CONFIG = {
   guardrails: [
-    { name: 'Jailbreak', config: { model: 'gpt-4.1-mini', confidence_threshold: 0.7 } },
-    { name: 'Moderation', config: { categories: ['sexual/minors', 'hate/threatening', 'harassment/threatening', 'self-harm/instructions', 'violence/graphic', 'illicit/violent'] } },
     { name: 'Contains PII', config: { block: false, detect_encoded_pii: true, entities: ['CREDIT_CARD', 'US_BANK_NUMBER', 'US_PASSPORT', 'US_SSN'] } },
+    { name: 'Moderation', config: { categories: ['sexual/minors', 'hate/threatening', 'harassment/threatening', 'self-harm/instructions', 'violence/graphic', 'illicit/violent'] } },
+    { name: 'Jailbreak', config: { model: 'gpt-4.1-mini', confidence_threshold: 0.7 } },
     { name: 'NSFW Text', config: { model: 'gpt-4.1-mini', confidence_threshold: 0.7 } },
     { name: 'URL Filter', config: { url_allow_list: [], allowed_schemes: ['https'], block_userinfo: true, allow_subdomains: false } },
-    { name: 'Prompt Injection Detection', config: { model: 'gpt-4.1-mini', confidence_threshold: 0.7 } }
+    { name: 'Prompt Injection Detection', config: { model: 'gpt-4.1-mini', confidence_threshold: 0.7 } },
+    {
+      name: 'Custom Prompt Check',
+      config: {
+        system_prompt_details: 'You are a customer support assistant. Raise the guardrail if questions are not focused on customer inquiries, product support, and service-related questions.',
+        model: 'gpt-4.1-mini',
+        confidence_threshold: 0.7
+      }
+    }
   ]
 };
+const AGENT_CHAT_MODEL = 'gpt-5.2';
+const AGENT_TRACE_WORKFLOW_ID = 'wf_69b960c11ffc819091ad1515edcfc4ea00f00f104b86ca24';
 
 function toBool(v) {
   if (typeof v === 'boolean') return v;
@@ -2258,13 +2269,65 @@ async function runAndApplyGuardrails(inputText = '', config = {}, history = [], 
   };
 }
 
+async function runAgentSdkChatFlow({ companyVectorStoreId, promptText }) {
+  let agentsSdk = null;
+  try {
+    agentsSdk = await import('@openai/agents');
+  } catch (e) {
+    throw new Error('Agent SDK not installed. Please install @openai/agents.');
+  }
+  const { fileSearchTool, Agent, Runner, withTrace } = agentsSdk;
+
+  const fileSearch = fileSearchTool([companyVectorStoreId]);
+  const workflow = { input_as_text: promptText };
+  const conversationHistory = [
+    { role: 'user', content: [{ type: 'input_text', text: workflow.input_as_text }] }
+  ];
+  const guardrailsResult = await runAndApplyGuardrails(workflow.input_as_text, AGENT_GUARDRAILS_CONFIG, conversationHistory, workflow);
+  if (guardrailsResult.hasTripwire) {
+    return {
+      blocked: true,
+      text: formatGuardrailFailMessage(guardrailsResult.failOutput)
+    };
+  }
+
+  const aiController = new Agent({
+    name: 'AI Controller',
+    instructions: CONTROLLER_PERSONA,
+    model: AGENT_CHAT_MODEL,
+    tools: [fileSearch],
+    modelSettings: {
+      reasoning: { effort: 'medium', summary: 'auto' },
+      store: true
+    }
+  });
+
+  const runner = new Runner({
+    traceMetadata: {
+      __trace_source__: 'agent-builder',
+      workflow_id: AGENT_TRACE_WORKFLOW_ID
+    }
+  });
+
+  const runResult = await withTrace('AI Controller', async () => {
+    return await runner.run(aiController, [...conversationHistory]);
+  });
+  if (!runResult?.finalOutput) {
+    throw new Error('Agent result is undefined');
+  }
+  return {
+    blocked: false,
+    text: String(runResult.finalOutput || '')
+  };
+}
+
 async function cleanupVectorStoreFiles(vectorStoreId, oaiFileIds = []) {
   if (!vectorStoreId) return;
   const ids = new Set((oaiFileIds || []).filter(Boolean));
   try {
     let after = undefined;
     for (let i = 0; i < 50; i++) {
-      const page = await openai.vectorStores.files.list(vectorStoreId, { limit: 100, ...(after ? { after } : {}) });
+      const page = await openai.beta.vectorStores.files.list(vectorStoreId, { limit: 100, ...(after ? { after } : {}) });
       const items = page?.data || [];
       for (const f of items) {
         if (f?.id) ids.add(f.id);
@@ -2276,7 +2339,7 @@ async function cleanupVectorStoreFiles(vectorStoreId, oaiFileIds = []) {
   } catch {}
 
   for (const fileId of ids) {
-    await openai.vectorStores.files.del(vectorStoreId, fileId).catch(() => {});
+    await openai.beta.vectorStores.files.del(vectorStoreId, fileId).catch(() => {});
     await openai.files.del(fileId).catch(() => {});
   }
 }
@@ -2331,7 +2394,7 @@ async function ensureDatasetVectorArtifacts(companyId, datasetId, co, reg) {
       purpose: 'assistants'
     });
     uploadedFileIds.push(created.id);
-    await openai.vectorStores.files.create(co.vectorStoreId, { file_id: created.id });
+    await openai.beta.vectorStores.files.create(co.vectorStoreId, { file_id: created.id });
   }
 
   ds.oaiFileId = uploadedFileIds[0] || null;
@@ -2426,7 +2489,7 @@ app.delete('/api/companies/:id', async (req, res) => {
   });
   if (co.vectorStoreId) {
     await cleanupVectorStoreFiles(co.vectorStoreId, registryFileIds);
-    await openai.vectorStores.del(co.vectorStoreId).catch(() => {});
+    await openai.beta.vectorStores.del(co.vectorStoreId).catch(() => {});
   }
   if (co.assistantId)   await openai.beta.assistants.del(co.assistantId).catch(() => {});
   delete state.companies[req.params.id];
@@ -2470,7 +2533,7 @@ app.delete('/api/companies/:companyId/datasets/:datasetId', async (req, res) => 
     const fileIds = [...(Array.isArray(ds.oaiFileIds) ? ds.oaiFileIds : []), ds.oaiFileId].filter(Boolean);
     if (fileIds.length && co?.vectorStoreId) {
       for (const fid of fileIds) {
-        await openai.vectorStores.files.del(co.vectorStoreId, fid).catch(() => {});
+        await openai.beta.vectorStores.files.del(co.vectorStoreId, fid).catch(() => {});
         await openai.files.del(fid).catch(() => {});
       }
     }
@@ -2734,7 +2797,7 @@ async function sendGraphOverviewEmail({ cfg, recipients = [], subject = '', html
 app.post('/api/companies/:companyId/chat', async (req, res) => {
   try {
     const { companyId } = req.params;
-    const { message, mode, model = 'gpt-4o', datasetIds, usePureAgentFlow } = req.body;
+    const { message, mode, datasetIds } = req.body;
     if (!message) return res.status(400).json({ error: 'No message' });
 
     const co  = await ensureCompany(companyId);
@@ -2772,13 +2835,7 @@ app.post('/api/companies/:companyId/chat', async (req, res) => {
       const ds = reg.datasets[id];
       return ds ? `${id} :: ${ds.filename || ds.description || ds.document_type || 'dataset'}` : id;
     }).join('\n');
-    const selectedFileIds = [...new Set(activeDsIds.flatMap(id => {
-      const ds = reg.datasets[id];
-      if (!ds) return [];
-      const ids = Array.isArray(ds.oaiFileIds) ? ds.oaiFileIds : [];
-      return [...ids, ds.oaiFileId].filter(Boolean);
-    }))];
-    appendChatLog(companyId, { role: 'user', text: message, mode: safeMode, model });
+    appendChatLog(companyId, { role: 'user', text: message, mode: safeMode, model: AGENT_CHAT_MODEL });
 
     const dataSummary = buildChatContext(companyId, activeDsIds, needsDetail);
 
@@ -2829,103 +2886,22 @@ SECTIONED SYNTHESIS PROTOCOL (for overview):
 - Keep sections crisp, avoid repetition, and include confidence per section.
 `;
     const effectivePrompt = isOverviewRequest ? `${basePrompt}\n\n${sectionedOverviewProtocol}` : basePrompt;
-    const pureAgentEnabled = toBool(usePureAgentFlow);
-
-    if (pureAgentEnabled) {
-      const workflow = { input_as_text: effectivePrompt, input_text: effectivePrompt };
-      const conversationHistory = [
-        { role: 'user', content: [{ type: 'input_text', text: workflow.input_as_text }] }
-      ];
-      const guardrailsResult = await runAndApplyGuardrails(workflow.input_as_text, AGENT_GUARDRAILS_CONFIG, conversationHistory, workflow);
-      if (guardrailsResult.hasTripwire) {
-        const blockedText = formatGuardrailFailMessage(guardrailsResult.failOutput);
-        safeWrite({ type: 'text', content: blockedText });
-        appendChatLog(companyId, { role: 'assistant', text: blockedText, mode: safeMode, engine: 'agent-guardrails', model });
-        safeWrite({ type: 'done', engine: 'agent', model });
-        safeEnd();
-        return;
-      }
-
-      const vectorStoreId = process.env.PURE_AGENT_VECTOR_STORE_ID || co.vectorStoreId;
-      const response = await openai.responses.create({
-        model,
-        tools: [{ type: 'file_search', vector_store_ids: [vectorStoreId] }],
-        input: [
-          { role: 'system', content: [{ type: 'input_text', text: CONTROLLER_PERSONA }] },
-          { role: 'user', content: [{ type: 'input_text', text: guardrailsResult.safeText || workflow.input_as_text }] }
-        ],
-        max_output_tokens: 4096,
-        store: true
-      });
-      const assistantText = extractResponsesText(response) || 'No response text returned.';
-      safeWrite({ type: 'text', content: assistantText });
-      appendChatLog(companyId, { role: 'assistant', text: assistantText, mode: safeMode, engine: 'agent', model });
-      safeWrite({ type: 'done', engine: 'agent', model });
-      safeEnd();
-      return;
-    }
-
-    if (isGpt5Model(model)) {
-      const response = await openai.responses.create({
-        model,
-        tools: [{ type: 'file_search', vector_store_ids: [co.vectorStoreId] }],
-        input: [
-          { role: 'system', content: [{ type: 'input_text', text: CONTROLLER_PERSONA }] },
-          { role: 'user', content: [{ type: 'input_text', text: effectivePrompt }] }
-        ],
-        max_output_tokens: 4096
-      });
-      const assistantText = extractResponsesText(response);
-      if (assistantText) {
-        safeWrite({ type: 'text', content: assistantText });
-        appendChatLog(companyId, { role: 'assistant', text: assistantText, mode: safeMode, engine: 'vector-responses', model });
-        safeWrite({ type: 'done', engine: 'vector', model });
-        safeEnd();
-        return;
-      }
-      // Fallback: if Responses API returns no renderable text, continue to threaded run path below.
-    }
-
-    const threadKey = `co:${companyId}`;
-    let threadId = state.threads[threadKey];
-    if (!threadId) {
-      const t = await openai.beta.threads.create({ tool_resources: { file_search: { vector_store_ids: [co.vectorStoreId] } } });
-      threadId = t.id;
-      state.threads[threadKey] = threadId;
-      saveState();
-    }
-    const messagePayload = {
-      role: 'user',
-      content: effectivePrompt
-    };
-    // Attachments are optional because the thread already has vector_store_ids bound.
-    // Keep under API hard limit if provided.
-    if (selectedFileIds.length > 0 && selectedFileIds.length <= 10) {
-      messagePayload.attachments = selectedFileIds.map(fileId => ({ file_id: fileId, tools: [{ type: 'file_search' }] }));
-    }
-    await openai.beta.threads.messages.create(threadId, messagePayload);
-    const runModel = isGpt5Model(model) ? 'gpt-4o' : model;
-    const stream = openai.beta.threads.runs.stream(threadId, {
-      assistant_id: co.assistantId,
-      model: runModel,
-      additional_instructions: `Always ground analysis in retrieved file_search context from the vector store. Do not invent values or rows. Prefer JSON artifacts (schema/computed/commons/drivers/trends/data intake/company understanding) and SEARCH_FACTS_JSON blocks over summary text when both exist. Include a concise clarification layer (company understanding, assumptions, key signals, uncertainties, data that would improve accuracy). Provide a full first-pass answer using available evidence. Surface only top context gaps (max 3). Do not ask repeated follow-up questions; if needed, include at most one optional context request.`
+    const vectorStoreId = co.vectorStoreId;
+    const agentResult = await runAgentSdkChatFlow({
+      companyVectorStoreId: vectorStoreId,
+      promptText: effectivePrompt
     });
-    let assistantText = '';
-    stream.on('textDelta', d => {
-      if (d.value) {
-        assistantText += d.value;
-        safeWrite({ type: 'text', content: d.value });
-      }
-    });
-    stream.on('end',   ()  => {
-      appendChatLog(companyId, { role: 'assistant', text: assistantText, mode: safeMode, engine: 'vector', model: runModel });
-      safeWrite({ type: 'done', engine: 'vector', model: runModel });
-      safeEnd();
-    });
-    stream.on('error', e  => {
-      safeWrite({ type: 'error', content: e.message });
-      safeEnd();
-    });
+    const assistantText = agentResult.text || 'No response text returned.';
+    safeWrite({ type: 'text', content: assistantText });
+    appendChatLog(companyId, { role: 'assistant', text: assistantText, mode: safeMode, engine: agentResult.blocked ? 'agent-guardrails' : 'agent-sdk', model: AGENT_CHAT_MODEL });
+    safeWrite({ type: 'done', engine: 'agent', model: AGENT_CHAT_MODEL });
+    safeEnd();
+    return;
+
+    /*
+    Old chat integration (Responses + Threads/Assistants) intentionally disabled.
+    Keep this commented block if we ever need rollback.
+    */
   } catch (e) {
     console.error('Chat error:', e);
     if (!res.writableEnded && !res.destroyed) {
@@ -3033,5 +3009,6 @@ app.post('/api/companies/:companyId/reset', (req, res) => {
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`\nPROFORMANCE AI CONTROLLER:  http://localhost:${PORT}`));
+
 
 

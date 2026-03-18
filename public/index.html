@@ -830,10 +830,8 @@ select.input-field { cursor: pointer; }
       <div class="topbar-title" id="chatTitle">AI Financial Controller</div>
       <div class="topbar-right">
         <span class="topbar-hint" id="engineHint"></span>
-        <select class="model-sel" id="modelSel">
-          <option value="gpt-4o">GPT-4o </option>
-          <option value="gpt-4o-mini">GPT-4o Mini</option>
-          <option value="gpt-4-turbo">GPT-4 Turbo</option>
+        <select class="model-sel" id="modelSel" disabled title="Chat model fixed to Agent SDK flow">
+          <option value="gpt-5.2">GPT-5.2 (Agent SDK)</option>
         </select>
         <label class="flow-toggle" title="Switch between current chat flow and pure agent flow">
           <input type="checkbox" id="agentFlowToggle">
@@ -853,6 +851,7 @@ select.input-field { cursor: pointer; }
     <!-- Mode tabs -->
     <div class="mode-tabs">
       <button class="mode-tab active" data-mode="unified" onclick="setMode(this)">Controller Chat <span class="mode-tab-chip chip-s">Unified</span></button>
+      <button class="mode-tab" data-mode="general" onclick="setMode(this)">General Chat <span class="mode-tab-chip chip-v">General</span></button>
     </div>
 
     <!-- Messages -->
@@ -1041,6 +1040,8 @@ const WELCOME_HTML = document.getElementById('msgs').innerHTML;
 const MODES = {
   unified:      { label:'Controller Chat', engine:'struct', desc:'Unified reporting, diagnostic, predictive, prescriptive, and control analysis', intro:'Controller Chat combines reporting, diagnostic, predictive, prescriptive, and control into one conversation.',
     q:['Summarize performance and key KPIs','Explain root causes behind major movements','Forecast next quarter and key risks','Recommend top actions with quantified impact'] },
+  general:      { label:'General Chat', engine:'struct', desc:'Open conversation mode for broader questions and freer discussion', intro:'General Chat gives you a freer conversation mode while still using your company context when relevant.',
+    q:['Give me a plain-language summary of this business','Explain this financial concept simply','What should I focus on this week?','Help me think through a decision'] },
   reporting:    { label:'Reporting',    engine:'struct', desc:'P&L, KPIs, variance commentary', intro:'Reporting mode shows what happened: KPIs, period movements, and material variances.',
     q:['Summarize financial performance','Show key KPIs and totals','Main account categories and balances','Monthly trend summary'] },
   diagnostic:   { label:'Diagnostic',   engine:'struct', desc:'Root cause & driver analysis', intro:'Diagnostic mode explains why results changed by isolating root causes and operational drivers.',
@@ -1069,6 +1070,16 @@ function getModeConfig(modeKey) {
         `Explain key drivers and anomalies for ${who}`,
         `Forecast near-term outlook and risks for ${who}`,
         `Recommend prioritized actions and control checks for ${who}`
+      ]
+    },
+    general: {
+      desc: `General chat for ${who} with flexible context use`,
+      intro: `General Chat for ${who}: ask broader questions and discuss ideas more freely; business data is used when relevant.`,
+      q: [
+        `Explain ${who}'s current situation in plain language`,
+        `What should leadership ask next for ${who}?`,
+        `Help me draft a short update for stakeholders`,
+        `Think through options for ${who} this quarter`
       ]
     },
     reporting: {
@@ -1158,16 +1169,9 @@ function syncEngineHint() {
 
 async function loadModels() {
   const sel = document.getElementById('modelSel');
-  const current = sel.value || 'gpt-4o';
-  try {
-    const resp = await fetch('/api/models');
-    const data = await resp.json();
-    const models = Array.isArray(data.models) && data.models.length ? data.models : ['gpt-4o','gpt-4o-mini','gpt-4-turbo'];
-    sel.innerHTML = models.map(m => `<option value="${escAttr(m)}">${esc(m)}</option>`).join('');
-    sel.value = models.includes(current) ? current : (models.includes('gpt-4o') ? 'gpt-4o' : models[0]);
-  } catch {
-    // keep built-in HTML defaults
-  }
+  if (!sel) return;
+  sel.innerHTML = '<option value="gpt-5.2">GPT-5.2 (Agent SDK)</option>';
+  sel.value = 'gpt-5.2';
 }
 
 //  NAVIGATION 
@@ -1620,7 +1624,6 @@ async function sendMsg() {
   document.getElementById('wscreen')?.remove();
   inp.value=''; ar(inp);
 
-  const model   = document.getElementById('modelSel').value;
   const dsIds   = datasets.map(d=>d.id);
 
   addMsg('user', txt);
@@ -1629,7 +1632,7 @@ async function sendMsg() {
   try {
     const resp = await fetch(`/api/companies/${coid}/chat`,{
       method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({ message:txt, mode, model, datasetIds:dsIds, usePureAgentFlow })
+      body: JSON.stringify({ message:txt, mode, datasetIds:dsIds, usePureAgentFlow })
     });
     if (!resp.ok) { const e=await resp.json(); throw new Error(e.error||'Request failed'); }
     const reader=resp.body.getReader(), dec=new TextDecoder();

@@ -72,3 +72,510 @@ Based on the current trend, Proformance is likely to continue experiencing opera
 [2026-03-16T19:40:56.424Z] role=assistant mode=unified engine=email model=gpt-4o
 Overview email sent to: gary.smith@proformance.nl
 
+[2026-03-18T07:30:52.710Z] role=user mode=unified engine=- model=gpt-5.2
+Explain early key drivers
+
+[2026-03-18T07:38:41.472Z] role=user mode=unified engine=- model=gpt-5.2
+How many records are in the PandL
+
+[2026-03-18T07:39:01.298Z] role=assistant mode=unified engine=agent-sdk model=gpt-5.2
+## Answer (What happened)
+The P&L dataset **ds_1773689969055 (consulting_company_PandL.xlsx)** contains **25 records**  (also confirmed in the dataset JSON metadata ).
+
+| Dataset | File | Record count |
+|---|---|---:|
+| ds_1773689969055 | consulting_company_PandL.xlsx | **25**  |
+
+## Why it happened (Diagnostic)
+The count is coming directly from the system’s **COMPUTED_JSON record_count** for the profit_loss document .
+
+## Likely next (Predictive)
+No trend inference is needed for this question; record count should remain **25** unless the source file is updated/re-uploaded.
+
+## What to do (Prescriptive)
+- If your intent was to analyze monthly P&L trends, note that this file is currently mapped with **very limited schema** and may not support proper time-series reporting without remapping/cleaning .
+
+## Controls / data-trust checks that matter most (Control)
+**ALERT:** Data quality flags exist for this P&L dataset: **missing period/date field** and **missing amount field**; also “very few mapped schema fields” .  
+This does **not** affect the record count itself, but it *does* limit P&L analytics validity.
+
+Confidence: **HIGH** (record count is explicitly stated in COMPUTED_JSON) 
+
+---
+
+## Clarification layer
+- **What I think the company does:** Proformance provides technical consulting services to clients for fees (hours/projects/retainers).
+- **Assumptions made:** “PandL” refers to dataset **ds_1773689969055 consulting_company_PandL.xlsx**.
+- **Key signals used:** `record_count = 25` from **COMPUTED_JSON**  and dataset metadata .
+- **Uncertainties:** None for record count; only for usability of the P&L for deeper analysis due to missing fields .
+- **Extra data that would improve accuracy:** A P&L with mapped **Period/Date** and **Amount** columns .
+
+### Top context gaps (max 3)
+1. P&L file is missing **period/date** mapping   
+2. P&L file is missing **amount** mapping   
+3. Currency is **unknown** for the P&L dataset
+
+[2026-03-18T07:40:50.530Z] role=user mode=unified engine=- model=gpt-5.2
+Forecast the data using the datasets. Tell me what you see and why?
+
+[2026-03-18T07:43:15.663Z] role=assistant mode=unified engine=agent-sdk model=gpt-5.2
+## Executive forecast (next 3 months) + what I see
+**ALERT: The operating model is loss-making on the 2024 run-rate, and liquidity looks already constrained (bank hits overdraft).** Based on the GL-derived monthly P&L metrics, Proformance moved from **positive EBITDA in early 2023** (e.g., **2023-01 EBITDA $146.9k on $753.0k revenue**)  to **sustained negative EBITDA throughout 2024** (e.g., **2024-11 EBITDA -$275.2k on $535.0k revenue**) .
+
+### Base case forecast (assumes 2024-11 is a better “run-rate” month than 2024-12)
+Using **2024-11** as the latest “normal” month (**Revenue $535.0k, Expenses $810.2k, EBITDA -$275.2k**)  and holding that run-rate flat:
+
+| Month (forecast) | Revenue | Expenses | EBITDA / Net profit* | What this implies |
+|---|---:|---:|---:|---|
+| 2025-01 | ~$535k | ~$810k | **~-$275k** | Continued operating losses |
+| 2025-02 | ~$535k | ~$810k | **~-$275k** | Ongoing cash support required |
+| 2025-03 | ~$535k | ~$810k | **~-$275k** | Restructuring/price/utilization action needed |
+
+\*In the GL computed output, EBITDA and net profit track together (no separate tax/other items visible in the monthly block)  .
+
+**Cash outlook (directional):** If EBITDA approximates cash burn (not always true), this is **~$0.83m burn over 3 months**. Meanwhile the bank statement shows an **ending balance of -$156.1k on 2024-12-30** , meaning you’re effectively **already beyond “runway”** and relying on timing, overdraft, or continuous owner funding.
+
+---
+
+## What happened (Reporting lens)
+### 1) Revenue erosion + margin collapse
+- Revenue fell sharply by the end of the series: **from $720.0k (2022-12) to $22.0k (2024-12)** .
+- Profitability compressed dramatically: **EBITDA margin from +96.1% (2022-12) to -3532.6% (2024-12)**  (the extreme % is driven by the near-zero revenue in 2024-12).
+
+### 2) 2024 is structurally loss-making (even before the 2024-12 shock)
+From the GL monthly block:
+- **2024-06:** Revenue **$520.0k**, EBITDA **-$284.2k**   
+- **2024-11:** Revenue **$535.0k**, EBITDA **-$275.2k**   
+
+So even at ~$520k–$535k revenue/month, the current cost base yields **~$250k–$300k monthly losses**.
+
+### 3) Liquidity is tight and propped up by funding injections
+The bank statement shows recurring “Owner funding” deposits, including **$456.1k on 2024-12-05** , yet the month still ends at **-$156.1k** .
+
+---
+
+## Why it happened (Diagnostic lens)
+### Signal → Root cause (supported by dataset drivers/trends)
+1) **Revenue weakening**  
+   - Driver artifact explicitly flags: “**Revenue trend is weakening**” with **revenue_delta -$698.0k**  and trend signal shows revenue down to **$21,999.73 in 2024-12** .
+
+2) **Costs not flexing down with revenue**
+   - Drivers call out **payroll and COGS shifts** as primary cost drivers (e.g., **payroll_delta +$178.8k**, **cogs_delta +$592.4k**) .
+   - Payroll inside the monthly block rises materially: **$58.5k (2023-01)**  → **$174.0k (2024-11)**  → **$178.75k (2024-12)** .
+
+3) **2024-12 looks like a cut-off / missing billing event (major anomaly)**
+   - In **2024-12**, GL computed shows **revenue only $21,999.73** with **EBITDA -$777,171.47** .
+   - In the GL transaction detail for late Dec, we see normal cost activity (e.g., **Salaries Expense $438,080 on 2024-12-24**)  and payroll cash-out (**Operating Bank credit $554,171.2 on 2024-12-26**) , plus deferred revenue recognition entries starting (**Deferred Revenue… “Recognition of deferred project revenue”, 2024-12-27**) .  
+   - But the bank statement still shows a **customer receipt of $348,840 on 2024-12-17** . If cash is coming in but GL revenue is near-zero, that strongly suggests **revenue not fully recognized/posted in December** (or receipts booked to liabilities/advances and not recognized).
+
+---
+
+## What is likely next (Predictive lens)
+**WARNING: Without intervention, 2025 will likely continue at ~$250k–$300k monthly operating losses** (using the 2024-06 to 2024-11 pattern)  .
+
+Two practical scenarios:
+
+1) **Run-rate scenario (most likely if 2024-12 is a posting anomaly):**  
+   Revenue rebounds to the 2024-06…11 band (~$520k–$535k), but EBITDA remains ~**-$250k…-$300k/month**  .
+
+2) **“December is real” downside scenario:**  
+   If revenue truly drops to ~$22k/month, the firm becomes immediately non-viable (2024-12 shows **EBITDA -$777k** ). I consider this **less likely** because the bank still shows significant customer receipts in that month .
+
+---
+
+## What to do (Prescriptive lens)
+### 1) Fix economics: either raise revenue or cut the cost base (quantified)
+Using **2024-11** as a reference point:
+- Revenue **$535.0k**, Expenses **$810.2k**, EBITDA **-$275.2k**   
+To reach **EBITDA breakeven**, you need one (or a mix) of:
+- **+$275k/month revenue** (≈ **+51%** vs $535k), *or*
+- **-$275k/month expense reduction** (≈ **-34%** vs $810k), *or*
+- a blended plan (e.g., +$140k revenue and -$135k costs).
+
+**Most controllable near-term levers in a consulting firm:**
+- **Utilization + pricing + delivery margin:** reduce unbillable time, stop discounting, tighten project scope control.
+- **Subcontractor and variable delivery cost control:** rebalance staffing mix; ensure every subcontractor cost is tied to billable revenue.
+- **Freeze/slow payroll growth:** payroll has risen steadily into 2024-12  .
+
+### 2) Immediate liquidity actions (next 14 days)
+- **13-week cash forecast** (starting from the actual bank end position; the bank statement ends at **-$156.1k**) .
+- **Owner funding plan / financing:** “Owner funding” is already recurring (e.g., **$456.1k in 2024-12**) ; formalize this as equity/loan with terms, or secure a revolving line to avoid repeated overdrafts.
+
+### 3) Close the December revenue gap (high ROI control + potential upside)
+Given **2024-12 revenue $22.0k**  but **cash receipt $348.8k** , do a targeted check:
+- Trace the receipt reference **RCP-INV2412-124**  to GL: is the invoice posted to AR and recognized to revenue, or sitting in deferred revenue/liabilities?
+- If revenue is missing due to cut-off, correcting it will materially improve reported 2024-12 performance (and stop false “cliff” signals in forecasting).
+
+---
+
+## Controls / data-trust checks that matter most (Control lens)
+**OK:** GL is balanced overall (computed shows balanced=true) .  
+**WARNING:** Some computed cash-flow “Balance by period” aggregates appear to be **sums of balances**, not true ending balances (evidenced by mismatch vs transaction-level balances and the presence of an explicit min balance/row index)  .
+
+Top control checks:
+1) **Bank-to-GL reconciliation:** reconcile GL account **10100 Operating Bank** movements to bank statement by reference (e.g., **BKP-2412 payroll funding** appears in both datasets)  .
+2) **Revenue completeness & cut-off (esp. 2024-12):** tie customer receipts (bank) to AR and revenue (GL). The December mismatch is the #1 reliability risk for the forecast  .
+3) **Management reporting pack integrity:** the standalone P&L file appears to be **a template/labels only** (no usable numeric series in the indexed records), so forecasting must rely on GL-derived metrics .
+
+---
+
+## Clarification layer (so you can trust the forecast)
+**What I think Proformance does:** Established technical consulting—billing clients for project work/retainers; key drivers are billable hours and project margin .  
+
+**Assumptions made:**
+- 2024-12 is treated as **anomaly / cut-off issue** rather than a permanent revenue collapse, because bank receipts still occur in December .
+- Forecast uses **flat continuation of 2024-11 run-rate** (no seasonality model; no pipeline data available).
+
+**Key signals used (highest weight):**
+- GL computed monthly P&L block (revenue/expenses/EBITDA/payroll)     
+- Bank ending balance and funding/receipt patterns     
+- Drivers/trends artifacts for directionality    
+
+**Uncertainties:**
+- Revenue recognition timing (Dec) and whether receipts are being booked to revenue vs deferred revenue .
+- True cash burn vs EBITDA (working capital movements not cleanly modelled from available artifacts).
+
+**What extra data would improve accuracy (top 3 gaps):**
+1) **Sales pipeline / booked backlog for 2025** (to forecast revenue beyond naïve run-rate).  
+2) **AR aging + invoicing detail** (to confirm cut-off and collection timing).  
+3) **Headcount & utilization (billable hours)** (to convert staffing cost into capacity/revenue scenarios).
+
+**Optional one request (highest impact):** If you share **Jan–Feb 2025 invoicing totals or booked backlog**, I can replace the flat run-rate with a properly anchored 2025 forecast (base/upside/downside) tied to utilization and delivery capacity.  
+
+**Confidence: MEDIUM** (strong evidence of structural losses; forecast level/direction depends heavily on validating the 2024-12 revenue anomaly).
+
+[2026-03-18T07:50:00.178Z] role=user mode=unified engine=- model=gpt-5.2
+Summarize performance and KPIs for Proformance
+
+[2026-03-18T07:52:24.429Z] role=assistant mode=unified engine=agent-sdk model=gpt-5.2
+## Performance & KPI Summary (UNIFIED)
+
+### ALERT: Key signals (FY2024 vs FY2023)
+- **ALERT: Profitability collapse** — FY2023 delivered ~**$8.28m revenue** with **~$0.19m EBITDA** (≈**2.4% margin**), but FY2024 fell to ~**$6.06m revenue** (≈**-26.8% YoY**) with **~-$3.41m EBITDA** (heavy negative margin), driven by sustained negative gross profit most months and an extreme **Dec-2024** outlier. FY2023 monthly results are shown in the GL-derived monthly P&L   and FY2024 results in   .
+- **ALERT: Cash compression / liquidity risk** — bank “Balance” trends from **$6.67m (Jan-2023)** to **$0.97m (Dec-2024)**  , with a **minimum observed balance of -$156k in 2024-12** (suggesting an overdraft/negative day) .
+- **WARNING: Working-capital drag likely** — GL shows **Accounts Receivable net $4.34m** (debit 14.576m / credit 10.240m)  and the GL trends layer flags **weak collections** / working-capital stress risk .
+
+### KPI dashboard (financial KPIs available from datasets)
+| KPI | FY2023 (derived from monthly P&L) | FY2024 (derived from monthly P&L) | What it means |
+|---|---:|---:|---|
+| Revenue | **~$8.28m**   | **~$6.06m**   | Topline contraction consistent with utilization/pricing/pipeline weakness (operational drivers not in data). |
+| EBITDA / Net profit | **~+$0.195m** (near breakeven overall; turned negative in H2)   | **~-$3.41m** (deep losses)    | Cost base not scaling down with revenue; negative gross profit indicates delivery economics broken. |
+| Gross margin % | Deteriorated from **27.3% (Jan)** to **-3.0% (Dec)**   | Negative most months (e.g., **-25.8% Jun**, **-26.9% Aug**), then **Dec: -2720%** due to very low revenue    | Suggests under-recovering payroll/subcontractor costs (low utilization, discounting, scope creep), plus a Dec anomaly. |
+| Cash / bank balance (month-end pattern from bank statement) | **$6.67m (Jan-2023)**  | **$0.97m (Dec-2024)**  | Runway tightening; needs immediate actions + forecast. |
+| Accounts Receivable (net) | — | **$4.34m net**  | Elevated AR can mask P&L issues until cash breaks. |
+
+> Note: classic consulting operational KPIs (utilization %, billable rate, project margin by client, pipeline coverage) are **not present** in the provided datasets; only financial proxies are available from GL/bank. Company KPI intent is documented in the company-understanding artifact .
+
+---
+
+## What happened (Reporting lens)
+1. **2023: from strong start to losses by year-end.**  
+   - Jan-2023: **Revenue $753k, GM 27.3%, EBITDA $146.9k** .  
+   - By Dec-2023: **Revenue $585k, GM -3.0%, EBITDA -$128.6k** .  
+2. **2024: structurally loss-making delivery + a Dec cliff.**  
+   - Example mid-year: Jun-2024 **Revenue $520k, GM -25.8%, EBITDA -$284.2k** .  
+   - Dec-2024: **Revenue $22.0k with expenses $799k → EBITDA -$777.2k** . This single month is an extreme outlier vs the rest of 2024.
+
+---
+
+## Why it happened (Diagnostic lens)
+**Signal → Root cause (data-based) → Business impact**
+1. **Revenue weakening**  
+   - Signal: revenue down materially across the observation window (trend signal shows **$720k → $22k** month endpoints)  and driver layer quantifies a **revenue delta -$698k** .  
+   - Likely root cause (needs operational data to confirm): utilization drop, client churn, rate pressure, or reduced project volume.
+   - Impact: fixed/semi-fixed delivery costs (payroll/subcontractors) become under-absorbed → margin collapse.
+2. **Cost base not flexing + margin erosion**  
+   - Signal: driver layer explicitly flags **“Payroll, COGS, and OPEX trend shifts are primary cost drivers”**  and **“Gross margin is deteriorating”** .  
+   - Impact: 2024 gross profit is negative most months (e.g., Aug-2024 gross profit **-136k**) , turning EBITDA persistently negative.
+3. **Cash-cycle stress (collections)**  
+   - Signal: GL trends layer flags **weak collections** and working-capital stress , while GL shows **AR net $4.34m** .  
+   - Impact: even if revenue stabilizes, cash conversion may remain weak; liquidity risk rises.
+
+---
+
+## What is likely next (Predictive lens)
+- **Base case (trend continuation): ongoing monthly losses and shrinking runway.**  
+  In 2024, EBITDA losses are roughly **-$250k to -$300k/month** in many months (e.g., Nov-2024 EBITDA **-275k**) . With bank balance **~$0.97m at Dec-2024** , runway is plausibly **~3–4 months** without corrective action (assuming no financing and similar burn; Dec-2024 is worse at **-777k EBITDA** ).
+- **High uncertainty:** Dec-2024 revenue collapse to **$22k**  could be (a) one-off timing/revenue recognition, or (b) a real pipeline/client loss event. The actions differ materially—this must be investigated first.
+
+---
+
+## What to do (Prescriptive lens — quantified where possible)
+### 1) Stop the bleeding: immediate operating reset (next 2–4 weeks)
+- **Margin restoration plan (delivery economics):**
+  - Enforce pricing floors / reduce discounting; tighten change-order discipline.
+  - Re-plan staffing to demand; cut bench time.  
+  *Quant impact:* every **$100k/month** cost removed (payroll/subcontractors/overheads) improves EBITDA by **$100k/month** (direct flow-through under current structure).
+- **Address Dec-2024 anomaly urgently (could be existential):**
+  - Validate whether **Dec-2024 revenue $22k** is correct and complete  (cut-off, unbilled revenue, credit notes, missing postings).
+
+### 2) Fix cash conversion (next 30–60 days)
+- **Collections sprint:** prioritize top overdue invoices, milestone billing discipline, and dispute resolution.  
+  Use AR concentration + aging (not provided) to focus effort; current AR net **$4.34m**  implies large cash trapped in receivables.
+- **Contracting changes:** move to upfront retainers / shorter billing cycles / tighter acceptance criteria.
+
+### 3) Put Proformance back into control: rolling forecast + KPI cadence (next 2–3 weeks to start)
+- Build a **13-week cash forecast** anchored to bank actuals and expected collections; cash risk is already flagged as elevated in GL trends .
+- Weekly KPI pack: Revenue, GM%, utilization (needs timesheets), billed vs unbilled, AR overdue, cash runway.
+
+---
+
+## Controls / data-trust checks that matter most (Control lens)
+**WARNING: Source quality is mixed.** The “profit_loss” file is not reliably structured (missing period/date and amount fields) , so performance should be taken from the **GL-derived monthly P&L** .
+
+Priority checks:
+1. **Revenue completeness & cut-off (especially Dec-2024):** reconcile project delivery, invoices, and GL revenue postings to confirm the **$22k** month is real .
+2. **Bank ↔ GL reconciliation:** validate that bank-statement balances (e.g., **$0.97m Dec-2024**)  tie to GL cash account movements; note bank dataset had flagged inconsistencies in intake (“Totals are zero; check mappings/source quality”) .
+3. **AR integrity:** without an AR subledger/aging dataset (explicitly missing in intake) , test AR by sampling invoices vs cash receipts and confirming the **$4.34m** net AR  is collectible.
+
+---
+
+## Clarification layer (required)
+- **What I think Proformance does:** established **technical consulting** firm billing clients for project work/retainers .
+- **Assumptions made:** FY totals are **summed from GL-derived monthly P&L** (since the P&L file is low quality) ; bank “Balance” by period is treated as a **month-end balance indicator** .
+- **Most important signals considered:** revenue & margin deterioration , sustained 2024 EBITDA losses  , cash balance compression , AR build & weak collections risk  .
+- **Uncertainties:** no utilization/bill-rate/pipeline data; AR aging not available; Dec-2024 revenue cliff could be timing/data vs real demand collapse .
+- **What extra data would improve accuracy:** (1) timesheets/utilization + bill rates, (2) AR aging & top customer exposure, (3) budget/forecast + pipeline.
+
+**Top 3 context gaps (highest impact):**
+1) Utilization and billable rate trends (to explain *why* revenue/margins broke).  
+2) AR aging/top debtor concentration (to quantify near-term cash recovery).  
+3) Explanation for Dec-2024 revenue collapse (timing vs lost client(s)).
+
+**Optional (one request):** If you share **latest utilization %, headcount/contractor counts, and AR aging**, I can quantify a restructuring scenario (cost takeout + cash collection) and produce a 13-week cash runway with scenarios.
+
+**Confidence: MEDIUM** (financial trends are clear from GL/bank computed artifacts; operational drivers and AR collectability cannot be fully validated from current datasets).
+
+[2026-03-18T07:54:25.744Z] role=user mode=unified engine=- model=gpt-5.2
+Recommend actions to be taken
+
+[2026-03-18T07:56:37.583Z] role=assistant mode=unified engine=agent-sdk model=gpt-5.2
+## Recommended actions to be taken (prioritized, CFO/controller view)
+
+### 1) **Stabilize profitability immediately (next 14 days)**
+**ALERT:** You are running structurally loss-making delivery most of 2024 (e.g., 2024-11 EBITDA **-275k** on revenue **~535k** ; 2024-06 to 2024-10 EBITDA losses are consistently **~ -250k to -296k** per month  ).  
+
+**Actions**
+- **Implement a “no-bench” capacity rule (capacity follows signed backlog).**  
+  Delivery costs exceed revenue (2024-11 **COGS 636k > revenue 535k → gross profit -101k** ), so every unbilled hour is destroying margin.
+- **Freeze all discretionary spend and tighten approvals** (marketing, travel, tools, contractors) until gross margin is positive again.
+- **Immediate subcontractor reset (stop/renegotiate non-critical SOWs).** Subcontractor spend is material (GL shows **Subcontractor Expense total_spend 2.298m** ).  
+- **Right-size payroll to a realistic revenue floor.** Payroll is the dominant cash outflow on the bank statement (“Payroll and related costs” **12.707m** total spend ). With current economics, you need a cost base that can survive at ~500–600k/month revenue (and *especially* the 2024-12 revenue collapse, see below).
+
+**Quantified impact target (run-rate)**
+- Aim for **+275k/month EBITDA improvement** to break even at ~535k revenue (based on 2024-11 results ).
+  - Example mix to reach this: **~20–30% payroll reduction + 50% contractor reduction + hard cap on discretionary spend**. (Exact split depends on utilization/backlog; see context gaps.)
+
+---
+
+### 2) **Stop the revenue collapse & protect pricing (next 30 days)**
+**ALERT:** Revenue falls from **720k (2022-12)** to **~22k (2024-12)** , and 2024-12 shows **revenue 21,999.73 vs expenses 799,171.2 → EBITDA -777,171.47** . This is either:
+- a real commercial cliff (lost clients / pipeline failure), **or**
+- a **cut-off / revenue-recognition / invoicing posting issue**.
+
+**Actions**
+- **Revenue assurance sprint (48–72 hours):** reconcile *contracts/SOWs delivered* vs *invoices raised* vs *revenue posted* for 2024-11/12 to confirm the cliff is real. The size of the 2024-12 drop warrants an immediate cut-off review .
+- **Client concentration defense + renewal plan:** drivers indicate “Top account concentration is a likely performance driver” . Build a top-10 client retention plan with exec sponsor, renewal dates, and expansion offers.
+- **Reprice and re-scope unprofitable work:** margins are “deteriorating, likely from cost inflation or pricing pressure” . Move to change orders, minimum fees, and rate-card enforcement.
+
+---
+
+### 3) **Fix cash conversion (next 30–60 days)**
+**WARNING:** AR is very large: **Accounts Receivable net 4.336m** . Meanwhile liquidity is being “bridged” by owner funding events (e.g., “Owner funding” in 2024-10 and 2024-11  , and GL memo “Owner funding to support working capital” ).
+
+**Actions**
+- **Collections war-room:** weekly AR aging review, dispute log, and escalation path. Target: convert a portion of the **4.336m** AR into cash within 30–45 days .
+- **Invoice frequency upgrade:** move from monthly to milestone/biweekly billing where possible; tighten acceptance criteria.
+- **Contracting policy:** standardize deposits/retainers (you already have project deposits/deferred revenue patterns, e.g., deposit entries  and bank “Project deposit” records ). Make this default.
+
+---
+
+### 4) **Put forecasting + operating cadence in place (next 60–90 days)**
+**Predictive signal:** trends explicitly flag **margin erosion, operating loss risk, and elevated cash shortfall risk** .
+
+**Actions**
+- **Rolling 13-week cash forecast** (weekly) tied to: expected receipts from AR, payroll calendar, debt service, rent.
+- **Utilization + project margin dashboard** (weekly): billable hours, effective rate, subcontractor mix, gross margin by client/project.
+- **Scenario plan**: Base / Downside / Recovery, with triggers for deeper restructuring (trend set already flags “likely need for restructuring” ).
+
+---
+
+## What happened / why / what’s next (UNIFIED lenses)
+
+### What happened (Reporting)
+- Profitability deteriorated from positive early 2023 (e.g., **2023-01 EBITDA 146,890** ) into sustained losses across 2024 (e.g., **2024-06 EBITDA -284,240.94** ; **2024-11 EBITDA -275,225.42** ).
+- 2024-12 is extreme: **EBITDA -777,171.47** with near-zero revenue .
+- Cash balance by period declines materially from **~3.25m (2023-12)** to **~0.97m (2024-12)**  , with intramonth negative balances as low as **-156,081.2** .
+
+### Why it happened (Diagnostic)
+- Revenue trend is weakening materially  and the overall revenue drop is severe .
+- Delivery cost base is too high for current revenue: 2024-11 shows **COGS > revenue** .
+- Working capital is stressed: **AR net 4.336m**  and reliance on owner funding indicates timing gaps  .
+
+### What is likely next (Predictive)
+- If 2024-06 to 2024-11 run-rate continues (roughly **-250k to -296k EBITDA/month**  ), liquidity will keep deteriorating despite periodic funding injections.
+- Trend model explicitly flags elevated risks: **cash shortfall, margin erosion, operating loss** .
+
+### What to do (Prescriptive)
+- **Restructure capacity and contractor footprint immediately** to restore positive gross margin.
+- **Run revenue assurance + pipeline recovery in parallel** (verify whether 2024-12 is true commercial loss or posting/cut-off failure).
+- **Attack AR** to reduce owner-funding dependency and stabilize cash.
+
+### Controls / data trust checks that matter most (Control)
+**OK:** GL is balanced (debits = credits) .  
+**WARNING:** Data quality is “mixed/low” in parts; recommended datasets (BS, AP/AR aging, payroll detail, budgets) are missing . Also, intake flags inconsistencies for bank/P&L mappings .  
+
+**Highest-impact checks**
+1. **Revenue completeness & cut-off for 2024-12** (because revenue collapses to ~22k while costs persist) .  
+2. **Bank-to-GL reconciliation** (negative intramonth balances and owner funding timing suggest liquidity management issues)  .  
+3. **AR validation and collection status** (AR net 4.336m is too large to ignore) .
+
+---
+
+## Clarification layer (required)
+- **What I think Proformance does:** provides technical consulting services billed via projects/retainers .
+- **Assumptions made:** GL-derived computed monthly P&L is the most reliable performance series because the standalone P&L file lacks period/amount mappings .
+- **Key signals used:** sustained negative EBITDA in 2024  , revenue collapse , AR net 4.336m , declining cash balance  , owner funding reliance .
+- **Uncertainties:** whether 2024-12 revenue drop is real vs posting/cut-off issue; exact fixed vs variable cost split inside “COGS/expenses”; absence of budgets and AR aging detail .
+- **Extra data that would improve accuracy:** (1) AR aging & top overdue customers, (2) headcount/utilization by month, (3) backlog/pipeline and signed SOW value .
+
+**Top 3 context gaps (highest impact)**
+1. Confirm whether **2024-12 revenue ~22k** is real or a data/cut-off issue .  
+2. Utilization/backlog by team to right-size payroll without damaging delivery.  
+3. AR aging to quantify near-term cash unlock from the **4.336m** receivable balance .
+
+**Optional (one) request:** If you share **current headcount + last 8 weeks utilization + signed backlog for next 90 days**, I can turn the above into a quantified restructuring plan (roles, timing, and EBITDA/cash impact by month).
+
+**Confidence: MEDIUM** (strong directional signals from GL + bank computed series, but missing operational KPIs and some intake quality flags ).
+
+[2026-03-18T08:09:03.231Z] role=user mode=unified engine=- model=gpt-5.2
+List the documents
+
+[2026-03-18T08:09:27.853Z] role=assistant mode=unified engine=agent-sdk model=gpt-5.2
+## Documents (selected datasets only)
+
+| Dataset ID | Filename | Detected document type / bucket | Records | Currency | Notes on data quality |
+|---|---|---|---:|---|---|
+| ds_1773689231320 | consulting_company_GL.xlsx | General ledger / general_ledger | 1,248 | USD | GL is balanced in totals; suitable for period/account analysis   |
+| ds_1773689862430 | consulting_company_Bank_Statement.xlsx | Bank statement (cash flow) / bank_statements | 272 | USD | Intake layer flags an inconsistency “Totals are zero; check mappings/source quality” (worth validating)  |
+| ds_1773689969055 | consulting_company_PandL.xlsx | Profit & loss / profit_loss | 25 | unknown | Intake layer flags missing period/date and amount fields + very few mapped fields; limited analytical use until fixed   |
+
+## Clarification layer (concise)
+- **What I think Proformance does:** Established technical consulting services business, billing clients via hours/projects/retainers   
+- **Assumptions made:** “Documents” = uploaded/received datasets in the selected dataset list (3 items), not the derived JSON artifacts.  
+- **Key signals used:** `received_documents` inventory and per-dataset metadata (filename, type, record count, currency, quality flags)    
+- **Uncertainties:** Whether you also want the *derived artifacts* (schema/computed/drivers/trends) listed as “documents.”  
+- **What extra data would improve accuracy:** None needed for listing; only need confirmation if you want artifacts included too.
+
+### Highest-impact context gaps (max 3)
+1. Should I list **only source files** (Excel uploads) or also the **generated artifacts** (schema/computed/drivers/trends/intake/company_understanding)?
+2. Do you want the list **restricted to selected datasets** (as above) or **all datasets ever received** for the company context?
+3. Should “documents” include **sub-tabs/sheets** inside each Excel file (requires sheet-level metadata)?
+
+**Optional (one request):** Tell me whether to include the generated JSON artifacts in the document list, and I’ll output a full inventory.  
+
+**Confidence: HIGH** (for the 3 uploaded source documents in the selected datasets).
+
+[2026-03-18T08:10:06.153Z] role=user mode=unified engine=- model=gpt-5.2
+What files are in the vector storage set?
+
+[2026-03-18T08:10:39.149Z] role=assistant mode=unified engine=agent-sdk model=gpt-5.2
+## Files currently in the vector storage set (Proformance)
+
+Based on the DATA_INTAKE_LAYER_JSON “received_documents” list, there are **3 source files (datasets)** in scope :
+
+| Dataset ID | Filename | Detected type / bucket | Records | Currency |
+|---|---|---|---:|---|
+| ds_1773689231320 | consulting_company_GL.xlsx | general_ledger / general_ledger | 1,248 | USD  |
+| ds_1773689862430 | consulting_company_Bank_Statement.xlsx | cash_flow / bank_statements | 272 | USD  |
+| ds_1773689969055 | consulting_company_PandL.xlsx | profit_loss / profit_loss | (intake shows it as received; record count shown in other artifacts as 25) | unknown   |
+
+### What else is stored (derived “JSON artifact” files per dataset)
+In addition to the 3 uploaded Excel files above, the vector store also contains **generated text artifacts** such as:
+- `*.data_intake_layer.json.txt` (coverage + received_documents)   
+- `*.schema.json.txt` (field mapping)     
+- `*.computed.json.txt` / dataset blocks (computed summaries)     
+- `*.drivers.json.txt`, `*.trends.json.txt`, `*.company_understanding.json.txt`     
+- Record-level search index exports (example: `consulting_company_PandL.records.txt`)   
+
+## CONTROL (data-trust check that matters most for “what’s in storage”)
+WARNING: The bank statement intake flags an inconsistency: **“Totals are zero; check mappings/source quality”** for `consulting_company_Bank_Statement.xlsx` . This does not change which files exist, but it *does* mean some derived summaries could be misleading if mapping was wrong.
+
+## Clarification layer (per your requirement)
+- **What I think the company does:** Proformance provides technical consulting services to clients for fees (billable/project/retainer).   
+- **Assumptions made:** “Files in vector storage set” means (1) the uploaded source datasets plus (2) the generated JSON/text artifacts stored alongside them.  
+- **Key signals used:** `received_documents` list and per-dataset `source_document` metadata (dataset_id, filename, type).     
+- **Uncertainties:** Not all artifact filenames were enumerated in a single manifest, but multiple artifact examples are clearly present for each dataset.   
+- **What extra data would improve accuracy:** A single “vector store manifest” export listing *all* stored file keys would allow an exhaustive file-by-file inventory (vs. the dataset-centric view we have).
+
+**Highest-impact context gaps (max 3):**
+1) No single consolidated manifest of every artifact key/name (only dataset-centric evidence).  
+2) Ambiguity whether you want *only uploaded Excel files* or *all derived artifacts too*.  
+3) Bank statement mapping inconsistency could affect interpretability of some stored computed outputs.   
+
+**Optional (one) request:** If you confirm you want **only the 3 uploaded Excel files** (not the artifacts), I’ll provide a minimal “just-the-sources” list.  
+
+Confidence: **HIGH** (for the 3 source files) / **MEDIUM** (for completeness of *all* artifact filenames).
+
+[2026-03-18T08:30:44.277Z] role=user mode=reporting engine=- model=gpt-5.2
+How many datasets are loaded?
+
+[2026-03-18T08:31:05.508Z] role=assistant mode=reporting engine=agent-sdk model=gpt-5.2
+## Answer (datasets loaded)
+**3 datasets** are loaded (received). The DATA_INTAKE_LAYER_JSON shows `"total_datasets_received": 3` 
+
+| # | Dataset ID | Filename | Detected type / bucket | Records | Currency |
+|---:|---|---|---|---:|---|
+| 1 | ds_1773689231320 | consulting_company_GL.xlsx | general_ledger / general_ledger | 1,248 | USD  |
+| 2 | ds_1773689862430 | consulting_company_Bank_Statement.xlsx | cash_flow / bank_statements | 272 | USD  |
+| 3 | ds_1773689969055 | consulting_company_PandL.xlsx | profit_loss / profit_loss | 25 | unknown  |
+
+## CONTROL (data consistency check)
+ALERT: There is an ingestion-timing inconsistency across intake artifacts: one earlier intake snapshot shows `"total_datasets_received": 2` , while the later snapshot shows **3** . Interpreting **3** as the current loaded total because it includes all three dataset IDs listed above.
+
+## Clarification layer
+- **What I think Proformance does:** An established technical consulting firm providing client services for fees (billable/project/retainer).
+- **Assumptions made:** “Loaded” = datasets received/ingested in the intake layer (not versions or hidden staging datasets).
+- **Key signals used:** `"total_datasets_received": 3` and the `received_documents[]` list with three dataset_ids .
+- **Uncertainties:** The intake artifacts are time-stamped snapshots; earlier ones may show fewer datasets before later uploads .
+- **What extra data would improve accuracy:** (Optional) Confirmation whether you want to count *only* the “selected datasets” vs. *all datasets ever uploaded (incl. prior versions)*.  
+
+**Confidence: HIGH**
+
+[2026-03-18T08:36:45.422Z] role=user mode=reporting engine=- model=gpt-5.2
+Based on the data, what was the debit credit and net in 2021-06?
+
+[2026-03-18T08:37:05.981Z] role=assistant mode=reporting engine=agent-sdk model=gpt-5.2
+## 2021-06 debit / credit / net (from selected datasets)
+
+**WARNING: 2021-06 is not present in the provided General Ledger dataset, so debit/credit/net for 2021-06 cannot be determined from the data in scope.** The GL period coverage visible in the computed period totals starts at **2022-12** (then 2023-01 onward) .
+
+### What we can say with certainty
+| Period | Debit (USD) | Credit (USD) | Net (USD) | Evidence |
+|---|---:|---:|---:|---|
+| **2021-06** | N/A | N/A | N/A | No 2021 periods appear in the GL computed “periods” list  |
+
+### If you meant **2023-06** (closest match present in the data)
+| Period | Debit (USD) | Credit (USD) | Net (USD) | # GL rows |
+|---|---:|---:|---:|---:|
+| 2023-06 | 2,756,549.75 | 2,756,549.75 | 0.00 | 54  |
+
+## Data quality / duplicate check (relevant to your ask)
+**OK:** The GL duplicate check shows **0 duplicate groups / 0 duplicate rows** (based on primary key fields account + transaction + Entered Date) .
+
+---
+
+## Clarification layer (concise)
+- **What I think Proformance does:** An established technical consulting firm billing clients via project fees/retainers and billable hours.
+- **Assumptions made:** None for 2021-06 (I did *not* invent values). I only reported periods explicitly present in the GL computed totals.
+- **Key signals used:** GL *COMPUTED_JSON* monthly period totals and the GL *SEARCH_FACTS_JSON* duplicate summary  .
+- **Uncertainties:** Whether “2021-06” is a typo for “2023-06”, or whether a 2021 GL extract is missing from the datasets provided.
+- **What extra data would improve accuracy:** The General Ledger entries (or computed period totals) covering **2021-06**.
+
+### Highest-impact context gaps (max 3)
+1) The provided GL dataset does not include any 2021 periods (earliest visible is 2022-12) .  
+2) No separate 2021 ledger dataset is included in the selected dataset IDs.  
+3) Unclear if you intended 2021-06 or 2023-06.
+
+**Optional (one) request:** Confirm whether you meant **2023-06**, or upload/provide the GL extract that includes **2021-06** so I can return the exact debit/credit/net for that month.
+

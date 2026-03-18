@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "generated_at": "2023-10-25T12:00:00Z",
+  "company_context": {
+    "name": "New Test",
+    "business": "Selling of hardware",
+    "lifecycle": "established",
+    "description": "Writers"
+  },
+  "inferred": {
+    "industry": "Retail",
+    "business_model": "Selling physical hardware products to consumers and businesses",
+    "revenue_drivers": [
+      "product sales volume",
+      "average transaction value",
+      "seasonal promotions",
+      "customer loyalty programs"
+    ],
+    "cost_structure": [
+      "cost of goods sold",
+      "inventory management",
+      "logistics and distribution",
+      "retail space leasing"
+    ],
+    "cash_cycle": [
+      "inventory turnover",
+      "accounts receivable collection",
+      "accounts payable terms",
+      "seasonal cash flow fluctuations"
+    ],
+    "good_performance": [
+      "high inventory turnover",
+      "strong sales growth",
+      "positive customer feedback",
+      "efficient supply chain"
+    ],
+    "bad_performance": [
+      "excess inventory",
+      "declining sales",
+      "negative cash flow",
+      "high return rates"
+    ],
+    "key_kpis": [
+      "sales growth rate",
+      "gross margin",
+      "inventory turnover ratio",
+      "customer satisfaction score"
+    ]
+  }
+}
