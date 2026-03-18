@@ -1,0 +1,14 @@
+services:
+  proformance:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: proformance-ai-controller
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+    restart: unless-stopped
